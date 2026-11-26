@@ -812,8 +812,8 @@
   "ep_kotocoop_image_upload": {
     "name": "ep_kotocoop_image_upload",
     "description": "A form of plugin ep_image_upload. Add images to etherpad",
-    "time": "2025-09-09",
-    "version": "1.1.13",
+    "time": "2025-12-10",
+    "version": "1.2.1",
     "official": false,
     "downloads": 242,
     "compatibility": "compatible"
