@@ -1,0 +1,1595 @@
+{
+  "ep_aa_file_menu_toolbar": {
+    "name": "ep_aa_file_menu_toolbar",
+    "description": "File / Menu style toolbar",
+    "time": "2026-04-03",
+    "version": "0.2.20",
+    "official": false,
+    "downloads": 290,
+    "compatibility": "compatible"
+  },
+  "ep_add_hyperlink": {
+    "name": "ep_add_hyperlink",
+    "description": "Plugin to add and export hyperlinks",
+    "time": "2025-03-09",
+    "version": "0.0.2",
+    "official": false,
+    "downloads": 156,
+    "compatibility": "compatible"
+  },
+  "ep_adminpads3": {
+    "name": "ep_adminpads3",
+    "description": "Etherpad plugin to search, view sorted lists and delete pads in /admin.",
+    "time": "2024-01-06",
+    "version": "3.0.22",
+    "official": false,
+    "downloads": 725,
+    "compatibility": "compatible"
+  },
+  "ep_ai_chat": {
+    "name": "ep_ai_chat",
+    "description": "AI pad participant for Etherpad: responds to @mentions in chat and edits pads",
+    "time": "2026-11-06",
+    "version": "1.2.5",
+    "official": true,
+    "downloads": 734,
+    "compatibility": "compatible"
+  },
+  "ep_ai_core": {
+    "name": "ep_ai_core",
+    "description": "Core AI integration for Etherpad: authorship analysis, LLM client, access control",
+    "time": "2026-11-04",
+    "version": "1.1.0",
+    "official": true,
+    "downloads": 2256,
+    "compatibility": "compatible"
+  },
+  "ep_ai_mcp": {
+    "name": "ep_ai_mcp",
+    "description": "MCP server for Etherpad: exposes pad data, authorship, and editing as MCP tools",
+    "time": "2026-11-07",
+    "version": "1.0.5",
+    "official": true,
+    "downloads": 2081,
+    "compatibility": "compatible"
+  },
+  "ep_align": {
+    "name": "ep_align",
+    "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
+    "time": "2026-11-26",
+    "version": "11.0.60",
+    "official": true,
+    "downloads": 19063,
+    "compatibility": "compatible"
+  },
+  "ep_announce": {
+    "name": "ep_announce",
+    "description": "Plays a chime when other users join on Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.75",
+    "official": true,
+    "downloads": 617,
+    "compatibility": "compatible"
+  },
+  "ep_auth_citizenos": {
+    "name": "ep_auth_citizenos",
+    "description": "CitizenOS authentication and authorization plugin for Etherpad-Lite (https://github.com/ether/etherpad-lite)",
+    "time": "2024-12-06",
+    "version": "1.0.15",
+    "official": false,
+    "downloads": 248,
+    "compatibility": "failed"
+  },
+  "ep_auth_session": {
+    "name": "ep_auth_session",
+    "description": "Provides a route that authenticates the user with the provided sessionID parameter and redirects to the given padName",
+    "time": "2026-02-02",
+    "version": "1.1.2",
+    "official": false,
+    "downloads": 3254,
+    "compatibility": "compatible"
+  },
+  "ep_author_follow": {
+    "name": "ep_author_follow",
+    "description": "Follow an Authors contributions to a Pad",
+    "time": "2026-11-24",
+    "version": "11.0.36",
+    "official": true,
+    "downloads": 608,
+    "compatibility": "compatible"
+  },
+  "ep_author_hover": {
+    "name": "ep_author_hover",
+    "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
+    "time": "2026-11-24",
+    "version": "11.0.40",
+    "official": true,
+    "downloads": 8363,
+    "compatibility": "compatible"
+  },
+  "ep_author_neat2": {
+    "name": "ep_author_neat2",
+    "description": "Etherpad plugin that uses colored underlines instead of colored backgrounds to indicate authorship.",
+    "time": "2026-11-24",
+    "version": "2.0.59",
+    "official": true,
+    "downloads": 832,
+    "compatibility": "compatible"
+  },
+  "ep_authorship_toggle": {
+    "name": "ep_authorship_toggle",
+    "description": "Toggle authorship colors on and off.",
+    "time": "2023-10-11",
+    "version": "0.0.9",
+    "official": false,
+    "downloads": 252,
+    "compatibility": "compatible"
+  },
+  "ep_back_button2": {
+    "name": "ep_back_button2",
+    "description": "etherpad route back button",
+    "time": "2022-04-24",
+    "version": "0.4.0",
+    "official": false,
+    "downloads": 120,
+    "compatibility": "failed"
+  },
+  "ep_bookmark": {
+    "name": "ep_bookmark",
+    "description": "Etherpad plugin for users to save a list of bookmarks of their visited pads locally in the browser's local storage",
+    "time": "2025-04-20",
+    "version": "2.0.0",
+    "official": false,
+    "downloads": 203,
+    "compatibility": "compatible"
+  },
+  "ep_bounded_timeslider_api": {
+    "name": "ep_bounded_timeslider_api",
+    "description": "Authenticated Etherpad revision analysis and attributed snapshots for assessment workflows.",
+    "time": "2026-07-22",
+    "version": "0.1.0",
+    "official": false,
+    "downloads": 89,
+    "compatibility": "compatible"
+  },
+  "ep_button_link": {
+    "name": "ep_button_link",
+    "description": "Adds a button to the toolbar that links out to a new window",
+    "time": "2026-11-24",
+    "version": "1.0.55",
+    "official": true,
+    "downloads": 858,
+    "compatibility": "compatible"
+  },
+  "ep_catalog_plugin": {
+    "name": "ep_catalog_plugin",
+    "description": "etherpad catalog plugin",
+    "time": "2022-04-20",
+    "version": "0.1.1",
+    "official": false,
+    "downloads": 113,
+    "compatibility": "compatible"
+  },
+  "ep_chat_log_join_leave": {
+    "name": "ep_chat_log_join_leave",
+    "description": "Etherpad plugin to log user joins and leaves in the chat history",
+    "time": "2026-11-26",
+    "version": "1.0.60",
+    "official": true,
+    "downloads": 653,
+    "compatibility": "compatible"
+  },
+  "ep_clear_authorship_no_prompt": {
+    "name": "ep_clear_authorship_no_prompt",
+    "description": "Supresses the clear authorship prompt",
+    "time": "2026-11-24",
+    "version": "0.0.72",
+    "official": true,
+    "downloads": 733,
+    "compatibility": "compatible"
+  },
+  "ep_clear_formatting": {
+    "name": "ep_clear_formatting",
+    "description": "Clear formatting on a selection, this plugin requires the file menu",
+    "time": "2026-11-24",
+    "version": "0.0.68",
+    "official": true,
+    "downloads": 483,
+    "compatibility": "compatible"
+  },
+  "ep_cloudron": {
+    "name": "ep_cloudron",
+    "description": "Authenticate users against your Cloudron on Etherpad lite",
+    "time": "2022-01-31",
+    "version": "4.2.5",
+    "official": false,
+    "downloads": 177,
+    "compatibility": "compatible"
+  },
+  "ep_colibris_full_width": {
+    "name": "ep_colibris_full_width",
+    "description": "Allow full-width pages with colibris skin",
+    "time": "2025-09-16",
+    "version": "0.0.8",
+    "official": false,
+    "downloads": 142,
+    "compatibility": "compatible"
+  },
+  "ep_comments_page": {
+    "name": "ep_comments_page",
+    "description": "Adds comments on sidebar and link it to the text.  For no-skin use ep_page_view.",
+    "time": "2026-11-24",
+    "version": "11.1.38",
+    "official": true,
+    "downloads": 4821,
+    "compatibility": "compatible"
+  },
+  "ep_content_title": {
+    "name": "ep_content_title",
+    "description": "etherpad mention plugin",
+    "time": "2022-04-24",
+    "version": "0.4.2",
+    "official": false,
+    "downloads": 225,
+    "compatibility": "failed"
+  },
+  "ep_copy_paste_select_all": {
+    "name": "ep_copy_paste_select_all",
+    "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
+    "time": "2026-11-24",
+    "version": "0.0.70",
+    "official": true,
+    "downloads": 681,
+    "compatibility": "compatible"
+  },
+  "ep_countable": {
+    "name": "ep_countable",
+    "description": "Displays paragraphs, sentences, words and characters counts.",
+    "time": "2025-09-16",
+    "version": "0.0.15",
+    "official": false,
+    "downloads": 265,
+    "compatibility": "compatible"
+  },
+  "ep_current_user": {
+    "name": "ep_current_user",
+    "description": "Exposes the current logged-in Etherpad user as JSON (a whoami endpoint). Lets your own external site or app find out who is signed in, based on the login session — works with auth plugins such as ep_openid_connect. Also exports getUser() for other plugins",
+    "time": "2026-06-16",
+    "version": "1.0.1",
+    "official": false,
+    "downloads": 93,
+    "compatibility": "compatible"
+  },
+  "ep_cursortrace": {
+    "name": "ep_cursortrace",
+    "description": "Show cursor/caret movements of other users in real time",
+    "time": "2026-11-26",
+    "version": "3.1.69",
+    "official": true,
+    "downloads": 4467,
+    "compatibility": "compatible"
+  },
+  "ep_custom_inline_toolbar": {
+    "name": "ep_custom_inline_toolbar",
+    "description": "Adds custom inline toolbar support to a Pad",
+    "time": "2023-10-10",
+    "version": "1.0.4",
+    "official": false,
+    "downloads": 178,
+    "compatibility": "compatible"
+  },
+  "ep_data_tables": {
+    "name": "ep_data_tables",
+    "description": "Accessible, collaborative data tables for Etherpad with rich inline formatting and timeslider support.",
+    "time": "2026-07-22",
+    "version": "0.1.0",
+    "official": false,
+    "downloads": 600,
+    "compatibility": "compatible"
+  },
+  "ep_default_colors_off": {
+    "name": "ep_default_colors_off",
+    "description": "Defaults Etherpad authorship colors to off.",
+    "time": "2026-07-22",
+    "version": "0.0.2",
+    "official": false,
+    "downloads": 117,
+    "compatibility": "compatible"
+  },
+  "ep_define": {
+    "name": "ep_define",
+    "description": "Define and Research Words",
+    "time": "2026-11-24",
+    "version": "0.0.63",
+    "official": true,
+    "downloads": 622,
+    "compatibility": "compatible"
+  },
+  "ep_delete_after_delay": {
+    "name": "ep_delete_after_delay",
+    "description": "Automatically deletes pads after a configured delay",
+    "time": "2025-09-16",
+    "version": "0.0.36",
+    "official": false,
+    "downloads": 405,
+    "compatibility": "compatible"
+  },
+  "ep_delete_empty_pads": {
+    "name": "ep_delete_empty_pads",
+    "description": "Delete pads which were never edited",
+    "time": "2025-09-16",
+    "version": "0.0.11",
+    "official": false,
+    "downloads": 367,
+    "compatibility": "compatible"
+  },
+  "ep_desktop_notifications": {
+    "name": "ep_desktop_notifications",
+    "description": "Receive chat desktop notifications",
+    "time": "2026-11-24",
+    "version": "11.0.43",
+    "official": true,
+    "downloads": 1165,
+    "compatibility": "compatible"
+  },
+  "ep_dg_auth": {
+    "name": "ep_dg_auth",
+    "description": "Hooks into etherpad lite auth to provide datagateway authentication based on investigations",
+    "time": "2023-09-04",
+    "version": "0.0.3",
+    "official": false,
+    "downloads": 98,
+    "compatibility": "compatible"
+  },
+  "ep_disable_change_author_name": {
+    "name": "ep_disable_change_author_name",
+    "description": "A plugin to stop users from being able to change their names",
+    "time": "2026-11-24",
+    "version": "0.0.77",
+    "official": true,
+    "downloads": 957,
+    "compatibility": "compatible"
+  },
+  "ep_disable_chat": {
+    "name": "ep_disable_chat",
+    "description": "Disable Chat in Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.57",
+    "official": true,
+    "downloads": 760,
+    "compatibility": "compatible"
+  },
+  "ep_disable_delete_button": {
+    "name": "ep_disable_delete_button",
+    "description": "Disable Etherpad UI pad deletion controls while still allowing server API deletions.",
+    "time": "2026-07-22",
+    "version": "0.0.2",
+    "official": false,
+    "downloads": 107,
+    "compatibility": "compatible"
+  },
+  "ep_disable_drag_and_drop": {
+    "name": "ep_disable_drag_and_drop",
+    "description": "Disable Drag and Drop in Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.69",
+    "official": true,
+    "downloads": 614,
+    "compatibility": "compatible"
+  },
+  "ep_disable_error_messages": {
+    "name": "ep_disable_error_messages",
+    "description": "Disable Error messages to clients in Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.80",
+    "official": true,
+    "downloads": 786,
+    "compatibility": "compatible"
+  },
+  "ep_disable_import_export_buttons": {
+    "name": "ep_disable_import_export_buttons",
+    "description": "Hide Etherpad import/export controls and reject browser import/export requests server-side.",
+    "time": "2026-07-22",
+    "version": "0.0.34",
+    "official": false,
+    "downloads": 117,
+    "compatibility": "compatible"
+  },
+  "ep_disable_imports": {
+    "name": "ep_disable_imports",
+    "description": "Etherpad plugin to selectively or completely disable imports.",
+    "time": "2026-11-24",
+    "version": "1.0.55",
+    "official": true,
+    "downloads": 592,
+    "compatibility": "compatible"
+  },
+  "ep_disable_reset_authorship_colours": {
+    "name": "ep_disable_reset_authorship_colours",
+    "description": "Disable The reset authorship colours button",
+    "time": "2026-11-24",
+    "version": "0.0.70",
+    "official": true,
+    "downloads": 958,
+    "compatibility": "compatible"
+  },
+  "ep_discordauth": {
+    "name": "ep_discordauth",
+    "description": "A plugin to enable authentication with discord oauth and authorization based on guilds and roles.",
+    "time": "2024-09-24",
+    "version": "0.1.2",
+    "official": false,
+    "downloads": 88,
+    "compatibility": "failed"
+  },
+  "ep_divider_line": {
+    "name": "ep_divider_line",
+    "description": "Adds a toolbar button to insert a horizontal divider line into an Etherpad pad.",
+    "time": "2026-01-28",
+    "version": "1.0.1",
+    "official": false,
+    "downloads": 163,
+    "compatibility": "compatible"
+  },
+  "ep_dm_demo": {
+    "name": "ep_dm_demo",
+    "description": "plugin para generar una demo",
+    "time": "2024-07-05",
+    "version": "0.0.24",
+    "official": false,
+    "downloads": 140,
+    "compatibility": "compatible"
+  },
+  "ep_docx_html_customizer": {
+    "name": "ep_docx_html_customizer",
+    "description": "Normalize imported office-document HTML for rich Etherpad content and companion plugins.",
+    "time": "2026-07-27",
+    "version": "0.1.76",
+    "official": false,
+    "downloads": 246,
+    "compatibility": "compatible"
+  },
+  "ep_dynamic_default_content": {
+    "name": "ep_dynamic_default_content",
+    "description": "Etherpad plugin to dynamically generate a pad's initial content.",
+    "time": "2026-11-24",
+    "version": "1.0.57",
+    "official": true,
+    "downloads": 755,
+    "compatibility": "compatible"
+  },
+  "ep_email_notifications": {
+    "name": "ep_email_notifications",
+    "description": "Subscribe to a pad and receive an email when someone edits your pad",
+    "time": "2026-11-24",
+    "version": "11.0.34",
+    "official": true,
+    "downloads": 1098,
+    "compatibility": "compatible"
+  },
+  "ep_embed_floating_toolbar": {
+    "name": "ep_embed_floating_toolbar",
+    "description": "An Etherpad Lite plugin that enables floating toolbar & messages even when embedded and the frame height is always set to fit content (using ep_resize plugin https://github.com/tiblu/ep_resize).",
+    "time": "2023-10-11",
+    "version": "0.0.8",
+    "official": false,
+    "downloads": 215,
+    "compatibility": "compatible"
+  },
+  "ep_embedmedia": {
+    "name": "ep_embedmedia",
+    "description": "Embed media (youtube, vimeo etc)",
+    "time": "2026-11-24",
+    "version": "0.0.117",
+    "official": true,
+    "downloads": 817,
+    "compatibility": "compatible"
+  },
+  "ep_embedmedia_tweaks": {
+    "name": "ep_embedmedia_tweaks",
+    "description": "Fork of ep_embedmedia with stricter sanitization and additional UI/UX improvements for Etherpad.",
+    "time": "2026-07-22",
+    "version": "0.1.2",
+    "official": false,
+    "downloads": 121,
+    "compatibility": "compatible"
+  },
+  "ep_file_menu_toolbar": {
+    "name": "ep_file_menu_toolbar",
+    "description": "File / Menu style toolbar",
+    "time": "2026-11-24",
+    "version": "0.2.62",
+    "official": true,
+    "downloads": 616,
+    "compatibility": "compatible"
+  },
+  "ep_fileupload_aws": {
+    "name": "ep_fileupload_aws",
+    "description": "File upload (for AWS S3)",
+    "time": "2022-06-28",
+    "version": "0.0.15",
+    "official": false,
+    "downloads": 183,
+    "compatibility": "compatible"
+  },
+  "ep_font_color": {
+    "name": "ep_font_color",
+    "description": "Apply colors to fonts",
+    "time": "2026-11-26",
+    "version": "0.0.157",
+    "official": true,
+    "downloads": 10021,
+    "compatibility": "compatible"
+  },
+  "ep_font_colors_rgb": {
+    "name": "ep_font_colors_rgb",
+    "description": "Apply arbitrary RGB colors to Etherpad text while preserving ep_font_color compatibility",
+    "time": "2026-07-22",
+    "version": "0.1.4",
+    "official": false,
+    "downloads": 135,
+    "compatibility": "compatible"
+  },
+  "ep_font_family": {
+    "name": "ep_font_family",
+    "description": "Add support for different Fonts",
+    "time": "2026-11-24",
+    "version": "0.5.108",
+    "official": true,
+    "downloads": 2537,
+    "compatibility": "compatible"
+  },
+  "ep_font_size": {
+    "name": "ep_font_size",
+    "description": "Apply sizes to fonts",
+    "time": "2026-11-24",
+    "version": "0.4.114",
+    "official": true,
+    "downloads": 9249,
+    "compatibility": "compatible"
+  },
+  "ep_foot_note": {
+    "name": "ep_foot_note",
+    "description": "Foot Note plugin for Etherpad-Lite (https://etherpad.org/)",
+    "time": "2023-10-11",
+    "version": "0.1.7",
+    "official": false,
+    "downloads": 279,
+    "compatibility": "compatible"
+  },
+  "ep_framasoft": {
+    "name": "ep_framasoft",
+    "description": "Add framasoft navbar to Etherpad",
+    "time": "2025-09-16",
+    "version": "0.0.6",
+    "official": false,
+    "downloads": 92,
+    "compatibility": "compatible"
+  },
+  "ep_framasoft_table_of_contents": {
+    "name": "ep_framasoft_table_of_contents",
+    "description": "View a table of contents for your pad",
+    "time": "2023-01-24",
+    "version": "0.4.2",
+    "official": false,
+    "downloads": 104,
+    "compatibility": "compatible"
+  },
+  "ep_git_commit_saved_revision": {
+    "name": "ep_git_commit_saved_revision",
+    "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
+    "time": "2026-11-24",
+    "version": "11.0.31",
+    "official": true,
+    "downloads": 404,
+    "compatibility": "compatible"
+  },
+  "ep_google_analytics_setup": {
+    "name": "ep_google_analytics_setup",
+    "description": "Etherpad plugin to use google analytics",
+    "time": "2022-09-23",
+    "version": "1.0.1",
+    "official": false,
+    "downloads": 102,
+    "compatibility": "compatible"
+  },
+  "ep_guest": {
+    "name": "ep_guest",
+    "description": "Etherpad plugin to grant limited access to users that are not logged in.",
+    "time": "2026-04-17",
+    "version": "1.0.72",
+    "official": true,
+    "downloads": 7630,
+    "compatibility": "compatible"
+  },
+  "ep_hash_auth": {
+    "name": "ep_hash_auth",
+    "description": "Allow the use of hashed passwords in etherpad-lite.",
+    "time": "2026-11-24",
+    "version": "11.0.27",
+    "official": true,
+    "downloads": 7853,
+    "compatibility": "compatible"
+  },
+  "ep_headerauth": {
+    "name": "ep_headerauth",
+    "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
+    "time": "2026-11-24",
+    "version": "1.1.64",
+    "official": true,
+    "downloads": 559,
+    "compatibility": "compatible"
+  },
+  "ep_heading_plugin": {
+    "name": "ep_heading_plugin",
+    "description": "etherpad heading plugin",
+    "time": "2022-04-24",
+    "version": "0.2.0",
+    "official": false,
+    "downloads": 141,
+    "compatibility": "compatible"
+  },
+  "ep_headings2": {
+    "name": "ep_headings2",
+    "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
+    "time": "2026-11-24",
+    "version": "0.2.137",
+    "official": true,
+    "downloads": 11692,
+    "compatibility": "compatible"
+  },
+  "ep_helmet": {
+    "name": "ep_helmet",
+    "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
+    "time": "2026-11-24",
+    "version": "11.0.31",
+    "official": true,
+    "downloads": 746,
+    "compatibility": "compatible"
+  },
+  "ep_help_bubbles": {
+    "name": "ep_help_bubbles",
+    "description": "Help bubbles for Etherpad Lite",
+    "time": "2026-11-24",
+    "version": "1.1.70",
+    "official": true,
+    "downloads": 551,
+    "compatibility": "compatible"
+  },
+  "ep_hide_line_numbers": {
+    "name": "ep_hide_line_numbers",
+    "description": "Don't show line numbers by default",
+    "time": "2026-11-24",
+    "version": "0.0.56",
+    "official": true,
+    "downloads": 435,
+    "compatibility": "compatible"
+  },
+  "ep_hide_referrer": {
+    "name": "ep_hide_referrer",
+    "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
+    "time": "2026-11-24",
+    "version": "0.0.76",
+    "official": true,
+    "downloads": 620,
+    "compatibility": "compatible"
+  },
+  "ep_hljs": {
+    "name": "ep_hljs",
+    "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
+    "time": "2026-11-24",
+    "version": "0.1.14",
+    "official": true,
+    "downloads": 320,
+    "compatibility": "compatible"
+  },
+  "ep_hyperlinked_text": {
+    "name": "ep_hyperlinked_text",
+    "description": "Adds a hyperlink button to the toolbar to allow adding/removing links to text.",
+    "time": "2026-08-04",
+    "version": "0.2.7",
+    "official": false,
+    "downloads": 166,
+    "compatibility": "compatible"
+  },
+  "ep_icatplus_auth": {
+    "name": "ep_icatplus_auth",
+    "description": "Hooks into etherpad lite auth to provide ICAT+ authentication based on investigations",
+    "time": "2022-09-09",
+    "version": "0.0.5",
+    "official": false,
+    "downloads": 122,
+    "compatibility": "compatible"
+  },
+  "ep_image_insert": {
+    "name": "ep_image_insert",
+    "description": "Insert and resize images on etherpad",
+    "time": "2023-03-24",
+    "version": "1.0.7",
+    "official": false,
+    "downloads": 155,
+    "compatibility": "compatible"
+  },
+  "ep_image_upload": {
+    "name": "ep_image_upload",
+    "description": "Add images to etherpad",
+    "time": "2024-01-25",
+    "version": "1.0.105",
+    "official": false,
+    "downloads": 1318,
+    "compatibility": "compatible"
+  },
+  "ep_images_extended": {
+    "name": "ep_images_extended",
+    "description": "Insert images inline with text, float them, resize them, and more.",
+    "time": "2026-07-22",
+    "version": "1.1.5",
+    "official": false,
+    "downloads": 400,
+    "compatibility": "compatible"
+  },
+  "ep_images_extended_v2": {
+    "name": "ep_images_extended_v2",
+    "description": "Insert images inline with text, float them, resize them — with fixed HTML/DOCX export. Fork of ep_images_extended with export bug fixes.",
+    "time": "2026-06-16",
+    "version": "2.0.6",
+    "official": false,
+    "downloads": 186,
+    "compatibility": "compatible"
+  },
+  "ep_infini": {
+    "name": "ep_infini",
+    "description": "Infini theme for Etherpad",
+    "time": "2025-11-06",
+    "version": "0.4.3",
+    "official": false,
+    "downloads": 138,
+    "compatibility": "compatible"
+  },
+  "ep_inline_toolbar": {
+    "name": "ep_inline_toolbar",
+    "description": "Adds inline toolbar support to a Pad",
+    "time": "2026-11-24",
+    "version": "0.2.70",
+    "official": true,
+    "downloads": 768,
+    "compatibility": "compatible"
+  },
+  "ep_inline_toolbar_pro": {
+    "name": "ep_inline_toolbar_pro",
+    "description": "etherpad inline toolBar plugin",
+    "time": "2022-04-14",
+    "version": "0.0.7",
+    "official": false,
+    "downloads": 112,
+    "compatibility": "failed"
+  },
+  "ep_inline_voting": {
+    "name": "ep_inline_voting",
+    "description": "Adds option to create votings on parts of text",
+    "time": "2023-10-10",
+    "version": "0.0.16",
+    "official": false,
+    "downloads": 179,
+    "compatibility": "compatible"
+  },
+  "ep_invite_via_email": {
+    "name": "ep_invite_via_email",
+    "description": "Invite a user to a pad on Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.74",
+    "official": true,
+    "downloads": 942,
+    "compatibility": "compatible"
+  },
+  "ep_joewang_123": {
+    "name": "ep_joewang_123",
+    "description": "DESCRIPTION",
+    "time": "2022-09-23",
+    "version": "1.0.2",
+    "official": false,
+    "downloads": 97,
+    "compatibility": "compatible"
+  },
+  "ep_kaput": {
+    "name": "ep_kaput",
+    "description": "Ach Nay!  A plugin designed to break Etherpad and make Etherpad gebrokt/kaput/fubared/b0rked<script src='alert(true)'></script>>foo",
+    "time": "2025-08-25",
+    "version": "0.0.18",
+    "official": true,
+    "downloads": 149,
+    "compatibility": "failed"
+  },
+  "ep_kodama": {
+    "name": "ep_kodama",
+    "description": "Etherpad plug-ins that provide AI assistance",
+    "time": "2024-06-08",
+    "version": "0.2.1",
+    "official": false,
+    "downloads": 138,
+    "compatibility": "compatible"
+  },
+  "ep_kotocoop_image_upload": {
+    "name": "ep_kotocoop_image_upload",
+    "description": "A form of plugin ep_image_upload. Add images to etherpad",
+    "time": "2025-09-09",
+    "version": "1.1.13",
+    "official": false,
+    "downloads": 242,
+    "compatibility": "compatible"
+  },
+  "ep_ldapauth_ng": {
+    "name": "ep_ldapauth_ng",
+    "description": "Hooks into etherpad lite auth to provide LDAP authentication.",
+    "time": "2022-11-03",
+    "version": "0.4.36",
+    "official": false,
+    "downloads": 173,
+    "compatibility": "compatible"
+  },
+  "ep_line_spacing": {
+    "name": "ep_line_spacing",
+    "description": "Apply line spacing",
+    "time": "2022-01-24",
+    "version": "1.0.2",
+    "official": false,
+    "downloads": 180,
+    "compatibility": "compatible"
+  },
+  "ep_linkify2": {
+    "name": "ep_linkify2",
+    "description": "Adds internal links to etherpad lite. To create internal links use [[example]] style formatting",
+    "time": "2023-02-27",
+    "version": "0.1.3",
+    "official": false,
+    "downloads": 89,
+    "compatibility": "compatible"
+  },
+  "ep_list_pads": {
+    "name": "ep_list_pads",
+    "description": "List Pads on the Index Page",
+    "time": "2026-11-24",
+    "version": "0.1.73",
+    "official": true,
+    "downloads": 749,
+    "compatibility": "compatible"
+  },
+  "ep_loading_message": {
+    "name": "ep_loading_message",
+    "description": "Show a loading helpful message",
+    "time": "2026-11-24",
+    "version": "0.0.74",
+    "official": true,
+    "downloads": 1167,
+    "compatibility": "compatible"
+  },
+  "ep_maadix": {
+    "name": "ep_maadix",
+    "description": "With the maadix plugin it's possible to create private pads in groups and invite users. It's a User-Management System. It allows User to register (otional), authenticate, to create groups and to create pads in groups.",
+    "time": "2025-10-31",
+    "version": "3.0.2",
+    "official": false,
+    "downloads": 262,
+    "compatibility": "compatible"
+  },
+  "ep_mammoth": {
+    "name": "ep_mammoth",
+    "description": "Support for improved import of microsoft word doc and docx documents",
+    "time": "2026-05-09",
+    "version": "11.0.22",
+    "official": true,
+    "downloads": 372,
+    "compatibility": "compatible"
+  },
+  "ep_markdown": {
+    "name": "ep_markdown",
+    "description": "Edit and Export as Markdown in Etherpad",
+    "time": "2026-11-24",
+    "version": "12.0.35",
+    "official": true,
+    "downloads": 21365,
+    "compatibility": "compatible"
+  },
+  "ep_markdown_toc": {
+    "name": "ep_markdown_toc",
+    "description": "Provides markdown-based heading detection and TOC for Etherpad, used in Octomode.",
+    "time": "2025-12-28",
+    "version": "1.0.10",
+    "official": false,
+    "downloads": 136,
+    "compatibility": "compatible"
+  },
+  "ep_mathjax": {
+    "name": "ep_mathjax",
+    "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
+    "time": "2026-11-24",
+    "version": "2.0.60",
+    "official": true,
+    "downloads": 1306,
+    "compatibility": "compatible"
+  },
+  "ep_matomo": {
+    "name": "ep_matomo",
+    "description": "Etherpad plugin for integration with Matomo (open source web analytics application)",
+    "time": "2024-01-31",
+    "version": "0.0.2",
+    "official": false,
+    "downloads": 89,
+    "compatibility": "compatible"
+  },
+  "ep_media_upload": {
+    "name": "ep_media_upload",
+    "description": "Upload files directly to private S3 storage and insert secure download links into Etherpad.",
+    "time": "2026-07-28",
+    "version": "0.2.6",
+    "official": false,
+    "downloads": 136,
+    "compatibility": "compatible"
+  },
+  "ep_mediawiki": {
+    "name": "ep_mediawiki",
+    "description": "Edit and Export as mediawiki in Etherpad",
+    "time": "2026-11-24",
+    "version": "12.0.22",
+    "official": true,
+    "downloads": 757,
+    "compatibility": "compatible"
+  },
+  "ep_mention": {
+    "name": "ep_mention",
+    "description": "etherpad mention plugin",
+    "time": "2023-05-05",
+    "version": "0.0.2",
+    "official": false,
+    "downloads": 98,
+    "compatibility": "failed"
+  },
+  "ep_mention_plugin": {
+    "name": "ep_mention_plugin",
+    "description": "etherpad mention plugin",
+    "time": "2022-04-24",
+    "version": "0.2.9",
+    "official": false,
+    "downloads": 171,
+    "compatibility": "failed"
+  },
+  "ep_monospace_default": {
+    "name": "ep_monospace_default",
+    "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
+    "time": "2026-11-24",
+    "version": "0.0.62",
+    "official": true,
+    "downloads": 691,
+    "compatibility": "compatible"
+  },
+  "ep_mypads": {
+    "name": "ep_mypads",
+    "description": "Groups and private pads for etherpad",
+    "time": "2026-05-18",
+    "version": "2.0.1",
+    "official": false,
+    "downloads": 1814,
+    "compatibility": "failed"
+  },
+  "ep_no_console": {
+    "name": "ep_no_console",
+    "description": "etherpad hide console method",
+    "time": "2022-04-24",
+    "version": "0.3.0",
+    "official": false,
+    "downloads": 94,
+    "compatibility": "failed"
+  },
+  "ep_oauth": {
+    "name": "ep_oauth",
+    "description": "Oauth2 authentication for Etherpad",
+    "time": "2026-11-24",
+    "version": "11.0.35",
+    "official": true,
+    "downloads": 3526,
+    "compatibility": "compatible"
+  },
+  "ep_offline_edit": {
+    "name": "ep_offline_edit",
+    "description": "View your pad data even if you are disconnected from the Internets",
+    "time": "2026-11-24",
+    "version": "0.0.79",
+    "official": true,
+    "downloads": 658,
+    "compatibility": "compatible"
+  },
+  "ep_openid_connect": {
+    "name": "ep_openid_connect",
+    "description": "Etherpad plugin to authenticate users against an OpenID Connect provider.",
+    "time": "2026-11-25",
+    "version": "3.0.59",
+    "official": true,
+    "downloads": 3710,
+    "compatibility": "compatible"
+  },
+  "ep_openid_connect_group_authorization": {
+    "name": "ep_openid_connect_group_authorization",
+    "description": "Group-based authorization for Etherpad using ep_openid_connect",
+    "time": "2026-11-08",
+    "version": "0.1.0",
+    "official": false,
+    "downloads": 434,
+    "compatibility": "compatible"
+  },
+  "ep_pad_activity_nofication_in_title": {
+    "name": "ep_pad_activity_nofication_in_title",
+    "description": "* in pad title when an edit event has happened that you might not have seen",
+    "time": "2026-11-24",
+    "version": "0.1.68",
+    "official": true,
+    "downloads": 632,
+    "compatibility": "compatible"
+  },
+  "ep_pad_title": {
+    "name": "ep_pad_title",
+    "description": "Set the pad title to a static string",
+    "time": "2026-11-24",
+    "version": "11.0.31",
+    "official": true,
+    "downloads": 626,
+    "compatibility": "compatible"
+  },
+  "ep_pad-lister": {
+    "name": "ep_pad-lister",
+    "description": "Provides a separate list with pads, ordered by last edit.",
+    "time": "2026-03-13",
+    "version": "1.3.0",
+    "official": false,
+    "downloads": 171,
+    "compatibility": "compatible"
+  },
+  "ep_pad-lister2": {
+    "name": "ep_pad-lister2",
+    "description": "Pad overview for Etherpad 3.x with custom titles, translations and Colibris dark mode support.",
+    "time": "2026-11-21",
+    "version": "2.0.1",
+    "official": false,
+    "downloads": 487,
+    "compatibility": "compatible"
+  },
+  "ep_padlist2": {
+    "name": "ep_padlist2",
+    "description": "Etherpad plugin to display a list of pads.",
+    "time": "2026-11-24",
+    "version": "2.1.94",
+    "official": true,
+    "downloads": 797,
+    "compatibility": "compatible"
+  },
+  "ep_padlisting": {
+    "name": "ep_padlisting",
+    "description": "Allow access to other zumpads visited or edited by the current user.",
+    "time": "2025-02-16",
+    "version": "0.0.10",
+    "official": false,
+    "downloads": 89,
+    "compatibility": "compatible"
+  },
+  "ep_pads_api": {
+    "name": "ep_pads_api",
+    "description": "Clean JSON API for Etherpad: lists all pads with their creator and last-edited date. Build your own dashboard or site against it. For a ready-made HTML page on top of this install ep_pads_view; for the current logged-in user see ep_current_user.",
+    "time": "2026-06-30",
+    "version": "1.1.0",
+    "official": false,
+    "downloads": 106,
+    "compatibility": "compatible"
+  },
+  "ep_pads_stats": {
+    "name": "ep_pads_stats",
+    "description": "Adds an url to get some stats about the Etherpad instance",
+    "time": "2026-03-31",
+    "version": "0.0.12",
+    "official": false,
+    "downloads": 128,
+    "compatibility": "compatible"
+  },
+  "ep_pads_view": {
+    "name": "ep_pads_view",
+    "description": "A ready-made HTML page listing all pads with their creator and last-edited date. A thin UI on top of ep_pads_api — install both and open the page, no frontend coding required.",
+    "time": "2026-06-18",
+    "version": "1.0.6",
+    "official": false,
+    "downloads": 95,
+    "compatibility": "compatible"
+  },
+  "ep_page_breaks": {
+    "name": "ep_page_breaks",
+    "description": "![Publish Status](https://github.com/dylan0356/ep__page_breaks/workflows/Node.js%20Package/badge.svg) ![Publish Status](https://github.com/dylan0356/ep__page_breaks/workflows/Node.js%20Package/badge.svg)",
+    "time": "2024-04-30",
+    "version": "1.0.9",
+    "official": false,
+    "downloads": 113,
+    "compatibility": "compatible"
+  },
+  "ep_pdf_export_chromium": {
+    "name": "ep_pdf_export_chromium",
+    "description": "[ADVANCED / SELF-HOSTED] Server-side high-fidelity PDF export. Renders the pad's HTML export through a headless Chromium (puppeteer-core) at /p/:padId/export/pdf2. REQUIRES a system Chromium in your Etherpad image (e.g. `apk add chromium`) — it CANNOT be ",
+    "time": "2026-06-16",
+    "version": "1.0.6",
+    "official": false,
+    "downloads": 104,
+    "compatibility": "compatible"
+  },
+  "ep_pdf_export_print": {
+    "name": "ep_pdf_export_print",
+    "description": "One-click PDF export for Etherpad. Adds a \"PDF (print)\" entry to the Import/Export menu that renders the pad's clean HTML export through the user's OWN browser print engine (Save as PDF). No server setup, no Chromium, no dependencies — install from the ad",
+    "time": "2026-06-18",
+    "version": "1.0.7",
+    "official": false,
+    "downloads": 148,
+    "compatibility": "compatible"
+  },
+  "ep_performance_test_hooks": {
+    "name": "ep_performance_test_hooks",
+    "description": "Etherpad plugin to show performance stats in /stats url",
+    "time": "2026-11-24",
+    "version": "0.0.64",
+    "official": true,
+    "downloads": 601,
+    "compatibility": "compatible"
+  },
+  "ep_plugin_helpers": {
+    "name": "ep_plugin_helpers",
+    "description": "Shared factory functions to eliminate boilerplate across Etherpad plugins",
+    "time": "2026-11-24",
+    "version": "0.6.11",
+    "official": true,
+    "downloads": 16794,
+    "compatibility": "compatible"
+  },
+  "ep_post_data": {
+    "name": "ep_post_data",
+    "description": "Post data into Etherpad using Curl",
+    "time": "2026-11-24",
+    "version": "0.1.67",
+    "official": true,
+    "downloads": 1771,
+    "compatibility": "compatible"
+  },
+  "ep_prefer_color_scheme": {
+    "name": "ep_prefer_color_scheme",
+    "description": "Change Etherpad-lite skin variant according to system settings",
+    "time": "2026-11-24",
+    "version": "0.0.55",
+    "official": true,
+    "downloads": 564,
+    "compatibility": "compatible"
+  },
+  "ep_previewtable": {
+    "name": "ep_previewtable",
+    "description": "Table previewer, paste the HTML code of a table to show on etherpad",
+    "time": "2024-02-21",
+    "version": "0.0.3",
+    "official": false,
+    "downloads": 95,
+    "compatibility": "compatible"
+  },
+  "ep_print": {
+    "name": "ep_print",
+    "description": "Support for printing, works cross browser, supports page breaks",
+    "time": "2026-11-24",
+    "version": "11.0.30",
+    "official": true,
+    "downloads": 1030,
+    "compatibility": "compatible"
+  },
+  "ep_promclient": {
+    "name": "ep_promclient",
+    "description": "Prometheus client for Etherpad",
+    "time": "2025-02-12",
+    "version": "0.0.4",
+    "official": false,
+    "downloads": 96,
+    "compatibility": "compatible"
+  },
+  "ep_prometheus": {
+    "name": "ep_prometheus",
+    "description": "Etherpad plugin to show performance stats in /stats url",
+    "time": "2026-11-24",
+    "version": "0.0.68",
+    "official": true,
+    "downloads": 572,
+    "compatibility": "compatible"
+  },
+  "ep_prometheus_exporter": {
+    "name": "ep_prometheus_exporter",
+    "description": "Adds a prometheus exporter on /metrics",
+    "time": "2023-10-04",
+    "version": "0.0.6",
+    "official": false,
+    "downloads": 197,
+    "compatibility": "compatible"
+  },
+  "ep_prompt_for_name": {
+    "name": "ep_prompt_for_name",
+    "description": "Prompt an author for their name 5 seconds after they type",
+    "time": "2026-11-24",
+    "version": "1.0.71",
+    "official": true,
+    "downloads": 3574,
+    "compatibility": "compatible"
+  },
+  "ep_public_view": {
+    "name": "ep_public_view",
+    "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
+    "time": "2026-11-24",
+    "version": "0.0.79",
+    "official": true,
+    "downloads": 1202,
+    "compatibility": "compatible"
+  },
+  "ep_real_time_chat": {
+    "name": "ep_real_time_chat",
+    "description": "Real time chat updates",
+    "time": "2026-11-24",
+    "version": "11.0.32",
+    "official": true,
+    "downloads": 826,
+    "compatibility": "compatible"
+  },
+  "ep_reference": {
+    "name": "ep_reference",
+    "description": "Reference content from other Pads",
+    "time": "2026-11-24",
+    "version": "0.1.19",
+    "official": true,
+    "downloads": 646,
+    "compatibility": "compatible"
+  },
+  "ep_resize": {
+    "name": "ep_resize",
+    "description": "Receive a postMessage when Etherpad Lite pad content size changes.",
+    "time": "2023-10-11",
+    "version": "0.0.18",
+    "official": false,
+    "downloads": 277,
+    "compatibility": "compatible"
+  },
+  "ep_rewrite_share_paths": {
+    "name": "ep_rewrite_share_paths",
+    "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
+    "time": "2026-11-24",
+    "version": "1.0.68",
+    "official": true,
+    "downloads": 616,
+    "compatibility": "compatible"
+  },
+  "ep_right_to_left": {
+    "name": "ep_right_to_left",
+    "description": "Make the text inside a Pad and Chat go from right to left",
+    "time": "2026-11-24",
+    "version": "0.0.58",
+    "official": true,
+    "downloads": 379,
+    "compatibility": "compatible"
+  },
+  "ep_rocketchat": {
+    "name": "ep_rocketchat",
+    "description": "Integrating rocketchat with Etherpad",
+    "time": "2022-06-29",
+    "version": "0.0.3",
+    "official": false,
+    "downloads": 123,
+    "compatibility": "compatible"
+  },
+  "ep_rss": {
+    "name": "ep_rss",
+    "description": "Get an RSS feed of pad updates",
+    "time": "2026-11-24",
+    "version": "11.0.36",
+    "official": true,
+    "downloads": 613,
+    "compatibility": "compatible"
+  },
+  "ep_sciencemesh": {
+    "name": "ep_sciencemesh",
+    "description": "A plugin to integrate the Etherpad-lite ecosystem to CS3 storages powered by Reva and WOPI",
+    "time": "2023-01-09",
+    "version": "0.2.1",
+    "official": false,
+    "downloads": 134,
+    "compatibility": "compatible"
+  },
+  "ep_script_elements": {
+    "name": "ep_script_elements",
+    "description": "Adds support to scriptwriting elements for Etherpad Lite. Based on ep_headings2 project from John McLear (https://github.com/johnmclear/ep_headings2).",
+    "time": "2024-04-29",
+    "version": "0.0.1",
+    "official": false,
+    "downloads": 7737,
+    "compatibility": "failed"
+  },
+  "ep_script_page_view": {
+    "name": "ep_script_page_view",
+    "description": "Add support to do 'page view' for movie scripts. Based on ep_page_view project from Etherpad (https://github.com/ether/ep_page_view).",
+    "time": "2024-04-24",
+    "version": "0.0.1",
+    "official": false,
+    "downloads": 100,
+    "compatibility": "failed"
+  },
+  "ep_search": {
+    "name": "ep_search",
+    "description": "Search through all pads for a string",
+    "time": "2026-11-24",
+    "version": "0.0.69",
+    "official": true,
+    "downloads": 666,
+    "compatibility": "compatible"
+  },
+  "ep_set_title_on_pad": {
+    "name": "ep_set_title_on_pad",
+    "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
+    "time": "2026-11-24",
+    "version": "0.7.24",
+    "official": true,
+    "downloads": 9806,
+    "compatibility": "compatible"
+  },
+  "ep_short_edition_auth_session": {
+    "name": "ep_short_edition_auth_session",
+    "description": "Using samesite none. Provides a route that authenticates the user with the provided sessionID parameter and redirects to the given padName",
+    "time": "2023-09-20",
+    "version": "3.0.5",
+    "official": false,
+    "downloads": 89,
+    "compatibility": "compatible"
+  },
+  "ep_short_edition_countable": {
+    "name": "ep_short_edition_countable",
+    "description": "Displays paragraphs, sentences, words and characters counts.",
+    "time": "2024-10-03",
+    "version": "1.0.2",
+    "official": false,
+    "downloads": 91,
+    "compatibility": "compatible"
+  },
+  "ep_show_whitespace": {
+    "name": "ep_show_whitespace",
+    "description": "Show trailing whitespace",
+    "time": "2026-11-24",
+    "version": "0.0.66",
+    "official": true,
+    "downloads": 612,
+    "compatibility": "compatible"
+  },
+  "ep_simple_creator": {
+    "name": "ep_simple_creator",
+    "description": "Create new pads with simple ids",
+    "time": "2026-11-10",
+    "version": "0.0.6",
+    "official": false,
+    "downloads": 312,
+    "compatibility": "compatible"
+  },
+  "ep_small_list": {
+    "name": "ep_small_list",
+    "description": "Adds a list of all pads on the index-page",
+    "time": "2026-11-11",
+    "version": "0.6.0",
+    "official": false,
+    "downloads": 342,
+    "compatibility": "compatible"
+  },
+  "ep_special_characters": {
+    "name": "ep_special_characters",
+    "description": "Insert special characters into a pad",
+    "time": "2026-11-24",
+    "version": "0.0.69",
+    "official": true,
+    "downloads": 673,
+    "compatibility": "compatible"
+  },
+  "ep_spellcheck": {
+    "name": "ep_spellcheck",
+    "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
+    "time": "2026-11-24",
+    "version": "0.0.118",
+    "official": true,
+    "downloads": 8494,
+    "compatibility": "compatible"
+  },
+  "ep_stable_authorid": {
+    "name": "ep_stable_authorid",
+    "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
+    "time": "2026-11-24",
+    "version": "1.0.51",
+    "official": true,
+    "downloads": 1333,
+    "compatibility": "compatible"
+  },
+  "ep_stats": {
+    "name": "ep_stats",
+    "description": "See pad Stats in Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.75",
+    "official": true,
+    "downloads": 725,
+    "compatibility": "compatible"
+  },
+  "ep_sticky_attributes": {
+    "name": "ep_sticky_attributes",
+    "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
+    "time": "2026-11-24",
+    "version": "0.1.64",
+    "official": true,
+    "downloads": 648,
+    "compatibility": "compatible"
+  },
+  "ep_subscript_and_superscript": {
+    "name": "ep_subscript_and_superscript",
+    "description": "Add support for different Fonts",
+    "time": "2026-11-26",
+    "version": "0.3.95",
+    "official": true,
+    "downloads": 8721,
+    "compatibility": "compatible"
+  },
+  "ep_table_export": {
+    "name": "ep_table_export",
+    "description": "HTML and DOCX export support for ep_data_tables — renders tables as proper <table> HTML in Etherpad exports.",
+    "time": "2026-06-16",
+    "version": "1.0.5",
+    "official": false,
+    "downloads": 210,
+    "compatibility": "compatible"
+  },
+  "ep_table_of_contents": {
+    "name": "ep_table_of_contents",
+    "description": "View a table of contents for your pad",
+    "time": "2026-11-24",
+    "version": "0.4.13",
+    "official": true,
+    "downloads": 11066,
+    "compatibility": "compatible"
+  },
+  "ep_template_content": {
+    "name": "ep_template_content",
+    "description": "Adds the ability to insert pre-defined template content into a pad.",
+    "time": "2026-11-24",
+    "version": "0.0.70",
+    "official": true,
+    "downloads": 616,
+    "compatibility": "compatible"
+  },
+  "ep_test_line_attrib": {
+    "name": "ep_test_line_attrib",
+    "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
+    "time": "2026-11-24",
+    "version": "0.0.65",
+    "official": true,
+    "downloads": 620,
+    "compatibility": "compatible"
+  },
+  "ep_text_statistics": {
+    "name": "ep_text_statistics",
+    "description": "Reading Ease and Grade Level of a pad",
+    "time": "2026-11-24",
+    "version": "0.0.69",
+    "official": true,
+    "downloads": 644,
+    "compatibility": "compatible"
+  },
+  "ep_theme_reveil-libertaire": {
+    "name": "ep_theme_reveil-libertaire",
+    "description": "Thème Réveil Libertaire pour Etherpad - Esthétique Rouge et Noir Anarchosyndicaliste avec haute lisibilité",
+    "time": "2026-09-26",
+    "version": "1.0.5",
+    "official": false,
+    "downloads": 117,
+    "compatibility": "compatible"
+  },
+  "ep_themes": {
+    "name": "ep_themes",
+    "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
+    "time": "2026-11-26",
+    "version": "11.0.39",
+    "official": true,
+    "downloads": 771,
+    "compatibility": "compatible"
+  },
+  "ep_themes_ext": {
+    "name": "ep_themes_ext",
+    "description": "An Etherpad Lite plugin that allows you to load external CSS stylesheets to change the layout.",
+    "time": "2023-10-10",
+    "version": "0.0.10",
+    "official": false,
+    "downloads": 228,
+    "compatibility": "compatible"
+  },
+  "ep_timesliderdiff": {
+    "name": "ep_timesliderdiff",
+    "description": "See a diff view showing the changes between the latest pad and a revision",
+    "time": "2026-11-24",
+    "version": "0.0.73",
+    "official": true,
+    "downloads": 699,
+    "compatibility": "compatible"
+  },
+  "ep_translations": {
+    "name": "ep_translations",
+    "description": "Plugin to override etherpad and its plugins translations",
+    "time": "2023-10-10",
+    "version": "0.0.17",
+    "official": false,
+    "downloads": 230,
+    "compatibility": "compatible"
+  },
+  "ep_user_displayname": {
+    "name": "ep_user_displayname",
+    "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
+    "time": "2026-11-24",
+    "version": "1.0.54",
+    "official": true,
+    "downloads": 1656,
+    "compatibility": "compatible"
+  },
+  "ep_vim": {
+    "name": "ep_vim",
+    "description": "Vim-mode plugin for Etherpad with modal editing, motions, and operators",
+    "time": "2026-03-03",
+    "version": "1.0.2",
+    "official": false,
+    "downloads": 145,
+    "compatibility": "compatible"
+  },
+  "ep_wags": {
+    "name": "ep_wags",
+    "description": "EP Plugin for Wags.",
+    "time": "2022-02-28",
+    "version": "0.0.58",
+    "official": false,
+    "downloads": 217,
+    "compatibility": "compatible"
+  },
+  "ep_warn_too_much_chars": {
+    "name": "ep_warn_too_much_chars",
+    "description": "Displays a notification about the fact that the pad may be slow when you reach 150.000 chars.",
+    "time": "2025-03-25",
+    "version": "0.0.6",
+    "official": false,
+    "downloads": 132,
+    "compatibility": "compatible"
+  },
+  "ep_webhooks": {
+    "name": "ep_webhooks",
+    "description": "Webhooks for Etherpad Lite.",
+    "time": "2024-12-06",
+    "version": "1.0.17",
+    "official": false,
+    "downloads": 275,
+    "compatibility": "compatible"
+  },
+  "ep_webrtc": {
+    "name": "ep_webrtc",
+    "description": "WebRTC based audio/video chat to Etherpad",
+    "time": "2026-11-26",
+    "version": "2.5.59",
+    "official": true,
+    "downloads": 9228,
+    "compatibility": "compatible"
+  },
+  "ep_what_have_i_missed": {
+    "name": "ep_what_have_i_missed",
+    "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
+    "time": "2026-11-24",
+    "version": "0.0.122",
+    "official": true,
+    "downloads": 636,
+    "compatibility": "compatible"
+  },
+  "ep_who_did_what": {
+    "name": "ep_who_did_what",
+    "description": "Who made what changes to a pad?  A historical report available in the timeslider",
+    "time": "2026-11-24",
+    "version": "11.0.40",
+    "official": true,
+    "downloads": 587,
+    "compatibility": "compatible"
+  }
+}

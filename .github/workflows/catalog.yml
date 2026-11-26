@@ -1,0 +1,135 @@
+name: Update plugin catalog
+
+on:
+  push:
+    paths:
+      - package.json
+      - generated/compatibility-tests.json
+      - scripts/**
+      - .github/workflows/catalog.yml
+  schedule:
+    - cron: '15 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: plugin-catalog
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+      count: ${{ steps.select.outputs.count }}
+      tag: ${{ steps.release.outputs.tag }}
+      pnpm: ${{ steps.release.outputs.pnpm }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - id: select
+        env:
+          BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
+        run: node scripts/compatibility.js prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selection
+          path: selected-plugins.json
+          if-no-files-found: error
+      - id: release
+        if: steps.select.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="$(gh api repos/ether/etherpad/releases/latest --jq .tag_name)"
+          [[ "$tag" =~ ^v?[0-9]+\.[0-9]+\.[0-9]+([.-][A-Za-z0-9.-]+)?$ ]]
+          pnpm="$(gh api "repos/ether/etherpad/contents/package.json?ref=$tag" --jq .content | base64 -d | jq -r '.packageManager')"
+          [[ "$pnpm" =~ ^pnpm@[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "pnpm=${pnpm#pnpm@}" >> "$GITHUB_OUTPUT"
+
+  test:
+    needs: prepare
+    if: needs.prepare.outputs.count != '0'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        batch: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: ${{ needs.prepare.outputs.pnpm }}
+      - name: Test pinned plugins
+        env:
+          PLUGIN_BATCH: ${{ toJSON(matrix.batch.plugins) }}
+          ETHERPAD_TAG: ${{ needs.prepare.outputs.tag }}
+          RESULTS_DIR: ${{ runner.temp }}/plugin-results
+        run: |
+          mkdir -p "$RESULTS_DIR"
+          node scripts/run-batch.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.batch.index }}
+          path: ${{ runner.temp }}/plugin-results/*.json
+          if-no-files-found: error
+
+  publish:
+    needs: [prepare, test]
+    if: always() && needs.prepare.result == 'success' && (needs.test.result == 'success' || needs.test.result == 'skipped')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/download-artifact@v4
+        with:
+          name: selection
+          path: artifacts/selection
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.count != '0'
+        with:
+          pattern: results-*
+          path: artifacts/results
+          merge-multiple: true
+      - name: Merge complete compatibility results
+        run: |
+          mkdir -p artifacts/results
+          node scripts/compatibility.js merge artifacts
+      - name: Generate catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/catalog.js
+      - name: Commit catalog and status
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add generated/plugins.json generated/compatibility-tests.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update plugin catalog and compatibility status'
+          git pull --rebase origin "${{ github.event.repository.default_branch }}"
+          node scripts/compatibility.js verify artifacts
+          git push origin HEAD:"${{ github.event.repository.default_branch }}"

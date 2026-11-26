@@ -1,0 +1,6 @@
+node_modules/
+artifacts/
+selected-plugins.json
+*.tmp
+
+.idea/

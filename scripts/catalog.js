@@ -1,0 +1,151 @@
+'use strict';
+
+const fs = require('node:fs/promises');
+const path = require('node:path');
+
+const ROOT = path.resolve(__dirname, '..');
+const CATALOG_PATH = path.join(ROOT, 'generated', 'plugins.json');
+const COMPATIBILITY_PATH = path.join(ROOT, 'generated', 'compatibility-tests.json');
+const PLUGIN_NAME = /^ep_[a-z0-9._-]+$/;
+const VERSION = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
+
+function pluginsFromManifest(manifest) {
+  const entries = Object.entries(manifest.dependencies || {});
+  for (const [name, version] of entries) {
+    if (!PLUGIN_NAME.test(name) || !VERSION.test(version)) {
+      throw new Error(`Invalid plugin name or pinned version: ${name}@${version}`);
+    }
+  }
+  return entries.sort(([a], [b]) => a.localeCompare(b, 'en'));
+}
+
+async function getJson(url, options = {}) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    let response;
+    try {
+      response = await fetch(url, {
+        headers: { 'User-Agent': 'etherpad-plugin-list', ...options.headers },
+        signal: AbortSignal.timeout(30000),
+      });
+    } catch (error) {
+      if (attempt === 3) throw new Error(`Request failed for ${url}: ${error.message}`);
+      await new Promise((resolve) => setTimeout(resolve, 1000 * (2 ** attempt)));
+      continue;
+    }
+    if (response.ok) return response;
+    if ((response.status === 429 || response.status >= 500) && attempt < 3) {
+      const retryAfter = Number(response.headers.get('retry-after')) || 2 ** attempt;
+      await new Promise((resolve) => setTimeout(resolve, Math.min(retryAfter, 60) * 1000));
+      continue;
+    }
+    throw new Error(`Request failed for ${url}: HTTP ${response.status}`);
+  }
+}
+
+async function mapLimit(values, limit, mapper) {
+  const output = new Array(values.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, values.length) }, async () => {
+    while (next < values.length) {
+      const index = next++;
+      output[index] = await mapper(values[index], index);
+    }
+  }));
+  return output;
+}
+
+async function officialRepositories(request) {
+  const names = new Set();
+  let url = 'https://api.github.com/orgs/ether/repos?per_page=100';
+  const headers = process.env.GH_TOKEN ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {};
+  while (url) {
+    const response = await request(url, { headers });
+    const repos = await response.json();
+    if (!Array.isArray(repos)) throw new Error('Invalid GitHub repository list');
+    for (const repo of repos) {
+      if (typeof repo.name !== 'string') throw new Error('Invalid GitHub repository name');
+      names.add(repo.name.toLowerCase());
+    }
+    const link = response.headers.get('link') || '';
+    const next = link.match(/<([^>]+)>;\s*rel="next"/);
+    url = next ? next[1] : null;
+    if (url && new URL(url).origin !== 'https://api.github.com') throw new Error('Unexpected GitHub pagination URL');
+  }
+  return names;
+}
+
+function compatibilityByPlugin(statuses) {
+  if (!Array.isArray(statuses)) throw new Error('Compatibility status must be an array');
+  const result = new Map();
+  for (const status of statuses) {
+    if (!status || !PLUGIN_NAME.test(status.plugin) || typeof status.success !== 'boolean') {
+      throw new Error('Invalid compatibility status entry');
+    }
+    if (result.has(status.plugin)) throw new Error(`Duplicate compatibility status: ${status.plugin}`);
+    result.set(status.plugin, status.success ? 'compatible' : 'failed');
+  }
+  return result;
+}
+
+async function generate(manifest, statuses, request = getJson) {
+  const entries = pluginsFromManifest(manifest);
+  const compatibility = compatibilityByPlugin(statuses);
+  const official = await officialRepositories(request);
+  const downloadCounts = new Map();
+  for (let i = 0; i < entries.length; i += 100) {
+    const names = entries.slice(i, i + 100).map(([name]) => name);
+    const response = await request(`https://api.npmjs.org/downloads/point/last-month/${names.map(encodeURIComponent).join(',')}`);
+    const data = await response.json();
+    for (const name of names) {
+      const downloads = names.length === 1 ? data : data[name];
+      if (!downloads || !Number.isSafeInteger(downloads.downloads) || downloads.downloads < 0) {
+        throw new Error(`Invalid download count for ${name}`);
+      }
+      downloadCounts.set(name, downloads.downloads);
+    }
+  }
+  const records = await mapLimit(entries, 8, async ([name, version]) => {
+    const encoded = encodeURIComponent(name);
+    const metadataResponse = await request(`https://registry.npmjs.org/${encoded}`);
+    const metadata = await metadataResponse.json();
+    const release = metadata.versions && metadata.versions[version];
+    const date = metadata.time && metadata.time[version];
+    if (!release || release.name !== name || release.version !== version || !date || Number.isNaN(Date.parse(date))) {
+      throw new Error(`Missing or invalid registry metadata for ${name}@${version}`);
+    }
+    if (release.description != null && typeof release.description !== 'string') {
+      throw new Error(`Invalid description for ${name}@${version}`);
+    }
+    return [name, {
+      name,
+      description: release.description || '',
+      time: new Date(date).toISOString().slice(0, 10),
+      version,
+      official: official.has(name.toLowerCase()),
+      downloads: downloadCounts.get(name),
+      compatibility: compatibility.get(name) || 'unknown',
+    }];
+  });
+  return Object.fromEntries(records);
+}
+
+async function writeAtomic(file, data) {
+  const temporary = `${file}.${process.pid}.tmp`;
+  try {
+    await fs.writeFile(temporary, data, { flag: 'wx' });
+    await fs.rename(temporary, file);
+  } finally {
+    await fs.rm(temporary, { force: true });
+  }
+}
+
+async function main() {
+  const manifest = JSON.parse(await fs.readFile(path.join(ROOT, 'package.json'), 'utf8'));
+  const statuses = JSON.parse(await fs.readFile(COMPATIBILITY_PATH, 'utf8'));
+  const catalog = await generate(manifest, statuses);
+  await writeAtomic(CATALOG_PATH, `${JSON.stringify(catalog, null, 2)}\n`);
+  console.log(`Generated ${Object.keys(catalog).length} plugins`);
+}
+
+if (require.main === module) main().catch((error) => { console.error(error); process.exitCode = 1; });
+module.exports = { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, writeAtomic };

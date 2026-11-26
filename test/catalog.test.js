@@ -1,0 +1,155 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const os = require('node:os');
+const path = require('node:path');
+const { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, writeAtomic } = require('../scripts/catalog');
+const { batches, mergeStatuses, selectChanges, selectPlugins, verifySnapshot } = require('../scripts/compatibility');
+
+const response = (data, link = '') => ({
+  json: async () => data,
+  headers: { get: (name) => name === 'link' ? link : null },
+});
+
+test('committed catalog is in the generated directory and matches the manifest', async () => {
+  assert.equal(CATALOG_PATH, path.join(__dirname, '..', 'generated', 'plugins.json'));
+  const catalog = JSON.parse(await fs.readFile(CATALOG_PATH, 'utf8'));
+  const manifest = JSON.parse(await fs.readFile(path.join(__dirname, '..', 'package.json'), 'utf8'));
+  const versions = Object.fromEntries(Object.entries(catalog).map(([name, data]) => [name, data.version]));
+  assert.deepEqual(pluginsFromManifest({ dependencies: versions }), pluginsFromManifest(manifest));
+});
+
+test('committed compatibility results are readable from the generated directory', async () => {
+  assert.equal(COMPATIBILITY_PATH, path.join(__dirname, '..', 'generated', 'compatibility-tests.json'));
+  const statuses = JSON.parse(await fs.readFile(COMPATIBILITY_PATH, 'utf8'));
+  assert.ok(compatibilityByPlugin(statuses).size > 0);
+});
+
+function requestFixture(overrides = {}) {
+  const calls = [];
+  const request = async (url) => {
+    calls.push(url);
+    if (url in overrides) return response(overrides[url]);
+    if (url === 'https://api.github.com/orgs/ether/repos?per_page=100') {
+      return response([{ name: 'ep_first' }], '<https://api.github.com/page2>; rel="next"');
+    }
+    if (url === 'https://api.github.com/page2') return response([{ name: 'ep_second' }]);
+    if (url.startsWith('https://api.npmjs.org/downloads/')) {
+      const names = url.split('/').pop().split(',');
+      const data = Object.fromEntries(names.map((name) => [name, { downloads: 123 }]));
+      return response(names.length === 1 ? data[names[0]] : data);
+    }
+    const name = url.split('/').pop();
+    return response({
+      versions: { '1.0.0': { name, version: '1.0.0', description: `${name} description` } },
+      time: { '1.0.0': '2025-01-02T03:04:05.000Z' },
+    });
+  };
+  return { request, calls };
+}
+
+test('generates the required sorted catalog from pinned metadata and latest-known statuses', async () => {
+  const fixture = requestFixture();
+  const catalog = await generate({ dependencies: { ep_other: '1.0.0', ep_first: '1.0.0' } },
+    [{ plugin: 'ep_first', success: false, pluginVersion: '0.9.0' }], fixture.request);
+  assert.deepEqual(Object.keys(catalog), ['ep_first', 'ep_other']);
+  assert.deepEqual(catalog.ep_first, {
+    name: 'ep_first', description: 'ep_first description', time: '2025-01-02', version: '1.0.0',
+    official: true, downloads: 123, compatibility: 'failed',
+  });
+  assert.equal(catalog.ep_other.compatibility, 'unknown');
+  assert.equal(catalog.ep_other.official, false);
+  assert.equal(fixture.calls.filter((url) => url.includes('downloads/point')).length, 1);
+  assert.ok(fixture.calls.includes('https://api.github.com/page2'));
+});
+
+test('rejects invalid manifest, missing metadata, invalid download data and duplicate status', async () => {
+  assert.throws(() => pluginsFromManifest({ dependencies: { ep_x: '^1.0.0' } }), /Invalid plugin/);
+  assert.throws(() => pluginsFromManifest({ dependencies: { '../x': '1.0.0' } }), /Invalid plugin/);
+  const manifest = { dependencies: { ep_first: '1.0.0' } };
+  await assert.rejects(generate(manifest, [], requestFixture({
+    'https://registry.npmjs.org/ep_first': { versions: {}, time: {} },
+  }).request), /Missing or invalid registry metadata/);
+  await assert.rejects(generate(manifest, [], requestFixture({
+    'https://api.npmjs.org/downloads/point/last-month/ep_first': { error: 'unavailable' },
+  }).request), /Invalid download count/);
+  await assert.rejects(generate(manifest, [
+    { plugin: 'ep_first', success: true }, { plugin: 'ep_first', success: false },
+  ], requestFixture().request), /Duplicate/);
+});
+
+test('HTTP errors are surfaced', async () => {
+  const original = global.fetch;
+  global.fetch = async () => ({ ok: false, status: 404, headers: new Headers() });
+  try {
+    await assert.rejects(getJson('https://example.test/missing'), /HTTP 404/);
+  } finally {
+    global.fetch = original;
+  }
+});
+
+test('rate-limited requests are retried', async () => {
+  const original = global.fetch;
+  let attempts = 0;
+  global.fetch = async () => {
+    attempts++;
+    return attempts === 1
+      ? { ok: false, status: 429, headers: new Headers({ 'retry-after': '1' }) }
+      : { ok: true, status: 200 };
+  };
+  try {
+    assert.equal((await getJson('https://example.test/retry')).status, 200);
+    assert.equal(attempts, 2);
+  } finally {
+    global.fetch = original;
+  }
+});
+
+test('download requests are split into batches of at most 100 plugins', async () => {
+  const fixture = requestFixture();
+  const dependencies = Object.fromEntries(Array.from({ length: 201 }, (_, i) => [`ep_${i}`, '1.0.0']));
+  const catalog = await generate({ dependencies }, [], fixture.request);
+  assert.equal(Object.keys(catalog).length, 201);
+  assert.equal(fixture.calls.filter((url) => url.includes('downloads/point')).length, 3);
+});
+
+test('atomic write replaces the destination and leaves no temporary file', async () => {
+  const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'plugin-catalog-'));
+  try {
+    const file = path.join(directory, 'plugins.json');
+    await fs.writeFile(file, 'old');
+    await writeAtomic(file, 'new');
+    assert.equal(await fs.readFile(file, 'utf8'), 'new');
+    assert.deepEqual(await fs.readdir(directory), ['plugins.json']);
+  } finally {
+    await fs.rm(directory, { recursive: true, force: true });
+  }
+});
+
+test('selects changed plugins and bounds the matrix to 200 batches', () => {
+  const previous = { dependencies: { ep_a: '1.0.0', ep_b: '1.0.0', ep_removed: '1.0.0' } };
+  const current = { dependencies: { ep_a: '1.0.1', ep_b: '1.0.0', ep_c: '2.0.0' } };
+  assert.deepEqual(selectPlugins(current, previous), [['ep_a', '1.0.1'], ['ep_c', '2.0.0']]);
+  assert.deepEqual(selectChanges(current, current, { ep_a: { version: '1.0.0' }, ep_b: { version: '1.0.0' } }),
+    [['ep_a', '1.0.1'], ['ep_c', '2.0.0']]);
+  verifySnapshot(current, pluginsFromManifest(current));
+  assert.throws(() => verifySnapshot(current, pluginsFromManifest(previous)), /changed during/);
+  const entries = Array.from({ length: 1001 }, (_, i) => [`ep_${i}`, '1.0.0']);
+  const groups = batches(entries);
+  assert.ok(groups.length <= 200);
+  assert.deepEqual(groups.flat(), entries);
+  assert.deepEqual(batches([]), []);
+});
+
+test('merges complete results, preserves untested entries, and rejects stale or incomplete results', () => {
+  const manifest = { dependencies: { ep_a: '1.0.1', ep_b: '1.0.0' } };
+  const existing = [{ plugin: 'ep_a', success: true }, { plugin: 'ep_b', success: false }, { plugin: 'ep_removed', success: true }];
+  const selected = [['ep_a', '1.0.1']];
+  const result = { plugin: 'ep_a', pluginVersion: '1.0.1', success: false };
+  assert.deepEqual(mergeStatuses(manifest, existing, selected, [result]), [result, existing[1]]);
+  assert.throws(() => mergeStatuses(manifest, existing, selected, []), /Incomplete/);
+  assert.throws(() => mergeStatuses(manifest, existing, selected, [{ ...result, pluginVersion: '1.0.0' }]), /stale/);
+  assert.throws(() => mergeStatuses(manifest, existing, selected, [result, result]), /duplicate/);
+});
