@@ -39,7 +39,7 @@ jobs:
         env:
           BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
         run: node scripts/compatibility.js prepare
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: selection
           path: selected-plugins.json
@@ -84,7 +84,7 @@ jobs:
         run: |
           mkdir -p "$RESULTS_DIR"
           node scripts/run-batch.js
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: results-${{ matrix.batch.index }}
           path: ${{ runner.temp }}/plugin-results/*.json
