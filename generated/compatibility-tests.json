@@ -238,17 +238,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_button_link",
+    "pluginVersion": "1.0.56",
     "success": true,
     "status": "success",
-    "plugin": "ep_button_link",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1162,17 +1162,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_inline_toolbar",
+    "pluginVersion": "0.2.71",
     "success": true,
     "status": "success",
-    "plugin": "ep_inline_toolbar",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1442,17 +1442,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_mediawiki",
+    "pluginVersion": "12.0.23",
     "success": true,
     "status": "success",
-    "plugin": "ep_mediawiki",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -2254,17 +2254,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_template_content",
+    "pluginVersion": "0.0.71",
     "success": true,
     "status": "success",
-    "plugin": "ep_template_content",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
