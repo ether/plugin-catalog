@@ -588,17 +588,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_disable_error_messages",
+    "pluginVersion": "0.0.81",
     "success": true,
     "status": "success",
-    "plugin": "ep_disable_error_messages",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1918,17 +1918,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_reference",
+    "pluginVersion": "0.1.20",
     "success": true,
     "status": "success",
-    "plugin": "ep_reference",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
