@@ -344,8 +344,8 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-11-24",
-    "version": "0.0.77",
+    "time": "2026-11-29",
+    "version": "0.0.78",
     "official": true,
     "downloads": 1187,
     "compatibility": "compatible"
@@ -515,8 +515,8 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-11-26",
-    "version": "0.0.157",
+    "time": "2026-11-29",
+    "version": "0.0.159",
     "official": true,
     "downloads": 10779,
     "compatibility": "compatible"
@@ -632,8 +632,8 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-11-24",
-    "version": "0.2.137",
+    "time": "2026-11-29",
+    "version": "0.2.139",
     "official": true,
     "downloads": 12590,
     "compatibility": "compatible"
@@ -659,8 +659,8 @@
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
     "description": "Don't show line numbers by default",
-    "time": "2026-11-24",
-    "version": "0.0.56",
+    "time": "2026-11-29",
+    "version": "0.0.57",
     "official": true,
     "downloads": 655,
     "compatibility": "compatible"
@@ -956,8 +956,8 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-11-24",
-    "version": "0.0.62",
+    "time": "2026-11-29",
+    "version": "0.0.63",
     "official": true,
     "downloads": 844,
     "compatibility": "compatible"
@@ -1028,8 +1028,8 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-11-24",
-    "version": "11.0.31",
+    "time": "2026-11-29",
+    "version": "11.0.32",
     "official": true,
     "downloads": 821,
     "compatibility": "compatible"
@@ -1055,8 +1055,8 @@
   "ep_padlist2": {
     "name": "ep_padlist2",
     "description": "Etherpad plugin to display a list of pads.",
-    "time": "2026-11-24",
-    "version": "2.1.94",
+    "time": "2026-11-29",
+    "version": "2.1.95",
     "official": true,
     "downloads": 1018,
     "compatibility": "compatible"
@@ -1190,8 +1190,8 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-11-24",
-    "version": "0.0.68",
+    "time": "2026-11-29",
+    "version": "0.0.69",
     "official": true,
     "downloads": 758,
     "compatibility": "compatible"
@@ -1226,8 +1226,8 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-11-24",
-    "version": "11.0.32",
+    "time": "2026-11-29",
+    "version": "11.0.34",
     "official": true,
     "downloads": 1208,
     "compatibility": "compatible"
@@ -1568,8 +1568,8 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-11-26",
-    "version": "2.5.59",
+    "time": "2026-11-29",
+    "version": "2.5.61",
     "official": true,
     "downloads": 9866,
     "compatibility": "compatible"

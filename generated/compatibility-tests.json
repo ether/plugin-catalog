@@ -532,17 +532,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_disable_change_author_name",
+    "pluginVersion": "0.0.78",
     "success": true,
     "status": "success",
-    "plugin": "ep_disable_change_author_name",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -798,17 +798,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_font_color",
+    "pluginVersion": "0.0.159",
     "success": true,
     "status": "success",
-    "plugin": "ep_font_color",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -980,17 +980,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_headings2",
+    "pluginVersion": "0.2.139",
     "success": true,
     "status": "success",
-    "plugin": "ep_headings2",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1022,17 +1022,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_hide_line_numbers",
+    "pluginVersion": "0.0.57",
     "success": true,
     "status": "success",
-    "plugin": "ep_hide_line_numbers",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1484,17 +1484,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_monospace_default",
+    "pluginVersion": "0.0.63",
     "success": true,
     "status": "success",
-    "plugin": "ep_monospace_default",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1596,17 +1596,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_pad_title",
+    "pluginVersion": "11.0.32",
     "success": true,
     "status": "success",
-    "plugin": "ep_pad_title",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1638,17 +1638,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_padlist2",
+    "pluginVersion": "2.1.95",
     "success": true,
     "status": "success",
-    "plugin": "ep_padlist2",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1848,17 +1848,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_prometheus",
+    "pluginVersion": "0.0.69",
     "success": true,
     "status": "success",
-    "plugin": "ep_prometheus",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1904,17 +1904,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_real_time_chat",
+    "pluginVersion": "11.0.34",
     "success": true,
     "status": "success",
-    "plugin": "ep_real_time_chat",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -2436,17 +2436,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_webrtc",
+    "pluginVersion": "2.5.61",
     "success": true,
     "status": "success",
-    "plugin": "ep_webrtc",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
