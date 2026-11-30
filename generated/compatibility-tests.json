@@ -154,17 +154,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_author_hover",
+    "pluginVersion": "11.0.41",
     "success": true,
     "status": "success",
-    "plugin": "ep_author_hover",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -1372,17 +1372,17 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_markdown",
+    "pluginVersion": "12.0.36",
     "success": true,
     "status": "success",
-    "plugin": "ep_markdown",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.22",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
