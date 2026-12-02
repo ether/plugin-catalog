@@ -141,7 +141,7 @@
     "ep_previewtable": "0.0.3",
     "ep_print": "11.0.32",
     "ep_promclient": "0.0.4",
-    "ep_prometheus": "0.0.69",
+    "ep_prometheus": "0.0.70",
     "ep_prometheus_exporter": "0.0.6",
     "ep_prompt_for_name": "1.0.71",
     "ep_public_view": "0.0.80",
