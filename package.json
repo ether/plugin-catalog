@@ -145,7 +145,7 @@
     "ep_prometheus_exporter": "0.0.6",
     "ep_prompt_for_name": "1.0.71",
     "ep_public_view": "0.0.81",
-    "ep_real_time_chat": "11.0.34",
+    "ep_real_time_chat": "11.0.35",
     "ep_reference": "0.1.20",
     "ep_resize": "0.0.18",
     "ep_rewrite_share_paths": "1.0.68",
