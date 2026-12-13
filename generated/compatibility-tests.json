@@ -85,7 +85,7 @@
   },
   {
     "plugin": "ep_align",
-    "pluginVersion": "11.0.63",
+    "pluginVersion": "11.0.75",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -99,7 +99,7 @@
   },
   {
     "plugin": "ep_announce",
-    "pluginVersion": "0.0.77",
+    "pluginVersion": "0.0.87",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -239,11 +239,11 @@
   },
   {
     "plugin": "ep_button_link",
-    "pluginVersion": "1.0.56",
+    "pluginVersion": "1.0.68",
     "success": true,
     "status": "success",
     "node": "24.22.3",
-    "etherpadVersion": "v3.3.22",
+    "etherpadVersion": "v3.3.26",
     "etherpadStarted": true,
     "pluginInstall": "success",
     "etherpadStartup": "success",
@@ -267,7 +267,7 @@
   },
   {
     "plugin": "ep_chat_log_join_leave",
-    "pluginVersion": "1.0.62",
+    "pluginVersion": "1.0.71",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -281,7 +281,7 @@
   },
   {
     "plugin": "ep_clear_authorship_no_prompt",
-    "pluginVersion": "0.0.74",
+    "pluginVersion": "0.0.84",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -365,7 +365,7 @@
   },
   {
     "plugin": "ep_copy_paste_select_all",
-    "pluginVersion": "0.0.82",
+    "pluginVersion": "0.0.83",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -463,7 +463,7 @@
   },
   {
     "plugin": "ep_define",
-    "pluginVersion": "0.0.74",
+    "pluginVersion": "0.0.75",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -505,7 +505,7 @@
   },
   {
     "plugin": "ep_desktop_notifications",
-    "pluginVersion": "11.0.55",
+    "pluginVersion": "11.0.56",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -533,7 +533,7 @@
   },
   {
     "plugin": "ep_disable_change_author_name",
-    "pluginVersion": "0.0.79",
+    "pluginVersion": "0.0.89",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -547,7 +547,7 @@
   },
   {
     "plugin": "ep_disable_chat",
-    "pluginVersion": "0.0.60",
+    "pluginVersion": "0.0.70",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -575,7 +575,7 @@
   },
   {
     "plugin": "ep_disable_drag_and_drop",
-    "pluginVersion": "0.0.72",
+    "pluginVersion": "0.0.82",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -617,7 +617,7 @@
   },
   {
     "plugin": "ep_disable_imports",
-    "pluginVersion": "1.0.67",
+    "pluginVersion": "1.0.68",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -631,7 +631,7 @@
   },
   {
     "plugin": "ep_disable_reset_authorship_colours",
-    "pluginVersion": "0.0.81",
+    "pluginVersion": "0.0.82",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -715,7 +715,7 @@
   },
   {
     "plugin": "ep_email_notifications",
-    "pluginVersion": "11.0.48",
+    "pluginVersion": "11.0.49",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -743,7 +743,7 @@
   },
   {
     "plugin": "ep_embedmedia",
-    "pluginVersion": "0.0.119",
+    "pluginVersion": "0.0.130",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -771,7 +771,7 @@
   },
   {
     "plugin": "ep_file_menu_toolbar",
-    "pluginVersion": "0.2.73",
+    "pluginVersion": "0.2.74",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -799,7 +799,7 @@
   },
   {
     "plugin": "ep_font_color",
-    "pluginVersion": "0.0.169",
+    "pluginVersion": "0.0.170",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -827,7 +827,7 @@
   },
   {
     "plugin": "ep_font_family",
-    "pluginVersion": "0.5.120",
+    "pluginVersion": "0.5.121",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -841,7 +841,7 @@
   },
   {
     "plugin": "ep_font_size",
-    "pluginVersion": "0.4.118",
+    "pluginVersion": "0.4.128",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -897,7 +897,7 @@
   },
   {
     "plugin": "ep_git_commit_saved_revision",
-    "pluginVersion": "11.0.43",
+    "pluginVersion": "11.0.44",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -939,7 +939,7 @@
   },
   {
     "plugin": "ep_hash_auth",
-    "pluginVersion": "11.0.38",
+    "pluginVersion": "11.0.39",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -953,7 +953,7 @@
   },
   {
     "plugin": "ep_headerauth",
-    "pluginVersion": "1.1.66",
+    "pluginVersion": "1.1.76",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -981,7 +981,7 @@
   },
   {
     "plugin": "ep_headings2",
-    "pluginVersion": "0.2.150",
+    "pluginVersion": "0.2.151",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -995,7 +995,7 @@
   },
   {
     "plugin": "ep_helmet",
-    "pluginVersion": "11.0.42",
+    "pluginVersion": "11.0.43",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1009,7 +1009,7 @@
   },
   {
     "plugin": "ep_help_bubbles",
-    "pluginVersion": "1.1.72",
+    "pluginVersion": "1.1.82",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1037,7 +1037,7 @@
   },
   {
     "plugin": "ep_hide_referrer",
-    "pluginVersion": "0.0.88",
+    "pluginVersion": "0.0.89",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1205,7 +1205,7 @@
   },
   {
     "plugin": "ep_invite_via_email",
-    "pluginVersion": "0.0.86",
+    "pluginVersion": "0.0.87",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1317,7 +1317,7 @@
   },
   {
     "plugin": "ep_list_pads",
-    "pluginVersion": "0.1.85",
+    "pluginVersion": "0.1.86",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1331,7 +1331,7 @@
   },
   {
     "plugin": "ep_loading_message",
-    "pluginVersion": "0.0.85",
+    "pluginVersion": "0.0.86",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1373,7 +1373,7 @@
   },
   {
     "plugin": "ep_markdown",
-    "pluginVersion": "12.0.48",
+    "pluginVersion": "12.0.50",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1401,7 +1401,7 @@
   },
   {
     "plugin": "ep_mathjax",
-    "pluginVersion": "2.0.72",
+    "pluginVersion": "2.0.73",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1485,7 +1485,7 @@
   },
   {
     "plugin": "ep_monospace_default",
-    "pluginVersion": "0.0.64",
+    "pluginVersion": "0.0.74",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1541,7 +1541,7 @@
   },
   {
     "plugin": "ep_offline_edit",
-    "pluginVersion": "0.0.91",
+    "pluginVersion": "0.0.92",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1555,7 +1555,7 @@
   },
   {
     "plugin": "ep_openid_connect",
-    "pluginVersion": "3.0.70",
+    "pluginVersion": "3.0.71",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1583,7 +1583,7 @@
   },
   {
     "plugin": "ep_pad_activity_nofication_in_title",
-    "pluginVersion": "0.1.80",
+    "pluginVersion": "0.1.81",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1597,7 +1597,7 @@
   },
   {
     "plugin": "ep_pad_title",
-    "pluginVersion": "11.0.42",
+    "pluginVersion": "11.0.43",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1639,7 +1639,7 @@
   },
   {
     "plugin": "ep_padlist2",
-    "pluginVersion": "2.1.96",
+    "pluginVersion": "2.1.106",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1751,7 +1751,7 @@
   },
   {
     "plugin": "ep_performance_test_hooks",
-    "pluginVersion": "0.0.66",
+    "pluginVersion": "0.0.76",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1779,7 +1779,7 @@
   },
   {
     "plugin": "ep_post_data",
-    "pluginVersion": "0.1.79",
+    "pluginVersion": "0.1.80",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1793,7 +1793,7 @@
   },
   {
     "plugin": "ep_prefer_color_scheme",
-    "pluginVersion": "0.0.58",
+    "pluginVersion": "0.0.68",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1821,7 +1821,7 @@
   },
   {
     "plugin": "ep_print",
-    "pluginVersion": "11.0.32",
+    "pluginVersion": "11.0.42",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1877,7 +1877,7 @@
   },
   {
     "plugin": "ep_prompt_for_name",
-    "pluginVersion": "1.0.73",
+    "pluginVersion": "1.0.83",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1891,7 +1891,7 @@
   },
   {
     "plugin": "ep_public_view",
-    "pluginVersion": "0.0.81",
+    "pluginVersion": "0.0.92",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1905,7 +1905,7 @@
   },
   {
     "plugin": "ep_real_time_chat",
-    "pluginVersion": "11.0.35",
+    "pluginVersion": "11.0.45",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1919,7 +1919,7 @@
   },
   {
     "plugin": "ep_reference",
-    "pluginVersion": "0.1.23",
+    "pluginVersion": "0.1.34",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1961,7 +1961,7 @@
   },
   {
     "plugin": "ep_right_to_left",
-    "pluginVersion": "0.0.69",
+    "pluginVersion": "0.0.70",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2045,7 +2045,7 @@
   },
   {
     "plugin": "ep_search",
-    "pluginVersion": "0.0.83",
+    "pluginVersion": "0.0.84",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2059,7 +2059,7 @@
   },
   {
     "plugin": "ep_set_title_on_pad",
-    "pluginVersion": "0.7.36",
+    "pluginVersion": "0.7.37",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2100,31 +2100,31 @@
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_show_whitespace",
+    "pluginVersion": "0.0.78",
     "success": true,
     "status": "success",
-    "plugin": "ep_show_whitespace",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.26",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
+    "plugin": "ep_simple_creator",
+    "pluginVersion": "0.0.7",
     "success": true,
     "status": "success",
-    "plugin": "ep_simple_creator",
-    "node": "24",
-    "etherpadVersion": "3.3.22",
+    "node": "24.22.3",
+    "etherpadVersion": "v3.3.26",
     "etherpadStarted": true,
+    "pluginInstall": "success",
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 0,
-    "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
   {
@@ -2143,7 +2143,7 @@
   },
   {
     "plugin": "ep_special_characters",
-    "pluginVersion": "0.0.72",
+    "pluginVersion": "0.0.82",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2171,7 +2171,7 @@
   },
   {
     "plugin": "ep_stable_authorid",
-    "pluginVersion": "1.0.54",
+    "pluginVersion": "1.0.64",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2185,7 +2185,7 @@
   },
   {
     "plugin": "ep_stats",
-    "pluginVersion": "0.0.88",
+    "pluginVersion": "0.0.89",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2199,7 +2199,7 @@
   },
   {
     "plugin": "ep_sticky_attributes",
-    "pluginVersion": "0.1.75",
+    "pluginVersion": "0.1.76",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2213,7 +2213,7 @@
   },
   {
     "plugin": "ep_subscript_and_superscript",
-    "pluginVersion": "0.3.107",
+    "pluginVersion": "0.3.109",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2255,7 +2255,7 @@
   },
   {
     "plugin": "ep_template_content",
-    "pluginVersion": "0.0.83",
+    "pluginVersion": "0.0.84",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2269,7 +2269,7 @@
   },
   {
     "plugin": "ep_test_line_attrib",
-    "pluginVersion": "0.0.68",
+    "pluginVersion": "0.0.78",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2283,7 +2283,7 @@
   },
   {
     "plugin": "ep_text_statistics",
-    "pluginVersion": "0.0.71",
+    "pluginVersion": "0.0.81",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2311,7 +2311,7 @@
   },
   {
     "plugin": "ep_themes",
-    "pluginVersion": "11.0.50",
+    "pluginVersion": "11.0.51",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2339,7 +2339,7 @@
   },
   {
     "plugin": "ep_timesliderdiff",
-    "pluginVersion": "0.0.84",
+    "pluginVersion": "0.0.85",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2367,7 +2367,7 @@
   },
   {
     "plugin": "ep_user_displayname",
-    "pluginVersion": "1.0.66",
+    "pluginVersion": "1.0.67",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2437,7 +2437,7 @@
   },
   {
     "plugin": "ep_webrtc",
-    "pluginVersion": "2.5.62",
+    "pluginVersion": "2.5.72",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2451,7 +2451,7 @@
   },
   {
     "plugin": "ep_what_have_i_missed",
-    "pluginVersion": "0.0.134",
+    "pluginVersion": "0.0.135",
     "success": true,
     "status": "success",
     "node": "24.22.3",
