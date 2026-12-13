@@ -19,7 +19,7 @@ install=success
 startup=skipped
 backend=skipped
 vitest=skipped
-if ! pnpm run plugins i "$plugin@$version"; then
+if ! timeout --kill-after=30s "${PLUGIN_INSTALL_TIMEOUT:-15m}" pnpm run plugins i "$plugin@$version"; then
   install=failure
 else
   setsid bin/run.sh &
@@ -31,8 +31,16 @@ else
     sleep 1
   done
   if [[ "$startup" == success ]]; then
-    if pnpm test; then backend=success; else backend=failure; fi
-    if (cd src && pnpm run test:vitest); then vitest=success; else vitest=failure; fi
+    if timeout --kill-after=30s "${PLUGIN_BACKEND_TEST_TIMEOUT:-30m}" pnpm test; then
+      backend=success
+    else
+      backend=failure
+    fi
+    if timeout --kill-after=30s "${PLUGIN_VITEST_TIMEOUT:-20m}" bash -lc 'cd src && pnpm run test:vitest'; then
+      vitest=success
+    else
+      vitest=failure
+    fi
   fi
 fi
 
