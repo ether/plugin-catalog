@@ -35,6 +35,11 @@ Compatibility results reflect the latest test and may refer to an older plugin
 version or Etherpad release. If testing or catalog generation fails, the workflow
 does not publish incomplete results.
 
+Catalog publishing uses the same GitHub App as Dependabot auto-merge. Configure
+the `DEPENDABOT_MERGE_APP_CLIENT_ID` variable and
+`DEPENDABOT_MERGE_APP_PRIVATE_KEY` secret, and allow the app to bypass the
+default branch ruleset for publishing.
+
 ## Local commands
 
 With Node.js 24 or newer:
