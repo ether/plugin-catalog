@@ -71,6 +71,7 @@ const success = [env.INSTALL, env.STARTUP, env.BACKEND, env.VITEST].every((v) =>
 const result = {
   plugin: env.PLUGIN,
   pluginVersion: env.PLUGIN_VERSION,
+  testedAt: new Date().toISOString(),
   success,
   status: success ? 'success' : 'failed',
   node: process.versions.node,

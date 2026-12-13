@@ -39,6 +39,10 @@ results for versions changed or removed during testing. The catalog reports
 `unknown` for versions without a matching result (including older results that
 do not record a plugin version). A subsequent push-triggered run tests updates
 that arrived during testing; results can still refer to an older Etherpad release.
+Results record when testing completed, so rerunning publication cannot overwrite
+a newer result for the same plugin version. Legacy results without timestamps
+are replaced by timestamped results; when neither result has a timestamp, the
+existing result is retained.
 If testing or catalog generation fails, the workflow does not publish incomplete
 results. Compatibility status is workflow-owned; changes to generated files alone
 do not trigger catalog publishing. Use a manual workflow run to refresh the results.

@@ -2,7 +2,7 @@
 
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { COMPATIBILITY_PATH, pluginsFromManifest, compatibilityByPlugin, writeAtomic } = require('./catalog');
+const { COMPATIBILITY_PATH, pluginsFromManifest, compatibilityByPlugin, validTestedAt, writeAtomic } = require('./catalog');
 
 function selectPlugins(current, statuses, full = false) {
   const existing = compatibilityByPlugin(statuses);
@@ -39,9 +39,18 @@ function mergeStatuses(currentManifest, existing, selected, results) {
         typeof result.success !== 'boolean' || result.pluginVersion !== expected.get(result.plugin)) {
       throw new Error(`Unexpected or duplicate compatibility result: ${result && result.plugin}`);
     }
+    if (result.testedAt !== undefined && !validTestedAt(result.testedAt)) {
+      throw new Error(`Invalid test timestamp for ${result.plugin}`);
+    }
     seen.add(result.plugin);
     if (current[result.plugin] === result.pluginVersion) {
-      merged.set(result.plugin, result);
+      const previous = merged.get(result.plugin);
+      if (!previous || previous.pluginVersion !== result.pluginVersion ||
+          (result.testedAt && (!previous.testedAt || result.testedAt > previous.testedAt))) {
+        merged.set(result.plugin, result);
+      } else {
+        console.log(`Keeping existing compatibility result for ${result.plugin}@${result.pluginVersion}`);
+      }
     } else {
       console.log(`Skipping stale compatibility result: ${result.plugin}@${result.pluginVersion}`);
     }
