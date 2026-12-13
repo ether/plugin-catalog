@@ -24,11 +24,13 @@ jobs:
     outputs:
       matrix: ${{ steps.select.outputs.matrix }}
       count: ${{ steps.select.outputs.count }}
+      sha: ${{ steps.select.outputs.sha }}
       tag: ${{ steps.release.outputs.tag }}
       pnpm: ${{ steps.release.outputs.pnpm }}
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v7
@@ -36,8 +38,10 @@ jobs:
           node-version: '24'
       - id: select
         env:
-          BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
-        run: node scripts/compatibility.js prepare
+          FULL_TEST: ${{ github.event_name != 'push' }}
+        run: |
+          node scripts/compatibility.js prepare
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7
         with:
           name: selection
@@ -68,6 +72,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ needs.prepare.outputs.sha }}
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
@@ -119,22 +124,25 @@ jobs:
           pattern: results-*
           path: artifacts/results
           merge-multiple: true
-      - name: Merge complete compatibility results
-        run: |
-          mkdir -p artifacts/results
-          node scripts/compatibility.js merge artifacts
-      - name: Generate catalog
+      - name: Merge complete compatibility results and publish catalog
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/catalog.js
-      - name: Commit catalog and status
+          BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add generated/plugins.json generated/compatibility-tests.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Update plugin catalog and compatibility status'
-          git pull --rebase origin "${{ github.event.repository.default_branch }}"
-          node scripts/compatibility.js verify artifacts
-          git push origin HEAD:"${{ github.event.repository.default_branch }}"
+          mkdir -p artifacts/results
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+            git switch --detach "refs/remotes/origin/$BRANCH"
+            node scripts/compatibility.js merge artifacts
+            node scripts/catalog.js
+            git add generated/plugins.json generated/compatibility-tests.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Update plugin catalog and compatibility status'
+            if git push origin "HEAD:refs/heads/$BRANCH"; then exit 0; fi
+            echo "Publish failed on attempt $attempt; refreshing the branch before retrying." >&2
+          done
+          echo "Could not publish the catalog after 5 attempts." >&2
+          exit 1

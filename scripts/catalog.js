@@ -82,7 +82,7 @@ function compatibilityByPlugin(statuses) {
       throw new Error('Invalid compatibility status entry');
     }
     if (result.has(status.plugin)) throw new Error(`Duplicate compatibility status: ${status.plugin}`);
-    result.set(status.plugin, status.success ? 'compatible' : 'failed');
+    result.set(status.plugin, status);
   }
   return result;
 }
@@ -106,6 +106,7 @@ async function generate(manifest, statuses, request = getJson) {
   }
   const records = await mapLimit(entries, 8, async ([name, version]) => {
     const encoded = encodeURIComponent(name);
+    const status = compatibility.get(name);
     const metadataResponse = await request(`https://registry.npmjs.org/${encoded}`);
     const metadata = await metadataResponse.json();
     const release = metadata.versions && metadata.versions[version];
@@ -123,7 +124,9 @@ async function generate(manifest, statuses, request = getJson) {
       version,
       official: official.has(name.toLowerCase()),
       downloads: downloadCounts.get(name),
-      compatibility: compatibility.get(name) || 'unknown',
+      compatibility: status?.pluginVersion === version
+        ? (status.success ? 'compatible' : 'failed')
+        : 'unknown',
     }];
   });
   return Object.fromEntries(records);
