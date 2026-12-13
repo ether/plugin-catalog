@@ -81,10 +81,19 @@ function compatibilityByPlugin(statuses) {
     if (!status || !PLUGIN_NAME.test(status.plugin) || typeof status.success !== 'boolean') {
       throw new Error('Invalid compatibility status entry');
     }
+    if (status.testedAt !== undefined && !validTestedAt(status.testedAt)) {
+      throw new Error(`Invalid test timestamp for ${status.plugin}`);
+    }
     if (result.has(status.plugin)) throw new Error(`Duplicate compatibility status: ${status.plugin}`);
-    result.set(status.plugin, status.success ? 'compatible' : 'failed');
+    result.set(status.plugin, status);
   }
   return result;
+}
+
+function validTestedAt(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(value)) return false;
+  const date = new Date(value);
+  return !Number.isNaN(date.getTime()) && date.toISOString() === value;
 }
 
 async function generate(manifest, statuses, request = getJson) {
@@ -106,6 +115,7 @@ async function generate(manifest, statuses, request = getJson) {
   }
   const records = await mapLimit(entries, 8, async ([name, version]) => {
     const encoded = encodeURIComponent(name);
+    const status = compatibility.get(name);
     const metadataResponse = await request(`https://registry.npmjs.org/${encoded}`);
     const metadata = await metadataResponse.json();
     const release = metadata.versions && metadata.versions[version];
@@ -123,7 +133,9 @@ async function generate(manifest, statuses, request = getJson) {
       version,
       official: official.has(name.toLowerCase()),
       downloads: downloadCounts.get(name),
-      compatibility: compatibility.get(name) || 'unknown',
+      compatibility: status?.pluginVersion === version
+        ? (status.success ? 'compatible' : 'failed')
+        : 'unknown',
     }];
   });
   return Object.fromEntries(records);
@@ -148,4 +160,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((error) => { console.error(error); process.exitCode = 1; });
-module.exports = { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, writeAtomic };
+module.exports = { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, validTestedAt, writeAtomic };

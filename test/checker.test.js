@@ -42,11 +42,15 @@ if [[ "$FAIL_STAGE" == backend && "$1" == test ]]; then exit 1; fi`);
       for (const [plugin, failure, success] of [
         ['ep_success', '', true], ['ep_install', 'install', false], ['ep_backend', 'backend', false],
       ]) {
+        const before = Date.now();
         const command = run(plugin, failure);
+        const after = Date.now();
         assert.equal(command.status, 0, command.stderr);
         const result = JSON.parse(await fs.readFile(path.join(results, `${plugin}.json`), 'utf8'));
         assert.equal(result.success, success);
         assert.equal(result.pluginVersion, '1.0.0');
+        assert.equal(new Date(result.testedAt).toISOString(), result.testedAt);
+        assert.ok(Date.parse(result.testedAt) >= before && Date.parse(result.testedAt) <= after);
         if (failure === 'install') assert.equal(result.pluginInstall, 'failure');
         if (failure === 'backend') assert.equal(result.backendTests, 'failure');
       }

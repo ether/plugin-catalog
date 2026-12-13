@@ -5,8 +5,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 const { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, writeAtomic } = require('../scripts/catalog');
-const { batches, mergeStatuses, selectChanges, selectPlugins, verifySnapshot } = require('../scripts/compatibility');
+const { batches, mergeStatuses, selectPlugins, verifySelection } = require('../scripts/compatibility');
 
 const response = (data, link = '') => ({
   json: async () => data,
@@ -50,16 +51,25 @@ function requestFixture(overrides = {}) {
   return { request, calls };
 }
 
-test('generates the required sorted catalog from pinned metadata and latest-known statuses', async () => {
+test('generates the required sorted catalog using only statuses for pinned versions', async () => {
   const fixture = requestFixture();
-  const catalog = await generate({ dependencies: { ep_other: '1.0.0', ep_first: '1.0.0' } },
-    [{ plugin: 'ep_first', success: false, pluginVersion: '0.9.0' }], fixture.request);
-  assert.deepEqual(Object.keys(catalog), ['ep_first', 'ep_other']);
+  const catalog = await generate({ dependencies: {
+    ep_other: '1.0.0', ep_first: '1.0.0', ep_old: '1.0.0', ep_legacy: '1.0.0', ep_pass: '1.0.0',
+  } }, [
+    { plugin: 'ep_first', success: false, pluginVersion: '1.0.0' },
+    { plugin: 'ep_old', success: true, pluginVersion: '0.9.0' },
+    { plugin: 'ep_legacy', success: true },
+    { plugin: 'ep_pass', success: true, pluginVersion: '1.0.0' },
+  ], fixture.request);
+  assert.deepEqual(Object.keys(catalog), ['ep_first', 'ep_legacy', 'ep_old', 'ep_other', 'ep_pass']);
   assert.deepEqual(catalog.ep_first, {
     name: 'ep_first', description: 'ep_first description', time: '2025-01-02', version: '1.0.0',
     official: true, downloads: 123, compatibility: 'failed',
   });
   assert.equal(catalog.ep_other.compatibility, 'unknown');
+  assert.equal(catalog.ep_old.compatibility, 'unknown');
+  assert.equal(catalog.ep_legacy.compatibility, 'unknown');
+  assert.equal(catalog.ep_pass.compatibility, 'compatible');
   assert.equal(catalog.ep_other.official, false);
   assert.equal(fixture.calls.filter((url) => url.includes('downloads/point')).length, 1);
   assert.ok(fixture.calls.includes('https://api.github.com/page2'));
@@ -128,14 +138,18 @@ test('atomic write replaces the destination and leaves no temporary file', async
   }
 });
 
-test('selects changed plugins and bounds the matrix to 200 batches', () => {
-  const previous = { dependencies: { ep_a: '1.0.0', ep_b: '1.0.0', ep_removed: '1.0.0' } };
-  const current = { dependencies: { ep_a: '1.0.1', ep_b: '1.0.0', ep_c: '2.0.0' } };
-  assert.deepEqual(selectPlugins(current, previous), [['ep_a', '1.0.1'], ['ep_c', '2.0.0']]);
-  assert.deepEqual(selectChanges(current, current, { ep_a: { version: '1.0.0' }, ep_b: { version: '1.0.0' } }),
-    [['ep_a', '1.0.1'], ['ep_c', '2.0.0']]);
-  verifySnapshot(current, pluginsFromManifest(current));
-  assert.throws(() => verifySnapshot(current, pluginsFromManifest(previous)), /changed during/);
+test('selects all untested versions and bounds the matrix to 200 batches', () => {
+  const current = { dependencies: { ep_a: '1.0.1', ep_b: '1.0.0', ep_c: '2.0.0', ep_d: '1.0.0' } };
+  const statuses = [
+    { plugin: 'ep_a', pluginVersion: '1.0.0', success: true },
+    { plugin: 'ep_b', pluginVersion: '1.0.0', success: false },
+    { plugin: 'ep_d', success: true },
+  ];
+  assert.deepEqual(selectPlugins(current, statuses), [['ep_a', '1.0.1'], ['ep_c', '2.0.0'], ['ep_d', '1.0.0']]);
+  assert.deepEqual(selectPlugins(current, statuses, true), pluginsFromManifest(current));
+  verifySelection([['ep_a', '1.0.1']], pluginsFromManifest(current));
+  assert.throws(() => verifySelection([['ep_a', '1.0.0']], pluginsFromManifest(current)), /selection snapshot/);
+  assert.throws(() => verifySelection([['ep_a', '1.0.1'], ['ep_a', '1.0.1']], pluginsFromManifest(current)), /selection snapshot/);
   const entries = Array.from({ length: 1001 }, (_, i) => [`ep_${i}`, '1.0.0']);
   const groups = batches(entries);
   assert.ok(groups.length <= 200);
@@ -150,6 +164,86 @@ test('merges complete results, preserves untested entries, and rejects stale or 
   const result = { plugin: 'ep_a', pluginVersion: '1.0.1', success: false };
   assert.deepEqual(mergeStatuses(manifest, existing, selected, [result]), [result, existing[1]]);
   assert.throws(() => mergeStatuses(manifest, existing, selected, []), /Incomplete/);
-  assert.throws(() => mergeStatuses(manifest, existing, selected, [{ ...result, pluginVersion: '1.0.0' }]), /stale/);
+  assert.throws(() => mergeStatuses(manifest, existing, selected, [{ ...result, pluginVersion: '1.0.0' }]), /Unexpected/);
   assert.throws(() => mergeStatuses(manifest, existing, selected, [result, result]), /duplicate/);
+});
+
+test('keeps matching results and queues changed or newly added versions after a concurrent update', () => {
+  const manifest = { dependencies: { ep_a: '1.0.2', ep_b: '1.0.0', ep_new: '1.0.0' } };
+  const existing = [{ plugin: 'ep_a', pluginVersion: '1.0.0', success: true }];
+  const selected = [['ep_a', '1.0.1'], ['ep_b', '1.0.0'], ['ep_removed', '1.0.0']];
+  const results = selected.map(([plugin, pluginVersion]) => ({ plugin, pluginVersion, success: true }));
+  const merged = mergeStatuses(manifest, existing, selected, results);
+  assert.deepEqual(merged, [existing[0], results[1]]);
+  assert.deepEqual(selectPlugins(manifest, merged), [['ep_a', '1.0.2'], ['ep_new', '1.0.0']]);
+  assert.throws(() => mergeStatuses(manifest, existing, selected, results.slice(0, 2)), /Incomplete/);
+});
+
+test('preserves newer same-version results when older artifacts are republished after another manifest change', () => {
+  const manifest = { dependencies: { ep_a: '1.0.0', ep_b: '2.0.0' } };
+  const selected = [['ep_a', '1.0.0'], ['ep_b', '1.0.0']];
+  const older = { plugin: 'ep_a', pluginVersion: '1.0.0', success: false, testedAt: '2026-01-01T10:00:00.000Z' };
+  const newer = { plugin: 'ep_a', pluginVersion: '1.0.0', success: true, testedAt: '2026-01-02T10:00:00.000Z' };
+  const stale = { plugin: 'ep_b', pluginVersion: '1.0.0', success: false, testedAt: '2026-01-01T10:00:01.000Z' };
+  const currentB = { plugin: 'ep_b', pluginVersion: '2.0.0', success: true, testedAt: '2026-01-02T10:00:01.000Z' };
+  const merged = mergeStatuses(manifest, [newer, currentB], selected, [older, stale]);
+  assert.deepEqual(merged, [newer, currentB]);
+  assert.deepEqual(mergeStatuses(manifest, merged, selected, [older, stale]), merged);
+  assert.deepEqual(mergeStatuses(manifest, [older, currentB], selected, [newer, stale]), [newer, currentB]);
+  assert.deepEqual(mergeStatuses(manifest, [newer, currentB], selected, [{ ...older, testedAt: newer.testedAt }, stale]),
+    [newer, currentB]);
+});
+
+test('handles legacy results without provenance conservatively and rejects invalid timestamps', () => {
+  const manifest = { dependencies: { ep_a: '1.0.0' } };
+  const selected = [['ep_a', '1.0.0']];
+  const legacy = { plugin: 'ep_a', pluginVersion: '1.0.0', success: false };
+  const timestamped = { ...legacy, success: true, testedAt: '2026-01-02T10:00:00.000Z' };
+  assert.deepEqual(mergeStatuses(manifest, [legacy], selected, [timestamped]), [timestamped]);
+  assert.deepEqual(mergeStatuses(manifest, [timestamped], selected, [legacy]), [timestamped]);
+  assert.deepEqual(mergeStatuses(manifest, [legacy], selected, [{ ...legacy, success: true }]), [legacy]);
+  assert.deepEqual(mergeStatuses(manifest, [{ ...legacy, pluginVersion: '0.9.0' }], selected, [legacy]), [legacy]);
+  for (const testedAt of ['invalid', '2026-02-30T10:00:00.000Z', null]) {
+    assert.throws(() => mergeStatuses(manifest, [], selected, [{ ...legacy, testedAt }]), /Invalid test timestamp/);
+    assert.throws(() => mergeStatuses(manifest, [{ ...legacy, testedAt }], selected, [timestamped]), /Invalid test timestamp/);
+  }
+});
+
+test('prepares and merges run artifacts after the manifest advances', async () => {
+  const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'compatibility-workflow-'));
+  try {
+    await fs.mkdir(path.join(directory, 'scripts'));
+    await fs.mkdir(path.join(directory, 'generated'));
+    await fs.mkdir(path.join(directory, 'artifacts', 'selection'), { recursive: true });
+    await fs.mkdir(path.join(directory, 'artifacts', 'results'));
+    for (const file of ['catalog.js', 'compatibility.js']) {
+      await fs.copyFile(path.join(__dirname, '..', 'scripts', file), path.join(directory, 'scripts', file));
+    }
+    const writeJson = (file, value) => fs.writeFile(path.join(directory, file), JSON.stringify(value));
+    await writeJson('package.json', { dependencies: { ep_a: '1.0.0', ep_b: '1.0.0' } });
+    await writeJson('generated/compatibility-tests.json', []);
+    const output = path.join(directory, 'output');
+    execFileSync(process.execPath, ['scripts/compatibility.js', 'prepare'], {
+      cwd: directory, env: { ...process.env, GITHUB_OUTPUT: output, FULL_TEST: 'false' },
+    });
+    const selection = JSON.parse(await fs.readFile(path.join(directory, 'selected-plugins.json')));
+    assert.deepEqual(selection.selected, [['ep_a', '1.0.0'], ['ep_b', '1.0.0']]);
+    await writeJson('artifacts/selection/selected-plugins.json', selection);
+    await writeJson('artifacts/results/a.json', { plugin: 'ep_a', pluginVersion: '1.0.0', success: true });
+    const olderB = { plugin: 'ep_b', pluginVersion: '1.0.0', success: false, testedAt: '2026-01-01T00:00:00.000Z' };
+    const newerB = { ...olderB, success: true, testedAt: '2026-01-02T00:00:00.000Z' };
+    await writeJson('artifacts/results/b.json', olderB);
+    const current = { dependencies: { ep_a: '1.0.1', ep_b: '1.0.0', ep_c: '1.0.0' } };
+    await writeJson('package.json', current);
+    execFileSync(process.execPath, ['scripts/compatibility.js', 'merge', 'artifacts'], { cwd: directory });
+    const merged = JSON.parse(await fs.readFile(path.join(directory, 'generated', 'compatibility-tests.json')));
+    assert.deepEqual(merged, [olderB]);
+    assert.deepEqual(selectPlugins(current, merged), [['ep_a', '1.0.1'], ['ep_c', '1.0.0']]);
+    await writeJson('generated/compatibility-tests.json', [newerB]);
+    execFileSync(process.execPath, ['scripts/compatibility.js', 'merge', 'artifacts'], { cwd: directory });
+    const republished = JSON.parse(await fs.readFile(path.join(directory, 'generated', 'compatibility-tests.json')));
+    assert.deepEqual(republished, [newerB]);
+  } finally {
+    await fs.rm(directory, { recursive: true, force: true });
+  }
 });

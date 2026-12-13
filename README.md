@@ -29,13 +29,23 @@ that a package is safe. An OSV error fails the check. Configure **Check direct
 plugins for malware** as a required branch-protection check to prevent a queued
 auto-merge from bypassing a later scan.
 
-Changed plugins are compatibility-tested after merging, not on pull requests.
-All plugins are tested weekly, and the workflow can also be started manually.
-Compatibility results reflect the latest test and may refer to an older plugin
-version or Etherpad release. If testing or catalog generation fails, the workflow
-does not publish incomplete results. Compatibility status is workflow-owned;
-changes to generated files alone do not trigger catalog publishing. Use a manual
-workflow run to refresh the results.
+Plugins without a compatibility result for their pinned version are tested after
+merging, not on pull requests. Queued runs check the latest default branch and
+select all versions still needing a result, including updates from earlier runs.
+All plugins are tested weekly, and a manual run also tests all plugins.
+
+Publishing retains results that still match the current manifest and ignores
+results for versions changed or removed during testing. The catalog reports
+`unknown` for versions without a matching result (including older results that
+do not record a plugin version). A subsequent push-triggered run tests updates
+that arrived during testing; results can still refer to an older Etherpad release.
+Results record when testing completed, so rerunning publication cannot overwrite
+a newer result for the same plugin version. Legacy results without timestamps
+are replaced by timestamped results; when neither result has a timestamp, the
+existing result is retained.
+If testing or catalog generation fails, the workflow does not publish incomplete
+results. Compatibility status is workflow-owned; changes to generated files alone
+do not trigger catalog publishing. Use a manual workflow run to refresh the results.
 
 Catalog publishing uses the same GitHub App as Dependabot auto-merge. Configure
 the `DEPENDABOT_MERGE_APP_CLIENT_ID` variable and
