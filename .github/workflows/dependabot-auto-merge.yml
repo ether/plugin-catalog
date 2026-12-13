@@ -38,6 +38,9 @@ jobs:
 
   merge:
     needs: malware-check
+    concurrency:
+      group: dependabot-auto-merge
+      queue: max
     if: >-
       github.event_name == 'pull_request_target' &&
       github.actor == 'dependabot[bot]' &&
