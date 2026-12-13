@@ -92,17 +92,17 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-11-30",
-    "version": "11.0.39",
+    "time": "2026-12-11",
+    "version": "11.0.48",
     "official": true,
     "downloads": 3605,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-10",
-    "version": "11.0.52",
+    "time": "2026-12-11",
+    "version": "11.0.53",
     "official": true,
     "downloads": 11731,
     "compatibility": "compatible"
@@ -110,11 +110,11 @@
   "ep_author_neat2": {
     "name": "ep_author_neat2",
     "description": "Etherpad plugin that uses colored underlines instead of colored backgrounds to indicate authorship.",
-    "time": "2026-12-10",
-    "version": "2.0.70",
+    "time": "2026-12-11",
+    "version": "2.0.71",
     "official": true,
     "downloads": 3244,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_authorship_toggle": {
     "name": "ep_authorship_toggle",
@@ -191,8 +191,8 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-11-30",
-    "version": "0.0.70",
+    "time": "2026-12-11",
+    "version": "0.0.80",
     "official": true,
     "downloads": 3146,
     "compatibility": "compatible"
@@ -204,7 +204,7 @@
     "version": "4.2.5",
     "official": false,
     "downloads": 340,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_colibris_full_width": {
     "name": "ep_colibris_full_width",
@@ -218,11 +218,11 @@
   "ep_comments_page": {
     "name": "ep_comments_page",
     "description": "Adds comments on sidebar and link it to the text.  For no-skin use ep_page_view.",
-    "time": "2026-11-30",
-    "version": "11.1.41",
+    "time": "2026-12-11",
+    "version": "11.1.52",
     "official": true,
     "downloads": 8777,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_content_title": {
     "name": "ep_content_title",
@@ -263,8 +263,8 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-10",
-    "version": "3.1.81",
+    "time": "2026-12-11",
+    "version": "3.1.82",
     "official": true,
     "downloads": 8165,
     "compatibility": "compatible"
@@ -276,7 +276,7 @@
     "version": "1.0.4",
     "official": false,
     "downloads": 216,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_data_tables": {
     "name": "ep_data_tables",
@@ -321,7 +321,7 @@
     "version": "0.0.11",
     "official": false,
     "downloads": 442,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
@@ -380,8 +380,8 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-09",
-    "version": "0.0.92",
+    "time": "2026-12-11",
+    "version": "0.0.93",
     "official": true,
     "downloads": 3476,
     "compatibility": "compatible"
@@ -393,7 +393,7 @@
     "version": "0.0.34",
     "official": false,
     "downloads": 147,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_disable_imports": {
     "name": "ep_disable_imports",
@@ -452,8 +452,8 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-10",
-    "version": "1.0.71",
+    "time": "2026-12-12",
+    "version": "1.0.73",
     "official": true,
     "downloads": 3787,
     "compatibility": "compatible"
@@ -659,8 +659,8 @@
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
     "description": "Don't show line numbers by default",
-    "time": "2026-12-10",
-    "version": "0.0.67",
+    "time": "2026-12-11",
+    "version": "0.0.68",
     "official": true,
     "downloads": 3110,
     "compatibility": "compatible"
@@ -677,8 +677,8 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-11-30",
-    "version": "0.1.21",
+    "time": "2026-12-12",
+    "version": "0.1.32",
     "official": true,
     "downloads": 4257,
     "compatibility": "failed"
@@ -749,8 +749,8 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-10",
-    "version": "0.2.83",
+    "time": "2026-12-11",
+    "version": "0.2.84",
     "official": true,
     "downloads": 3534,
     "compatibility": "compatible"
@@ -825,7 +825,7 @@
     "version": "0.4.36",
     "official": false,
     "downloads": 629,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_line_spacing": {
     "name": "ep_line_spacing",
@@ -983,8 +983,8 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-10",
-    "version": "11.0.46",
+    "time": "2026-12-11",
+    "version": "11.0.47",
     "official": true,
     "downloads": 4449,
     "compatibility": "compatible"
@@ -1014,7 +1014,7 @@
     "version": "0.1.0",
     "official": false,
     "downloads": 161,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_pad_activity_nofication_in_title": {
     "name": "ep_pad_activity_nofication_in_title",
@@ -1190,8 +1190,8 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-10",
-    "version": "0.0.79",
+    "time": "2026-12-11",
+    "version": "0.0.80",
     "official": true,
     "downloads": 3149,
     "compatibility": "compatible"
@@ -1253,8 +1253,8 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-11-30",
-    "version": "1.0.70",
+    "time": "2026-12-11",
+    "version": "1.0.79",
     "official": true,
     "downloads": 2845,
     "compatibility": "compatible"
@@ -1280,8 +1280,8 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-10",
-    "version": "11.0.47",
+    "time": "2026-12-11",
+    "version": "11.0.48",
     "official": true,
     "downloads": 3097,
     "compatibility": "compatible"
@@ -1293,7 +1293,7 @@
     "version": "0.2.1",
     "official": false,
     "downloads": 231,
-    "compatibility": "compatible"
+    "compatibility": "failed"
   },
   "ep_script_elements": {
     "name": "ep_script_elements",
@@ -1388,8 +1388,8 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-11-30",
-    "version": "0.0.121",
+    "time": "2026-12-11",
+    "version": "0.0.131",
     "official": true,
     "downloads": 11619,
     "compatibility": "compatible"
@@ -1442,8 +1442,8 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-10",
-    "version": "0.4.23",
+    "time": "2026-12-11",
+    "version": "0.4.24",
     "official": true,
     "downloads": 12736,
     "compatibility": "compatible"
@@ -1586,8 +1586,8 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-11-30",
-    "version": "11.0.43",
+    "time": "2026-12-11",
+    "version": "11.0.53",
     "official": true,
     "downloads": 3751,
     "compatibility": "compatible"
