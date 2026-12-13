@@ -11,6 +11,22 @@ cleanup() {
 }
 trap cleanup EXIT
 
+run_with_timeout() {
+  local duration="$1"
+  shift
+  timeout --kill-after=30s "$duration" "$@"
+}
+
+handle_timeout_rc() {
+  local rc="$1"
+  local stage="$2"
+  if [[ "$rc" -eq 125 ]]; then
+    echo "Invalid timeout configuration for $stage stage." >&2
+    exit 2
+  fi
+  return 0
+}
+
 git clone --quiet --depth 1 --branch "$ETHERPAD_TAG" https://github.com/ether/etherpad.git "$workdir/etherpad"
 cd "$workdir/etherpad"
 bin/installDeps.sh
@@ -19,9 +35,7 @@ install=success
 startup=skipped
 backend=skipped
 vitest=skipped
-if ! pnpm run plugins i "$plugin@$version"; then
-  install=failure
-else
+if run_with_timeout "${PLUGIN_INSTALL_TIMEOUT:-15m}" pnpm run plugins i "$plugin@$version"; then
   setsid bin/run.sh &
   pid=$!
   startup=failure
@@ -31,9 +45,22 @@ else
     sleep 1
   done
   if [[ "$startup" == success ]]; then
-    if pnpm test; then backend=success; else backend=failure; fi
-    if (cd src && pnpm run test:vitest); then vitest=success; else vitest=failure; fi
+    if run_with_timeout "${PLUGIN_BACKEND_TEST_TIMEOUT:-30m}" pnpm test; then
+      backend=success
+    else
+      handle_timeout_rc "$?" "backend test"
+      backend=failure
+    fi
+    if (cd src && run_with_timeout "${PLUGIN_VITEST_TIMEOUT:-20m}" pnpm run test:vitest); then
+      vitest=success
+    else
+      handle_timeout_rc "$?" "vitest"
+      vitest=failure
+    fi
   fi
+else
+  handle_timeout_rc "$?" "plugin install"
+  install=failure
 fi
 
 export PLUGIN="$plugin" PLUGIN_VERSION="$version" INSTALL="$install" STARTUP="$startup" BACKEND="$backend" VITEST="$vitest"
