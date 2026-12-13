@@ -96,7 +96,7 @@
     "version": "11.0.48",
     "official": true,
     "downloads": 3605,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -114,7 +114,7 @@
     "version": "2.0.71",
     "official": true,
     "downloads": 3244,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_authorship_toggle": {
     "name": "ep_authorship_toggle",
@@ -222,7 +222,7 @@
     "version": "11.1.52",
     "official": true,
     "downloads": 8777,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_content_title": {
     "name": "ep_content_title",
