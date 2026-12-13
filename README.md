@@ -33,7 +33,9 @@ Changed plugins are compatibility-tested after merging, not on pull requests.
 All plugins are tested weekly, and the workflow can also be started manually.
 Compatibility results reflect the latest test and may refer to an older plugin
 version or Etherpad release. If testing or catalog generation fails, the workflow
-does not publish incomplete results.
+does not publish incomplete results. Compatibility status is workflow-owned;
+changes to generated files alone do not trigger catalog publishing. Use a manual
+workflow run to refresh the results.
 
 Catalog publishing uses the same GitHub App as Dependabot auto-merge. Configure
 the `DEPENDABOT_MERGE_APP_CLIENT_ID` variable and

@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - package.json
-      - generated/compatibility-tests.json
       - scripts/**
       - .github/workflows/catalog.yml
   schedule:
