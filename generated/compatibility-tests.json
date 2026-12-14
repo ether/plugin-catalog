@@ -2,7 +2,7 @@
   {
     "plugin": "ep_aa_file_menu_toolbar",
     "pluginVersion": "0.2.20",
-    "testedAt": "2026-12-13T14:13:25.829Z",
+    "testedAt": "2026-12-14T19:17:16.525Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -17,7 +17,7 @@
   {
     "plugin": "ep_add_hyperlink",
     "pluginVersion": "0.0.2",
-    "testedAt": "2026-12-13T14:12:55.594Z",
+    "testedAt": "2026-12-14T19:17:20.602Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -32,7 +32,7 @@
   {
     "plugin": "ep_adminpads3",
     "pluginVersion": "3.0.22",
-    "testedAt": "2026-12-13T14:13:28.730Z",
+    "testedAt": "2026-12-14T19:17:12.431Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -47,7 +47,7 @@
   {
     "plugin": "ep_ai_chat",
     "pluginVersion": "1.2.5",
-    "testedAt": "2026-12-13T14:13:27.259Z",
+    "testedAt": "2026-12-14T19:17:12.201Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -62,7 +62,7 @@
   {
     "plugin": "ep_ai_core",
     "pluginVersion": "1.1.0",
-    "testedAt": "2026-12-13T14:12:54.002Z",
+    "testedAt": "2026-12-14T19:17:21.232Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -77,7 +77,7 @@
   {
     "plugin": "ep_ai_mcp",
     "pluginVersion": "1.0.5",
-    "testedAt": "2026-12-13T14:13:19.955Z",
+    "testedAt": "2026-12-14T19:17:22.359Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -92,6 +92,7 @@
   {
     "plugin": "ep_align",
     "pluginVersion": "11.0.75",
+    "testedAt": "2026-12-14T19:17:18.948Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -106,6 +107,7 @@
   {
     "plugin": "ep_announce",
     "pluginVersion": "0.0.87",
+    "testedAt": "2026-12-14T19:17:12.996Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -120,7 +122,7 @@
   {
     "plugin": "ep_auth_citizenos",
     "pluginVersion": "1.0.15",
-    "testedAt": "2026-12-13T14:12:49.181Z",
+    "testedAt": "2026-12-14T19:16:32.707Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -135,7 +137,7 @@
   {
     "plugin": "ep_auth_session",
     "pluginVersion": "1.1.2",
-    "testedAt": "2026-12-13T14:13:27.912Z",
+    "testedAt": "2026-12-14T19:17:17.278Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -150,7 +152,7 @@
   {
     "plugin": "ep_author_follow",
     "pluginVersion": "11.0.48",
-    "testedAt": "2026-12-13T14:48:54.252Z",
+    "testedAt": "2026-12-14T19:17:14.797Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -165,7 +167,7 @@
   {
     "plugin": "ep_author_hover",
     "pluginVersion": "11.0.53",
-    "testedAt": "2026-12-13T14:13:30.669Z",
+    "testedAt": "2026-12-14T19:17:19.462Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -180,7 +182,7 @@
   {
     "plugin": "ep_author_neat2",
     "pluginVersion": "2.0.71",
-    "testedAt": "2026-12-13T14:48:46.921Z",
+    "testedAt": "2026-12-14T19:17:16.233Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -195,7 +197,7 @@
   {
     "plugin": "ep_authorship_toggle",
     "pluginVersion": "0.0.9",
-    "testedAt": "2026-12-13T14:13:33.578Z",
+    "testedAt": "2026-12-14T19:17:19.830Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -210,7 +212,7 @@
   {
     "plugin": "ep_back_button2",
     "pluginVersion": "0.4.0",
-    "testedAt": "2026-12-13T14:12:09.849Z",
+    "testedAt": "2026-12-14T19:16:23.092Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -225,7 +227,7 @@
   {
     "plugin": "ep_bookmark",
     "pluginVersion": "2.0.0",
-    "testedAt": "2026-12-13T14:12:51.215Z",
+    "testedAt": "2026-12-14T19:17:08.949Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -240,7 +242,7 @@
   {
     "plugin": "ep_bounded_timeslider_api",
     "pluginVersion": "0.1.0",
-    "testedAt": "2026-12-13T14:13:21.463Z",
+    "testedAt": "2026-12-14T19:17:05.065Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -255,6 +257,7 @@
   {
     "plugin": "ep_button_link",
     "pluginVersion": "1.0.68",
+    "testedAt": "2026-12-14T19:17:14.948Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -269,7 +272,7 @@
   {
     "plugin": "ep_catalog_plugin",
     "pluginVersion": "0.1.1",
-    "testedAt": "2026-12-13T14:12:58.593Z",
+    "testedAt": "2026-12-14T19:17:13.450Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -284,6 +287,7 @@
   {
     "plugin": "ep_chat_log_join_leave",
     "pluginVersion": "1.0.71",
+    "testedAt": "2026-12-14T19:17:12.345Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -298,6 +302,7 @@
   {
     "plugin": "ep_clear_authorship_no_prompt",
     "pluginVersion": "0.0.84",
+    "testedAt": "2026-12-14T19:17:38.815Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -312,7 +317,7 @@
   {
     "plugin": "ep_clear_formatting",
     "pluginVersion": "0.0.80",
-    "testedAt": "2026-12-13T14:13:18.952Z",
+    "testedAt": "2026-12-14T19:17:54.586Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -327,7 +332,7 @@
   {
     "plugin": "ep_cloudron",
     "pluginVersion": "4.2.5",
-    "testedAt": "2026-12-13T14:12:57.486Z",
+    "testedAt": "2026-12-14T19:18:44.433Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -342,7 +347,7 @@
   {
     "plugin": "ep_colibris_full_width",
     "pluginVersion": "0.0.8",
-    "testedAt": "2026-12-13T14:13:28.860Z",
+    "testedAt": "2026-12-14T19:18:42.764Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -357,7 +362,7 @@
   {
     "plugin": "ep_comments_page",
     "pluginVersion": "11.1.52",
-    "testedAt": "2026-12-13T14:49:22.851Z",
+    "testedAt": "2026-12-14T19:18:48.615Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -372,7 +377,7 @@
   {
     "plugin": "ep_content_title",
     "pluginVersion": "0.4.2",
-    "testedAt": "2026-12-13T14:12:40.647Z",
+    "testedAt": "2026-12-14T19:17:55.318Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -387,6 +392,7 @@
   {
     "plugin": "ep_copy_paste_select_all",
     "pluginVersion": "0.0.83",
+    "testedAt": "2026-12-14T19:18:47.472Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -401,7 +407,7 @@
   {
     "plugin": "ep_countable",
     "pluginVersion": "0.0.15",
-    "testedAt": "2026-12-13T14:13:00.316Z",
+    "testedAt": "2026-12-14T19:18:48.775Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -416,7 +422,7 @@
   {
     "plugin": "ep_current_user",
     "pluginVersion": "1.0.1",
-    "testedAt": "2026-12-13T14:12:57.981Z",
+    "testedAt": "2026-12-14T19:18:31.883Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -431,7 +437,7 @@
   {
     "plugin": "ep_cursortrace",
     "pluginVersion": "3.1.82",
-    "testedAt": "2026-12-13T14:13:44.730Z",
+    "testedAt": "2026-12-14T19:18:44.961Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -446,7 +452,7 @@
   {
     "plugin": "ep_custom_inline_toolbar",
     "pluginVersion": "1.0.4",
-    "testedAt": "2026-12-13T14:23:54.627Z",
+    "testedAt": "2026-12-14T19:28:15.564Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -461,7 +467,7 @@
   {
     "plugin": "ep_data_tables",
     "pluginVersion": "0.1.0",
-    "testedAt": "2026-12-13T14:14:24.296Z",
+    "testedAt": "2026-12-14T19:18:40.439Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -476,7 +482,7 @@
   {
     "plugin": "ep_default_colors_off",
     "pluginVersion": "0.0.2",
-    "testedAt": "2026-12-13T14:14:17.706Z",
+    "testedAt": "2026-12-14T19:18:48.809Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -491,6 +497,7 @@
   {
     "plugin": "ep_define",
     "pluginVersion": "0.0.75",
+    "testedAt": "2026-12-14T19:18:47.603Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -505,7 +512,7 @@
   {
     "plugin": "ep_delete_after_delay",
     "pluginVersion": "0.0.36",
-    "testedAt": "2026-12-13T14:14:28.721Z",
+    "testedAt": "2026-12-14T19:18:49.217Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -520,7 +527,7 @@
   {
     "plugin": "ep_delete_empty_pads",
     "pluginVersion": "0.0.11",
-    "testedAt": "2026-12-13T14:14:23.199Z",
+    "testedAt": "2026-12-14T19:18:51.706Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -535,6 +542,7 @@
   {
     "plugin": "ep_desktop_notifications",
     "pluginVersion": "11.0.56",
+    "testedAt": "2026-12-14T19:18:44.218Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -549,7 +557,7 @@
   {
     "plugin": "ep_dg_auth",
     "pluginVersion": "0.0.3",
-    "testedAt": "2026-12-13T14:14:38.096Z",
+    "testedAt": "2026-12-14T19:18:49.630Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -564,6 +572,7 @@
   {
     "plugin": "ep_disable_change_author_name",
     "pluginVersion": "0.0.89",
+    "testedAt": "2026-12-14T19:18:53.701Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -578,6 +587,7 @@
   {
     "plugin": "ep_disable_chat",
     "pluginVersion": "0.0.70",
+    "testedAt": "2026-12-14T19:18:45.707Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -592,7 +602,7 @@
   {
     "plugin": "ep_disable_delete_button",
     "pluginVersion": "0.0.2",
-    "testedAt": "2026-12-13T14:14:17.222Z",
+    "testedAt": "2026-12-14T19:18:55.998Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -607,6 +617,7 @@
   {
     "plugin": "ep_disable_drag_and_drop",
     "pluginVersion": "0.0.82",
+    "testedAt": "2026-12-14T19:19:25.110Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -621,7 +632,7 @@
   {
     "plugin": "ep_disable_error_messages",
     "pluginVersion": "0.0.93",
-    "testedAt": "2026-12-13T14:14:47.132Z",
+    "testedAt": "2026-12-14T19:19:24.248Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -636,7 +647,7 @@
   {
     "plugin": "ep_disable_import_export_buttons",
     "pluginVersion": "0.0.34",
-    "testedAt": "2026-12-13T14:14:45.768Z",
+    "testedAt": "2026-12-14T19:20:16.864Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -651,6 +662,7 @@
   {
     "plugin": "ep_disable_imports",
     "pluginVersion": "1.0.68",
+    "testedAt": "2026-12-14T19:20:17.354Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -665,6 +677,7 @@
   {
     "plugin": "ep_disable_reset_authorship_colours",
     "pluginVersion": "0.0.82",
+    "testedAt": "2026-12-14T19:20:21.635Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -679,7 +692,7 @@
   {
     "plugin": "ep_discordauth",
     "pluginVersion": "0.1.2",
-    "testedAt": "2026-12-13T14:45:26.908Z",
+    "testedAt": "2026-12-14T19:49:49.832Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -694,7 +707,7 @@
   {
     "plugin": "ep_divider_line",
     "pluginVersion": "1.0.1",
-    "testedAt": "2026-12-13T14:16:14.829Z",
+    "testedAt": "2026-12-14T19:20:27.376Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -709,7 +722,7 @@
   {
     "plugin": "ep_dm_demo",
     "pluginVersion": "0.0.24",
-    "testedAt": "2026-12-13T14:16:14.899Z",
+    "testedAt": "2026-12-14T19:20:41.652Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -724,7 +737,7 @@
   {
     "plugin": "ep_docx_html_customizer",
     "pluginVersion": "0.1.76",
-    "testedAt": "2026-12-13T14:16:32.013Z",
+    "testedAt": "2026-12-14T19:20:50.489Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -739,7 +752,7 @@
   {
     "plugin": "ep_dynamic_default_content",
     "pluginVersion": "1.0.73",
-    "testedAt": "2026-12-13T14:16:20.515Z",
+    "testedAt": "2026-12-14T19:20:38.964Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -754,6 +767,7 @@
   {
     "plugin": "ep_email_notifications",
     "pluginVersion": "11.0.49",
+    "testedAt": "2026-12-14T19:20:57.994Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -768,7 +782,7 @@
   {
     "plugin": "ep_embed_floating_toolbar",
     "pluginVersion": "0.0.8",
-    "testedAt": "2026-12-13T14:16:23.496Z",
+    "testedAt": "2026-12-14T19:20:52.697Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -783,6 +797,7 @@
   {
     "plugin": "ep_embedmedia",
     "pluginVersion": "0.0.130",
+    "testedAt": "2026-12-14T19:21:00.421Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -797,7 +812,7 @@
   {
     "plugin": "ep_embedmedia_tweaks",
     "pluginVersion": "0.1.2",
-    "testedAt": "2026-12-13T14:16:22.196Z",
+    "testedAt": "2026-12-14T19:21:00.796Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -812,6 +827,7 @@
   {
     "plugin": "ep_file_menu_toolbar",
     "pluginVersion": "0.2.74",
+    "testedAt": "2026-12-14T19:21:03.891Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -826,7 +842,7 @@
   {
     "plugin": "ep_fileupload_aws",
     "pluginVersion": "0.0.15",
-    "testedAt": "2026-12-13T14:16:22.654Z",
+    "testedAt": "2026-12-14T19:21:26.071Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -841,6 +857,7 @@
   {
     "plugin": "ep_font_color",
     "pluginVersion": "0.0.170",
+    "testedAt": "2026-12-14T19:21:40.605Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -855,7 +872,7 @@
   {
     "plugin": "ep_font_colors_rgb",
     "pluginVersion": "0.1.4",
-    "testedAt": "2026-12-13T14:16:29.180Z",
+    "testedAt": "2026-12-14T19:21:45.254Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -870,6 +887,7 @@
   {
     "plugin": "ep_font_family",
     "pluginVersion": "0.5.121",
+    "testedAt": "2026-12-14T19:21:54.588Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -884,6 +902,7 @@
   {
     "plugin": "ep_font_size",
     "pluginVersion": "0.4.128",
+    "testedAt": "2026-12-14T19:21:53.850Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -898,7 +917,7 @@
   {
     "plugin": "ep_foot_note",
     "pluginVersion": "0.1.7",
-    "testedAt": "2026-12-13T14:16:31.163Z",
+    "testedAt": "2026-12-14T19:22:06.329Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -913,7 +932,7 @@
   {
     "plugin": "ep_framasoft",
     "pluginVersion": "0.0.6",
-    "testedAt": "2026-12-13T14:16:26.163Z",
+    "testedAt": "2026-12-14T19:22:01.377Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -928,7 +947,7 @@
   {
     "plugin": "ep_framasoft_table_of_contents",
     "pluginVersion": "0.4.2",
-    "testedAt": "2026-12-13T14:16:18.419Z",
+    "testedAt": "2026-12-14T19:22:10.181Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -943,6 +962,7 @@
   {
     "plugin": "ep_git_commit_saved_revision",
     "pluginVersion": "11.0.44",
+    "testedAt": "2026-12-14T19:22:16.636Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -957,7 +977,7 @@
   {
     "plugin": "ep_google_analytics_setup",
     "pluginVersion": "1.0.1",
-    "testedAt": "2026-12-13T14:16:33.061Z",
+    "testedAt": "2026-12-14T19:22:27.057Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -972,7 +992,7 @@
   {
     "plugin": "ep_guest",
     "pluginVersion": "1.0.72",
-    "testedAt": "2026-12-13T14:16:45.732Z",
+    "testedAt": "2026-12-14T19:22:19.665Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -987,6 +1007,7 @@
   {
     "plugin": "ep_hash_auth",
     "pluginVersion": "11.0.39",
+    "testedAt": "2026-12-14T19:22:33.623Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1001,6 +1022,7 @@
   {
     "plugin": "ep_headerauth",
     "pluginVersion": "1.1.76",
+    "testedAt": "2026-12-14T19:22:18.653Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1015,7 +1037,7 @@
   {
     "plugin": "ep_heading_plugin",
     "pluginVersion": "0.2.0",
-    "testedAt": "2026-12-13T14:17:02.355Z",
+    "testedAt": "2026-12-14T19:22:35.934Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1030,6 +1052,7 @@
   {
     "plugin": "ep_headings2",
     "pluginVersion": "0.2.151",
+    "testedAt": "2026-12-14T19:22:53.699Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1044,6 +1067,7 @@
   {
     "plugin": "ep_helmet",
     "pluginVersion": "11.0.43",
+    "testedAt": "2026-12-14T19:23:06.064Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1058,6 +1082,7 @@
   {
     "plugin": "ep_help_bubbles",
     "pluginVersion": "1.1.82",
+    "testedAt": "2026-12-14T19:23:08.313Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1072,7 +1097,7 @@
   {
     "plugin": "ep_hide_line_numbers",
     "pluginVersion": "0.0.68",
-    "testedAt": "2026-12-13T14:16:58.265Z",
+    "testedAt": "2026-12-14T19:23:22.213Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1087,6 +1112,7 @@
   {
     "plugin": "ep_hide_referrer",
     "pluginVersion": "0.0.89",
+    "testedAt": "2026-12-14T19:23:23.332Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1101,7 +1127,7 @@
   {
     "plugin": "ep_hljs",
     "pluginVersion": "0.1.32",
-    "testedAt": "2026-12-13T14:17:33.021Z",
+    "testedAt": "2026-12-14T19:23:22.895Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1116,7 +1142,7 @@
   {
     "plugin": "ep_hyperlinked_text",
     "pluginVersion": "0.2.7",
-    "testedAt": "2026-12-13T14:17:26.478Z",
+    "testedAt": "2026-12-14T19:23:36.023Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1131,7 +1157,7 @@
   {
     "plugin": "ep_icatplus_auth",
     "pluginVersion": "0.0.5",
-    "testedAt": "2026-12-13T14:17:37.419Z",
+    "testedAt": "2026-12-14T19:23:45.440Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1146,7 +1172,7 @@
   {
     "plugin": "ep_image_insert",
     "pluginVersion": "1.0.7",
-    "testedAt": "2026-12-13T14:17:53.809Z",
+    "testedAt": "2026-12-14T19:23:44.161Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1161,7 +1187,7 @@
   {
     "plugin": "ep_image_upload",
     "pluginVersion": "1.0.105",
-    "testedAt": "2026-12-13T14:17:59.737Z",
+    "testedAt": "2026-12-14T19:23:52.259Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1176,7 +1202,7 @@
   {
     "plugin": "ep_images_extended",
     "pluginVersion": "1.1.5",
-    "testedAt": "2026-12-13T14:17:58.861Z",
+    "testedAt": "2026-12-14T19:23:55.809Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1191,7 +1217,7 @@
   {
     "plugin": "ep_images_extended_v2",
     "pluginVersion": "2.0.6",
-    "testedAt": "2026-12-13T14:18:07.211Z",
+    "testedAt": "2026-12-14T19:24:02.185Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1206,7 +1232,7 @@
   {
     "plugin": "ep_infini",
     "pluginVersion": "0.4.3",
-    "testedAt": "2026-12-13T14:18:03.478Z",
+    "testedAt": "2026-12-14T19:23:52.850Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1221,7 +1247,7 @@
   {
     "plugin": "ep_inline_toolbar",
     "pluginVersion": "0.2.84",
-    "testedAt": "2026-12-13T14:17:59.188Z",
+    "testedAt": "2026-12-14T19:24:04.808Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1236,7 +1262,7 @@
   {
     "plugin": "ep_inline_toolbar_pro",
     "pluginVersion": "0.0.7",
-    "testedAt": "2026-12-13T14:17:06.965Z",
+    "testedAt": "2026-12-14T19:23:34.060Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1251,7 +1277,7 @@
   {
     "plugin": "ep_inline_voting",
     "pluginVersion": "0.0.16",
-    "testedAt": "2026-12-13T14:18:01.297Z",
+    "testedAt": "2026-12-14T19:24:39.630Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1266,6 +1292,7 @@
   {
     "plugin": "ep_invite_via_email",
     "pluginVersion": "0.0.87",
+    "testedAt": "2026-12-14T19:24:38.676Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1280,7 +1307,7 @@
   {
     "plugin": "ep_joewang_123",
     "pluginVersion": "1.0.2",
-    "testedAt": "2026-12-13T14:18:02.784Z",
+    "testedAt": "2026-12-14T19:24:52.150Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1295,7 +1322,7 @@
   {
     "plugin": "ep_kaput",
     "pluginVersion": "0.0.18",
-    "testedAt": "2026-12-13T14:17:13.800Z",
+    "testedAt": "2026-12-14T19:23:58.093Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1310,7 +1337,7 @@
   {
     "plugin": "ep_kodama",
     "pluginVersion": "0.2.1",
-    "testedAt": "2026-12-13T14:18:18.059Z",
+    "testedAt": "2026-12-14T19:24:59.933Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1325,10 +1352,11 @@
   {
     "plugin": "ep_kotocoop_image_upload",
     "pluginVersion": "1.2.1",
+    "testedAt": "2026-12-14T19:25:12.459Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
-    "etherpadVersion": "v3.3.22",
+    "etherpadVersion": "v3.3.26",
     "etherpadStarted": true,
     "pluginInstall": "success",
     "etherpadStartup": "success",
@@ -1339,7 +1367,7 @@
   {
     "plugin": "ep_ldapauth_ng",
     "pluginVersion": "0.4.36",
-    "testedAt": "2026-12-13T14:21:38.742Z",
+    "testedAt": "2026-12-14T19:28:37.806Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1354,7 +1382,7 @@
   {
     "plugin": "ep_line_spacing",
     "pluginVersion": "1.0.2",
-    "testedAt": "2026-12-13T14:18:16.061Z",
+    "testedAt": "2026-12-14T19:25:02.676Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1369,7 +1397,7 @@
   {
     "plugin": "ep_linkify2",
     "pluginVersion": "0.1.3",
-    "testedAt": "2026-12-13T14:18:52.463Z",
+    "testedAt": "2026-12-14T19:25:11.728Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1384,6 +1412,7 @@
   {
     "plugin": "ep_list_pads",
     "pluginVersion": "0.1.86",
+    "testedAt": "2026-12-14T19:25:21.902Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1398,6 +1427,7 @@
   {
     "plugin": "ep_loading_message",
     "pluginVersion": "0.0.86",
+    "testedAt": "2026-12-14T19:25:21.518Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1412,7 +1442,7 @@
   {
     "plugin": "ep_maadix",
     "pluginVersion": "3.0.2",
-    "testedAt": "2026-12-13T14:18:55.675Z",
+    "testedAt": "2026-12-14T19:25:16.552Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1427,7 +1457,7 @@
   {
     "plugin": "ep_mammoth",
     "pluginVersion": "11.0.22",
-    "testedAt": "2026-12-13T14:18:52.606Z",
+    "testedAt": "2026-12-14T19:25:30.842Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1442,6 +1472,7 @@
   {
     "plugin": "ep_markdown",
     "pluginVersion": "12.0.50",
+    "testedAt": "2026-12-14T19:25:37.960Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1456,7 +1487,7 @@
   {
     "plugin": "ep_markdown_toc",
     "pluginVersion": "1.0.10",
-    "testedAt": "2026-12-13T14:19:01.319Z",
+    "testedAt": "2026-12-14T19:25:36.304Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1471,6 +1502,7 @@
   {
     "plugin": "ep_mathjax",
     "pluginVersion": "2.0.73",
+    "testedAt": "2026-12-14T19:26:06.324Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1485,7 +1517,7 @@
   {
     "plugin": "ep_matomo",
     "pluginVersion": "0.0.2",
-    "testedAt": "2026-12-13T14:19:10.819Z",
+    "testedAt": "2026-12-14T19:26:05.400Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1500,7 +1532,7 @@
   {
     "plugin": "ep_media_upload",
     "pluginVersion": "0.2.6",
-    "testedAt": "2026-12-13T14:19:29.732Z",
+    "testedAt": "2026-12-14T19:26:17.105Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1515,6 +1547,7 @@
   {
     "plugin": "ep_mediawiki",
     "pluginVersion": "12.0.38",
+    "testedAt": "2026-12-14T19:26:14.766Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1529,7 +1562,7 @@
   {
     "plugin": "ep_mention",
     "pluginVersion": "0.0.2",
-    "testedAt": "2026-12-13T14:18:29.559Z",
+    "testedAt": "2026-12-14T19:25:28.331Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1544,7 +1577,7 @@
   {
     "plugin": "ep_mention_plugin",
     "pluginVersion": "0.2.9",
-    "testedAt": "2026-12-13T14:18:41.179Z",
+    "testedAt": "2026-12-14T19:25:35.859Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1559,6 +1592,7 @@
   {
     "plugin": "ep_monospace_default",
     "pluginVersion": "0.0.74",
+    "testedAt": "2026-12-14T19:26:27.689Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1573,7 +1607,7 @@
   {
     "plugin": "ep_mypads",
     "pluginVersion": "2.0.1",
-    "testedAt": "2026-12-13T14:19:56.310Z",
+    "testedAt": "2026-12-14T19:27:25.785Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1588,7 +1622,7 @@
   {
     "plugin": "ep_no_console",
     "pluginVersion": "0.3.0",
-    "testedAt": "2026-12-13T14:18:37.485Z",
+    "testedAt": "2026-12-14T19:25:51.575Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1603,7 +1637,7 @@
   {
     "plugin": "ep_oauth",
     "pluginVersion": "11.0.47",
-    "testedAt": "2026-12-13T14:19:21.878Z",
+    "testedAt": "2026-12-14T19:26:43.780Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1618,6 +1652,7 @@
   {
     "plugin": "ep_offline_edit",
     "pluginVersion": "0.0.92",
+    "testedAt": "2026-12-14T19:26:43.936Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1632,6 +1667,7 @@
   {
     "plugin": "ep_openid_connect",
     "pluginVersion": "3.0.71",
+    "testedAt": "2026-12-14T19:26:47.096Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1646,7 +1682,7 @@
   {
     "plugin": "ep_openid_connect_group_authorization",
     "pluginVersion": "0.1.0",
-    "testedAt": "2026-12-13T14:19:26.839Z",
+    "testedAt": "2026-12-14T19:26:53.176Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -1661,6 +1697,7 @@
   {
     "plugin": "ep_pad_activity_nofication_in_title",
     "pluginVersion": "0.1.81",
+    "testedAt": "2026-12-14T19:26:54.372Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1675,6 +1712,7 @@
   {
     "plugin": "ep_pad_title",
     "pluginVersion": "11.0.43",
+    "testedAt": "2026-12-14T19:26:42.842Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1689,7 +1727,7 @@
   {
     "plugin": "ep_pad-lister",
     "pluginVersion": "1.3.0",
-    "testedAt": "2026-12-13T14:19:35.955Z",
+    "testedAt": "2026-12-14T19:26:58.805Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1704,6 +1742,7 @@
   {
     "plugin": "ep_pad-lister2",
     "pluginVersion": "2.0.2",
+    "testedAt": "2026-12-14T19:26:51.867Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1718,6 +1757,7 @@
   {
     "plugin": "ep_padlist2",
     "pluginVersion": "2.1.106",
+    "testedAt": "2026-12-14T19:27:00.494Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1732,7 +1772,7 @@
   {
     "plugin": "ep_padlisting",
     "pluginVersion": "0.0.10",
-    "testedAt": "2026-12-13T14:19:32.803Z",
+    "testedAt": "2026-12-14T19:27:00.916Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1747,7 +1787,7 @@
   {
     "plugin": "ep_pads_api",
     "pluginVersion": "1.1.0",
-    "testedAt": "2026-12-13T14:19:42.817Z",
+    "testedAt": "2026-12-14T19:27:09.532Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1762,7 +1802,7 @@
   {
     "plugin": "ep_pads_stats",
     "pluginVersion": "0.0.12",
-    "testedAt": "2026-12-13T14:19:34.728Z",
+    "testedAt": "2026-12-14T19:27:36.557Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1777,7 +1817,7 @@
   {
     "plugin": "ep_pads_view",
     "pluginVersion": "1.0.6",
-    "testedAt": "2026-12-13T14:19:40.742Z",
+    "testedAt": "2026-12-14T19:27:27.386Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1792,7 +1832,7 @@
   {
     "plugin": "ep_page_breaks",
     "pluginVersion": "1.0.9",
-    "testedAt": "2026-12-13T14:19:58.424Z",
+    "testedAt": "2026-12-14T19:27:38.901Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1807,7 +1847,7 @@
   {
     "plugin": "ep_pdf_export_chromium",
     "pluginVersion": "1.0.6",
-    "testedAt": "2026-12-13T14:20:05.517Z",
+    "testedAt": "2026-12-14T19:27:55.161Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1822,7 +1862,7 @@
   {
     "plugin": "ep_pdf_export_print",
     "pluginVersion": "1.0.7",
-    "testedAt": "2026-12-13T14:20:18.169Z",
+    "testedAt": "2026-12-14T19:27:59.510Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1837,6 +1877,7 @@
   {
     "plugin": "ep_performance_test_hooks",
     "pluginVersion": "0.0.76",
+    "testedAt": "2026-12-14T19:28:05.103Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1851,6 +1892,7 @@
   {
     "plugin": "ep_plugin_helpers",
     "pluginVersion": "0.6.13",
+    "testedAt": "2026-12-14T19:28:07.819Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1865,6 +1907,7 @@
   {
     "plugin": "ep_post_data",
     "pluginVersion": "0.1.80",
+    "testedAt": "2026-12-14T19:28:13.590Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1879,6 +1922,7 @@
   {
     "plugin": "ep_prefer_color_scheme",
     "pluginVersion": "0.0.68",
+    "testedAt": "2026-12-14T19:28:06.474Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1893,7 +1937,7 @@
   {
     "plugin": "ep_previewtable",
     "pluginVersion": "0.0.3",
-    "testedAt": "2026-12-13T14:20:13.585Z",
+    "testedAt": "2026-12-14T19:28:14.859Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1908,6 +1952,7 @@
   {
     "plugin": "ep_print",
     "pluginVersion": "11.0.42",
+    "testedAt": "2026-12-14T19:28:11.306Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1922,7 +1967,7 @@
   {
     "plugin": "ep_promclient",
     "pluginVersion": "0.0.4",
-    "testedAt": "2026-12-13T14:20:27.075Z",
+    "testedAt": "2026-12-14T19:28:30.265Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1937,7 +1982,7 @@
   {
     "plugin": "ep_prometheus",
     "pluginVersion": "0.0.80",
-    "testedAt": "2026-12-13T14:20:29.197Z",
+    "testedAt": "2026-12-14T19:28:23.755Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1952,7 +1997,7 @@
   {
     "plugin": "ep_prometheus_exporter",
     "pluginVersion": "0.0.6",
-    "testedAt": "2026-12-13T14:20:42.388Z",
+    "testedAt": "2026-12-14T19:28:24.277Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1967,6 +2012,7 @@
   {
     "plugin": "ep_prompt_for_name",
     "pluginVersion": "1.0.83",
+    "testedAt": "2026-12-14T19:28:24.682Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1981,6 +2027,7 @@
   {
     "plugin": "ep_public_view",
     "pluginVersion": "0.0.92",
+    "testedAt": "2026-12-14T19:28:35.963Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -1995,6 +2042,7 @@
   {
     "plugin": "ep_real_time_chat",
     "pluginVersion": "11.0.45",
+    "testedAt": "2026-12-14T19:28:50.312Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2009,6 +2057,7 @@
   {
     "plugin": "ep_reference",
     "pluginVersion": "0.1.34",
+    "testedAt": "2026-12-14T19:28:50.325Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2023,7 +2072,7 @@
   {
     "plugin": "ep_resize",
     "pluginVersion": "0.0.18",
-    "testedAt": "2026-12-13T14:20:46.559Z",
+    "testedAt": "2026-12-14T19:29:12.288Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2038,7 +2087,7 @@
   {
     "plugin": "ep_rewrite_share_paths",
     "pluginVersion": "1.0.79",
-    "testedAt": "2026-12-13T14:20:56.922Z",
+    "testedAt": "2026-12-14T19:29:03.086Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2053,6 +2102,7 @@
   {
     "plugin": "ep_right_to_left",
     "pluginVersion": "0.0.70",
+    "testedAt": "2026-12-14T19:29:26.468Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2067,7 +2117,7 @@
   {
     "plugin": "ep_rocketchat",
     "pluginVersion": "0.0.3",
-    "testedAt": "2026-12-13T14:21:04.063Z",
+    "testedAt": "2026-12-14T19:29:40.288Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2082,7 +2132,7 @@
   {
     "plugin": "ep_rss",
     "pluginVersion": "11.0.48",
-    "testedAt": "2026-12-13T14:20:59.714Z",
+    "testedAt": "2026-12-14T19:29:33.482Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2097,7 +2147,7 @@
   {
     "plugin": "ep_sciencemesh",
     "pluginVersion": "0.2.1",
-    "testedAt": "2026-12-13T14:20:58.535Z",
+    "testedAt": "2026-12-14T19:29:22.098Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -2112,7 +2162,7 @@
   {
     "plugin": "ep_script_elements",
     "pluginVersion": "0.0.1",
-    "testedAt": "2026-12-13T14:20:12.694Z",
+    "testedAt": "2026-12-14T19:28:46.245Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -2127,7 +2177,7 @@
   {
     "plugin": "ep_script_page_view",
     "pluginVersion": "0.0.1",
-    "testedAt": "2026-12-13T14:20:09.200Z",
+    "testedAt": "2026-12-14T19:28:48.038Z",
     "success": false,
     "status": "failed",
     "node": "24.22.3",
@@ -2142,6 +2192,7 @@
   {
     "plugin": "ep_search",
     "pluginVersion": "0.0.84",
+    "testedAt": "2026-12-14T19:29:38.378Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2156,6 +2207,7 @@
   {
     "plugin": "ep_set_title_on_pad",
     "pluginVersion": "0.7.37",
+    "testedAt": "2026-12-14T19:29:39.028Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2170,7 +2222,7 @@
   {
     "plugin": "ep_short_edition_auth_session",
     "pluginVersion": "3.0.5",
-    "testedAt": "2026-12-13T14:21:02.712Z",
+    "testedAt": "2026-12-14T19:29:46.007Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2185,7 +2237,7 @@
   {
     "plugin": "ep_short_edition_countable",
     "pluginVersion": "1.0.2",
-    "testedAt": "2026-12-13T14:21:11.820Z",
+    "testedAt": "2026-12-14T19:29:46.221Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2200,6 +2252,7 @@
   {
     "plugin": "ep_show_whitespace",
     "pluginVersion": "0.0.78",
+    "testedAt": "2026-12-14T19:29:46.500Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2214,6 +2267,7 @@
   {
     "plugin": "ep_simple_creator",
     "pluginVersion": "0.0.7",
+    "testedAt": "2026-12-14T19:29:48.824Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2228,7 +2282,7 @@
   {
     "plugin": "ep_small_list",
     "pluginVersion": "0.6.0",
-    "testedAt": "2026-12-13T14:21:30.579Z",
+    "testedAt": "2026-12-14T19:29:53.779Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2243,6 +2297,7 @@
   {
     "plugin": "ep_special_characters",
     "pluginVersion": "0.0.82",
+    "testedAt": "2026-12-14T19:29:58.899Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2257,7 +2312,7 @@
   {
     "plugin": "ep_spellcheck",
     "pluginVersion": "0.0.131",
-    "testedAt": "2026-12-13T14:21:27.138Z",
+    "testedAt": "2026-12-14T19:30:09.317Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2272,6 +2327,7 @@
   {
     "plugin": "ep_stable_authorid",
     "pluginVersion": "1.0.64",
+    "testedAt": "2026-12-14T19:30:09.126Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2286,6 +2342,7 @@
   {
     "plugin": "ep_stats",
     "pluginVersion": "0.0.89",
+    "testedAt": "2026-12-14T19:30:07.653Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2300,6 +2357,7 @@
   {
     "plugin": "ep_sticky_attributes",
     "pluginVersion": "0.1.76",
+    "testedAt": "2026-12-14T19:30:16.908Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2314,6 +2372,7 @@
   {
     "plugin": "ep_subscript_and_superscript",
     "pluginVersion": "0.3.109",
+    "testedAt": "2026-12-14T19:30:22.207Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2328,7 +2387,7 @@
   {
     "plugin": "ep_table_export",
     "pluginVersion": "1.0.5",
-    "testedAt": "2026-12-13T14:21:31.427Z",
+    "testedAt": "2026-12-14T19:30:35.281Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2343,7 +2402,7 @@
   {
     "plugin": "ep_table_of_contents",
     "pluginVersion": "0.4.24",
-    "testedAt": "2026-12-13T14:21:39.160Z",
+    "testedAt": "2026-12-14T19:30:42.977Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2358,6 +2417,7 @@
   {
     "plugin": "ep_template_content",
     "pluginVersion": "0.0.84",
+    "testedAt": "2026-12-14T19:30:46.894Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2372,6 +2432,7 @@
   {
     "plugin": "ep_test_line_attrib",
     "pluginVersion": "0.0.78",
+    "testedAt": "2026-12-14T19:30:59.484Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2386,6 +2447,7 @@
   {
     "plugin": "ep_text_statistics",
     "pluginVersion": "0.0.81",
+    "testedAt": "2026-12-14T19:31:01.959Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2400,7 +2462,7 @@
   {
     "plugin": "ep_theme_reveil-libertaire",
     "pluginVersion": "1.0.5",
-    "testedAt": "2026-12-13T14:21:38.701Z",
+    "testedAt": "2026-12-14T19:31:03.761Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2415,6 +2477,7 @@
   {
     "plugin": "ep_themes",
     "pluginVersion": "11.0.51",
+    "testedAt": "2026-12-14T19:31:06.044Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2429,7 +2492,7 @@
   {
     "plugin": "ep_themes_ext",
     "pluginVersion": "0.0.10",
-    "testedAt": "2026-12-13T14:21:37.946Z",
+    "testedAt": "2026-12-14T19:31:06.490Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2444,6 +2507,7 @@
   {
     "plugin": "ep_timesliderdiff",
     "pluginVersion": "0.0.85",
+    "testedAt": "2026-12-14T19:31:16.543Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2458,7 +2522,7 @@
   {
     "plugin": "ep_translations",
     "pluginVersion": "0.0.17",
-    "testedAt": "2026-12-13T14:21:44.038Z",
+    "testedAt": "2026-12-14T19:31:14.366Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2473,6 +2537,7 @@
   {
     "plugin": "ep_user_displayname",
     "pluginVersion": "1.0.67",
+    "testedAt": "2026-12-14T19:31:17.563Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2487,7 +2552,7 @@
   {
     "plugin": "ep_vim",
     "pluginVersion": "1.0.2",
-    "testedAt": "2026-12-13T14:21:51.444Z",
+    "testedAt": "2026-12-14T19:31:10.854Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2502,7 +2567,7 @@
   {
     "plugin": "ep_wags",
     "pluginVersion": "0.0.58",
-    "testedAt": "2026-12-13T14:21:46.478Z",
+    "testedAt": "2026-12-14T19:31:22.892Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2517,7 +2582,7 @@
   {
     "plugin": "ep_warn_too_much_chars",
     "pluginVersion": "0.0.6",
-    "testedAt": "2026-12-13T14:22:09.083Z",
+    "testedAt": "2026-12-14T19:31:28.923Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2532,7 +2597,7 @@
   {
     "plugin": "ep_webhooks",
     "pluginVersion": "1.0.17",
-    "testedAt": "2026-12-13T14:22:06.263Z",
+    "testedAt": "2026-12-14T19:31:39.399Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2547,6 +2612,7 @@
   {
     "plugin": "ep_webrtc",
     "pluginVersion": "2.5.72",
+    "testedAt": "2026-12-14T19:31:48.366Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2561,6 +2627,7 @@
   {
     "plugin": "ep_what_have_i_missed",
     "pluginVersion": "0.0.135",
+    "testedAt": "2026-12-14T19:31:37.123Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
@@ -2575,7 +2642,7 @@
   {
     "plugin": "ep_who_did_what",
     "pluginVersion": "11.0.53",
-    "testedAt": "2026-12-13T14:22:28.199Z",
+    "testedAt": "2026-12-14T19:31:45.802Z",
     "success": true,
     "status": "success",
     "node": "24.22.3",
