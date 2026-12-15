@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-11",
-    "version": "0.0.80",
+    "time": "2026-12-13",
+    "version": "0.0.81",
     "official": true,
     "downloads": 3357,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -240,7 +240,7 @@
     "version": "0.0.84",
     "official": true,
     "downloads": 3428,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -411,7 +411,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 3676,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -636,7 +636,7 @@
     "version": "0.2.152",
     "official": true,
     "downloads": 14832,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-11",
-    "version": "0.0.135",
+    "time": "2026-12-13",
+    "version": "0.0.136",
     "official": true,
     "downloads": 3813,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
