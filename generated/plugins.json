@@ -101,11 +101,11 @@
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-11",
-    "version": "11.0.53",
+    "time": "2026-12-13",
+    "version": "11.0.54",
     "official": true,
     "downloads": 11995,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-11",
-    "version": "11.0.56",
+    "time": "2026-12-13",
+    "version": "11.0.57",
     "official": true,
     "downloads": 4090,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -996,7 +996,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 3551,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1451,11 +1451,11 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-11",
-    "version": "0.0.84",
+    "time": "2026-12-13",
+    "version": "0.0.85",
     "official": true,
     "downloads": 3927,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
