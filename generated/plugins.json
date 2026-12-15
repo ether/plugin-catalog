@@ -218,11 +218,11 @@
   "ep_comments_page": {
     "name": "ep_comments_page",
     "description": "Adds comments on sidebar and link it to the text.  For no-skin use ep_page_view.",
-    "time": "2026-12-11",
-    "version": "11.1.52",
+    "time": "2026-12-13",
+    "version": "11.1.53",
     "official": true,
     "downloads": 9020,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_content_title": {
     "name": "ep_content_title",
@@ -357,7 +357,7 @@
     "version": "0.0.71",
     "official": true,
     "downloads": 3948,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_delete_button": {
     "name": "ep_disable_delete_button",
@@ -380,11 +380,11 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-11",
-    "version": "0.0.93",
+    "time": "2026-12-13",
+    "version": "0.0.94",
     "official": true,
     "downloads": 3663,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-11",
-    "version": "0.2.74",
+    "time": "2026-12-13",
+    "version": "0.2.75",
     "official": true,
     "downloads": 3209,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -537,7 +537,7 @@
     "version": "0.5.122",
     "official": true,
     "downloads": 5079,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -578,11 +578,11 @@
   "ep_git_commit_saved_revision": {
     "name": "ep_git_commit_saved_revision",
     "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
-    "time": "2026-12-11",
-    "version": "11.0.44",
+    "time": "2026-12-13",
+    "version": "11.0.45",
     "official": true,
     "downloads": 3740,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -614,8 +614,8 @@
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-11",
-    "version": "1.1.76",
+    "time": "2026-12-13",
+    "version": "1.1.77",
     "official": true,
     "downloads": 3272,
     "compatibility": "compatible"
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-11",
-    "version": "1.1.82",
+    "time": "2026-12-13",
+    "version": "1.1.83",
     "official": true,
     "downloads": 3174,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -663,7 +663,7 @@
     "version": "0.0.69",
     "official": true,
     "downloads": 3307,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-11",
-    "version": "0.2.84",
+    "time": "2026-12-13",
+    "version": "0.2.85",
     "official": true,
     "downloads": 3732,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -1149,7 +1149,7 @@
     "version": "0.1.81",
     "official": true,
     "downloads": 5882,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1230,7 +1230,7 @@
     "version": "11.0.46",
     "official": true,
     "downloads": 4034,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1253,11 +1253,11 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-11",
-    "version": "1.0.79",
+    "time": "2026-12-13",
+    "version": "1.0.80",
     "official": true,
     "downloads": 2986,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1284,7 +1284,7 @@
     "version": "11.0.49",
     "official": true,
     "downloads": 3290,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1392,16 +1392,16 @@
     "version": "0.0.132",
     "official": true,
     "downloads": 11896,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-11",
-    "version": "1.0.64",
+    "time": "2026-12-13",
+    "version": "1.0.65",
     "official": true,
     "downloads": 4052,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1428,7 +1428,7 @@
     "version": "0.3.110",
     "official": true,
     "downloads": 11998,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1505,11 +1505,11 @@
   "ep_timesliderdiff": {
     "name": "ep_timesliderdiff",
     "description": "See a diff view showing the changes between the latest pad and a revision",
-    "time": "2026-12-11",
-    "version": "0.0.85",
+    "time": "2026-12-13",
+    "version": "0.0.86",
     "official": true,
     "downloads": 3394,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_translations": {
     "name": "ep_translations",
@@ -1527,7 +1527,7 @@
     "version": "1.0.68",
     "official": true,
     "downloads": 4155,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
@@ -1572,7 +1572,7 @@
     "version": "2.5.73",
     "official": true,
     "downloads": 12191,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-11",
-    "version": "11.0.53",
+    "time": "2026-12-13",
+    "version": "11.0.54",
     "official": true,
     "downloads": 3960,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
