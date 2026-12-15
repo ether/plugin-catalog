@@ -236,11 +236,11 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-11",
-    "version": "0.0.83",
+    "time": "2026-12-13",
+    "version": "0.0.84",
     "official": true,
     "downloads": 3428,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -375,7 +375,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 3488,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -407,11 +407,11 @@
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
     "description": "Disable The reset authorship colours button",
-    "time": "2026-12-11",
-    "version": "0.0.82",
+    "time": "2026-12-13",
+    "version": "0.0.83",
     "official": true,
     "downloads": 3676,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-11",
-    "version": "0.2.151",
+    "time": "2026-12-13",
+    "version": "0.2.152",
     "official": true,
     "downloads": 14832,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -888,7 +888,7 @@
     "version": "12.0.51",
     "official": true,
     "downloads": 21810,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1176,7 +1176,7 @@
     "version": "11.0.43",
     "official": true,
     "downloads": 3445,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1221,7 +1221,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 3696,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
