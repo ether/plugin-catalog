@@ -56,11 +56,11 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-12",
-    "version": "11.0.75",
+    "time": "2026-12-13",
+    "version": "11.0.76",
     "official": true,
     "downloads": 21277,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-11",
-    "version": "0.0.74",
+    "time": "2026-12-13",
+    "version": "0.0.75",
     "official": true,
     "downloads": 3128,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1059,7 +1059,7 @@
     "version": "2.1.107",
     "official": true,
     "downloads": 3545,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
