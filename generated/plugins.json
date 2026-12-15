@@ -348,7 +348,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 3561,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -645,7 +645,7 @@
     "version": "11.0.44",
     "official": true,
     "downloads": 3532,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
