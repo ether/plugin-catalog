@@ -353,11 +353,11 @@
   "ep_disable_chat": {
     "name": "ep_disable_chat",
     "description": "Disable Chat in Etherpad",
-    "time": "2026-12-11",
-    "version": "0.0.70",
+    "time": "2026-12-13",
+    "version": "0.0.71",
     "official": true,
     "downloads": 3948,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_delete_button": {
     "name": "ep_disable_delete_button",
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-11",
-    "version": "0.5.121",
+    "time": "2026-12-13",
+    "version": "0.5.122",
     "official": true,
     "downloads": 5079,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -659,11 +659,11 @@
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
     "description": "Don't show line numbers by default",
-    "time": "2026-12-11",
-    "version": "0.0.68",
+    "time": "2026-12-13",
+    "version": "0.0.69",
     "official": true,
     "downloads": 3307,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
@@ -677,8 +677,8 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-12",
-    "version": "0.1.32",
+    "time": "2026-12-13",
+    "version": "0.1.33",
     "official": true,
     "downloads": 4514,
     "compatibility": "failed"
@@ -1145,11 +1145,11 @@
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-11",
-    "version": "0.1.80",
+    "time": "2026-12-13",
+    "version": "0.1.81",
     "official": true,
     "downloads": 5882,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-11",
-    "version": "11.0.45",
+    "time": "2026-12-13",
+    "version": "11.0.46",
     "official": true,
     "downloads": 4034,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1280,11 +1280,11 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-11",
-    "version": "11.0.48",
+    "time": "2026-12-13",
+    "version": "11.0.49",
     "official": true,
     "downloads": 3290,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1388,11 +1388,11 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-11",
-    "version": "0.0.131",
+    "time": "2026-12-13",
+    "version": "0.0.132",
     "official": true,
     "downloads": 11896,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-12",
-    "version": "0.3.109",
+    "time": "2026-12-13",
+    "version": "0.3.110",
     "official": true,
     "downloads": 11998,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1523,11 +1523,11 @@
   "ep_user_displayname": {
     "name": "ep_user_displayname",
     "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
-    "time": "2026-12-11",
-    "version": "1.0.67",
+    "time": "2026-12-13",
+    "version": "1.0.68",
     "official": true,
     "downloads": 4155,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_vim": {
     "name": "ep_vim",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-11",
-    "version": "2.5.72",
+    "time": "2026-12-13",
+    "version": "2.5.73",
     "official": true,
     "downloads": 12191,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
