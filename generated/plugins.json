@@ -114,7 +114,7 @@
     "version": "2.0.72",
     "official": true,
     "downloads": 3433,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_authorship_toggle": {
     "name": "ep_authorship_toggle",
@@ -303,7 +303,7 @@
     "version": "0.0.76",
     "official": true,
     "downloads": 3313,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -1055,11 +1055,11 @@
   "ep_padlist2": {
     "name": "ep_padlist2",
     "description": "Etherpad plugin to display a list of pads.",
-    "time": "2026-12-11",
-    "version": "2.1.106",
+    "time": "2026-12-13",
+    "version": "2.1.107",
     "official": true,
     "downloads": 3545,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1352,8 +1352,8 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-11",
-    "version": "0.0.78",
+    "time": "2026-12-13",
+    "version": "0.0.79",
     "official": true,
     "downloads": 3157,
     "compatibility": "compatible"
@@ -1419,7 +1419,7 @@
     "version": "0.1.77",
     "official": true,
     "downloads": 3322,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
