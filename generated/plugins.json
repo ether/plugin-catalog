@@ -222,7 +222,7 @@
     "version": "11.1.53",
     "official": true,
     "downloads": 9020,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_content_title": {
     "name": "ep_content_title",
@@ -384,7 +384,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 3663,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -501,7 +501,7 @@
     "version": "0.2.75",
     "official": true,
     "downloads": 3209,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -582,7 +582,7 @@
     "version": "11.0.45",
     "official": true,
     "downloads": 3740,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -654,7 +654,7 @@
     "version": "1.1.83",
     "official": true,
     "downloads": 3174,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -753,7 +753,7 @@
     "version": "0.2.85",
     "official": true,
     "downloads": 3732,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-11",
-    "version": "0.0.87",
+    "time": "2026-12-13",
+    "version": "0.0.88",
     "official": true,
     "downloads": 3718,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1001,11 +1001,11 @@
   "ep_openid_connect": {
     "name": "ep_openid_connect",
     "description": "Etherpad plugin to authenticate users against an OpenID Connect provider.",
-    "time": "2026-12-11",
-    "version": "3.0.71",
+    "time": "2026-12-13",
+    "version": "3.0.72",
     "official": true,
     "downloads": 8836,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1208,11 +1208,11 @@
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
     "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-11",
-    "version": "1.0.83",
+    "time": "2026-12-13",
+    "version": "1.0.84",
     "official": true,
     "downloads": 4558,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1257,7 +1257,7 @@
     "version": "1.0.80",
     "official": true,
     "downloads": 2986,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1316,11 +1316,11 @@
   "ep_search": {
     "name": "ep_search",
     "description": "Search through all pads for a string",
-    "time": "2026-12-11",
-    "version": "0.0.84",
+    "time": "2026-12-13",
+    "version": "0.0.85",
     "official": true,
     "downloads": 3927,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
@@ -1401,7 +1401,7 @@
     "version": "1.0.65",
     "official": true,
     "downloads": 4052,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-11",
-    "version": "0.4.24",
+    "time": "2026-12-13",
+    "version": "0.4.25",
     "official": true,
     "downloads": 12965,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1509,7 +1509,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 3394,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
@@ -1590,6 +1590,6 @@
     "version": "11.0.54",
     "official": true,
     "downloads": 3960,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
