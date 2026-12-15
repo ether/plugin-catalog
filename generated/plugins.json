@@ -110,11 +110,11 @@
   "ep_author_neat2": {
     "name": "ep_author_neat2",
     "description": "Etherpad plugin that uses colored underlines instead of colored backgrounds to indicate authorship.",
-    "time": "2026-12-11",
-    "version": "2.0.71",
+    "time": "2026-12-13",
+    "version": "2.0.72",
     "official": true,
     "downloads": 3433,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_authorship_toggle": {
     "name": "ep_authorship_toggle",
@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-11",
-    "version": "0.0.75",
+    "time": "2026-12-13",
+    "version": "0.0.76",
     "official": true,
     "downloads": 3313,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -780,7 +780,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 3718,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1005,7 +1005,7 @@
     "version": "3.0.72",
     "official": true,
     "downloads": 8836,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1212,7 +1212,7 @@
     "version": "1.0.84",
     "official": true,
     "downloads": 4558,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1320,7 +1320,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 3927,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
@@ -1415,11 +1415,11 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-11",
-    "version": "0.1.76",
+    "time": "2026-12-13",
+    "version": "0.1.77",
     "official": true,
     "downloads": 3322,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1446,7 +1446,7 @@
     "version": "0.4.25",
     "official": true,
     "downloads": 12965,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
