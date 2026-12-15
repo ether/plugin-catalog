@@ -344,11 +344,11 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-11",
-    "version": "0.0.89",
+    "time": "2026-12-13",
+    "version": "0.0.90",
     "official": true,
     "downloads": 3561,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-11",
-    "version": "11.0.43",
+    "time": "2026-12-13",
+    "version": "11.0.44",
     "official": true,
     "downloads": 3532,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -933,7 +933,7 @@
     "version": "12.0.39",
     "official": true,
     "downloads": 4191,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1032,7 +1032,7 @@
     "version": "11.0.44",
     "official": true,
     "downloads": 3160,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1194,7 +1194,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 3262,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
