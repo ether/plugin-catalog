@@ -105,7 +105,7 @@
     "version": "11.0.54",
     "official": true,
     "downloads": 11995,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -330,7 +330,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 4090,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -1325,11 +1325,11 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-11",
-    "version": "0.7.37",
+    "time": "2026-12-13",
+    "version": "0.7.38",
     "official": true,
     "downloads": 13487,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1455,7 +1455,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 3927,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
