@@ -195,7 +195,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 3357,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-11",
-    "version": "0.0.92",
+    "time": "2026-12-13",
+    "version": "0.0.93",
     "official": true,
     "downloads": 3551,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1581,7 +1581,7 @@
     "version": "0.0.136",
     "official": true,
     "downloads": 3813,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
