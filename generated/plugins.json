@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-11",
-    "version": "12.0.38",
+    "time": "2026-12-13",
+    "version": "12.0.39",
     "official": true,
     "downloads": 4191,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-11",
-    "version": "11.0.43",
+    "time": "2026-12-13",
+    "version": "11.0.44",
     "official": true,
     "downloads": 3160,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-11",
-    "version": "0.0.80",
+    "time": "2026-12-13",
+    "version": "0.0.81",
     "official": true,
     "downloads": 3262,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1329,7 +1329,7 @@
     "version": "0.7.38",
     "official": true,
     "downloads": 13487,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
