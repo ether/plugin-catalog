@@ -902,11 +902,11 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-11",
-    "version": "2.0.73",
+    "time": "2026-12-14",
+    "version": "2.0.75",
     "official": true,
     "downloads": 4586,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1212,7 +1212,7 @@
     "version": "1.0.85",
     "official": true,
     "downloads": 4670,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
