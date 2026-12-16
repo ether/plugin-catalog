@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-13",
-    "version": "0.2.152",
+    "time": "2026-12-14",
+    "version": "0.2.154",
     "official": true,
     "downloads": 16004,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-13",
-    "version": "1.1.83",
+    "time": "2026-12-14",
+    "version": "1.1.84",
     "official": true,
     "downloads": 3676,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-13",
-    "version": "0.0.88",
+    "time": "2026-12-14",
+    "version": "0.0.89",
     "official": true,
     "downloads": 3911,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -960,7 +960,7 @@
     "version": "0.0.76",
     "official": true,
     "downloads": 3320,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1059,7 +1059,7 @@
     "version": "2.1.108",
     "official": true,
     "downloads": 3738,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1131,7 +1131,7 @@
     "version": "0.0.78",
     "official": true,
     "downloads": 3458,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1523,11 +1523,11 @@
   "ep_user_displayname": {
     "name": "ep_user_displayname",
     "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
-    "time": "2026-12-13",
-    "version": "1.0.68",
+    "time": "2026-12-14",
+    "version": "1.0.69",
     "official": true,
     "downloads": 4497,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_vim": {
     "name": "ep_vim",
@@ -1590,6 +1590,6 @@
     "version": "11.0.55",
     "official": true,
     "downloads": 4564,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
