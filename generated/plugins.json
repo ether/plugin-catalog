@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-13",
-    "version": "0.2.85",
+    "time": "2026-12-14",
+    "version": "0.2.86",
     "official": true,
     "downloads": 3935,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -933,7 +933,7 @@
     "version": "12.0.41",
     "official": true,
     "downloads": 4535,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1023,7 +1023,7 @@
     "version": "0.1.83",
     "official": true,
     "downloads": 3652,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
