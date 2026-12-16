@@ -65,11 +65,11 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-11",
-    "version": "0.0.87",
+    "time": "2026-12-14",
+    "version": "0.0.89",
     "official": true,
     "downloads": 3505,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -173,11 +173,11 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-11",
-    "version": "1.0.71",
+    "time": "2026-12-14",
+    "version": "1.0.73",
     "official": true,
     "downloads": 3545,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -330,7 +330,7 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 4447,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-13",
-    "version": "0.0.83",
+    "time": "2026-12-14",
+    "version": "0.0.84",
     "official": true,
     "downloads": 3857,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -483,7 +483,7 @@
     "version": "0.0.132",
     "official": true,
     "downloads": 4055,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -515,11 +515,11 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-11",
-    "version": "0.0.170",
+    "time": "2026-12-14",
+    "version": "0.0.173",
     "official": true,
     "downloads": 13568,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -537,7 +537,7 @@
     "version": "0.5.124",
     "official": true,
     "downloads": 5411,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -672,7 +672,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 3813,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -861,7 +861,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 3869,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -983,11 +983,11 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-11",
-    "version": "11.0.47",
+    "time": "2026-12-14",
+    "version": "11.0.49",
     "official": true,
     "downloads": 4462,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -996,7 +996,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 3736,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1032,7 +1032,7 @@
     "version": "11.0.45",
     "official": true,
     "downloads": 3341,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1446,7 +1446,7 @@
     "version": "0.4.26",
     "official": true,
     "downloads": 13743,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-13",
-    "version": "0.0.136",
+    "time": "2026-12-14",
+    "version": "0.0.137",
     "official": true,
     "downloads": 4027,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
