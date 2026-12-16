@@ -96,7 +96,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 4006,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-13",
-    "version": "11.0.57",
+    "time": "2026-12-14",
+    "version": "11.0.59",
     "official": true,
     "downloads": 4447,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -357,7 +357,7 @@
     "version": "0.0.72",
     "official": true,
     "downloads": 4145,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_delete_button": {
     "name": "ep_disable_delete_button",
@@ -479,11 +479,11 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-11",
-    "version": "0.0.130",
+    "time": "2026-12-14",
+    "version": "0.0.132",
     "official": true,
     "downloads": 4055,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -501,7 +501,7 @@
     "version": "0.2.76",
     "official": true,
     "downloads": 3399,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-13",
-    "version": "0.5.122",
+    "time": "2026-12-14",
+    "version": "0.5.124",
     "official": true,
     "downloads": 5411,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-11",
-    "version": "0.0.89",
+    "time": "2026-12-14",
+    "version": "0.0.91",
     "official": true,
     "downloads": 3813,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -852,16 +852,16 @@
     "version": "0.1.88",
     "official": true,
     "downloads": 3701,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-11",
-    "version": "0.0.86",
+    "time": "2026-12-14",
+    "version": "0.0.89",
     "official": true,
     "downloads": 3869,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-13",
-    "version": "0.0.93",
+    "time": "2026-12-14",
+    "version": "0.0.94",
     "official": true,
     "downloads": 3736,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1005,7 +1005,7 @@
     "version": "3.0.73",
     "official": true,
     "downloads": 10009,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-13",
-    "version": "11.0.44",
+    "time": "2026-12-14",
+    "version": "11.0.45",
     "official": true,
     "downloads": 3341,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1158,7 +1158,7 @@
     "version": "0.0.70",
     "official": true,
     "downloads": 3418,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1284,7 +1284,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 3471,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1392,7 +1392,7 @@
     "version": "0.0.134",
     "official": true,
     "downloads": 12911,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-13",
-    "version": "0.4.25",
+    "time": "2026-12-14",
+    "version": "0.4.26",
     "official": true,
     "downloads": 13743,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1509,7 +1509,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 3615,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
