@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-13",
-    "version": "12.0.39",
+    "time": "2026-12-14",
+    "version": "12.0.41",
     "official": true,
     "downloads": 4535,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1019,11 +1019,11 @@
   "ep_pad_activity_nofication_in_title": {
     "name": "ep_pad_activity_nofication_in_title",
     "description": "* in pad title when an edit event has happened that you might not have seen",
-    "time": "2026-12-13",
-    "version": "0.1.82",
+    "time": "2026-12-14",
+    "version": "0.1.83",
     "official": true,
     "downloads": 3652,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1230,7 +1230,7 @@
     "version": "11.0.47",
     "official": true,
     "downloads": 4249,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1266,7 +1266,7 @@
     "version": "0.0.72",
     "official": true,
     "downloads": 3306,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
