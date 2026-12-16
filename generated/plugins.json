@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-11",
-    "version": "3.1.82",
+    "time": "2026-12-14",
+    "version": "3.1.84",
     "official": true,
     "downloads": 9087,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -681,7 +681,7 @@
     "version": "0.1.34",
     "official": true,
     "downloads": 4748,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -1176,7 +1176,7 @@
     "version": "11.0.44",
     "official": true,
     "downloads": 3955,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-13",
-    "version": "0.3.110",
+    "time": "2026-12-14",
+    "version": "0.3.111",
     "official": true,
     "downloads": 12742,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
