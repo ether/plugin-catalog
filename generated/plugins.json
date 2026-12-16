@@ -69,7 +69,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 3505,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -177,7 +177,7 @@
     "version": "1.0.73",
     "official": true,
     "downloads": 3545,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -375,7 +375,7 @@
     "version": "0.0.84",
     "official": true,
     "downloads": 3857,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -519,7 +519,7 @@
     "version": "0.0.173",
     "official": true,
     "downloads": 13568,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-13",
-    "version": "0.0.75",
+    "time": "2026-12-14",
+    "version": "0.0.76",
     "official": true,
     "downloads": 3320,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -987,7 +987,7 @@
     "version": "11.0.49",
     "official": true,
     "downloads": 4462,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1055,11 +1055,11 @@
   "ep_padlist2": {
     "name": "ep_padlist2",
     "description": "Etherpad plugin to display a list of pads.",
-    "time": "2026-12-13",
-    "version": "2.1.107",
+    "time": "2026-12-14",
+    "version": "2.1.108",
     "official": true,
     "downloads": 3738,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1127,11 +1127,11 @@
   "ep_performance_test_hooks": {
     "name": "ep_performance_test_hooks",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-11",
-    "version": "0.0.76",
+    "time": "2026-12-14",
+    "version": "0.0.78",
     "official": true,
     "downloads": 3458,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1253,8 +1253,8 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-13",
-    "version": "1.0.80",
+    "time": "2026-12-14",
+    "version": "1.0.81",
     "official": true,
     "downloads": 3535,
     "compatibility": "compatible"
@@ -1581,15 +1581,15 @@
     "version": "0.0.137",
     "official": true,
     "downloads": 4027,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-13",
-    "version": "11.0.54",
+    "time": "2026-12-14",
+    "version": "11.0.55",
     "official": true,
     "downloads": 4564,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
