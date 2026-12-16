@@ -1194,7 +1194,7 @@
     "version": "0.0.82",
     "official": true,
     "downloads": 3470,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1455,7 +1455,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 4109,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
