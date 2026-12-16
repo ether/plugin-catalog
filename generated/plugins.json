@@ -56,8 +56,8 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-13",
-    "version": "11.0.76",
+    "time": "2026-12-14",
+    "version": "11.0.77",
     "official": true,
     "downloads": 21886,
     "compatibility": "compatible"
@@ -195,7 +195,7 @@
     "version": "0.0.82",
     "official": true,
     "downloads": 3563,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -456,7 +456,7 @@
     "version": "1.0.75",
     "official": true,
     "downloads": 4196,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-13",
-    "version": "11.0.46",
+    "time": "2026-12-14",
+    "version": "11.0.47",
     "official": true,
     "downloads": 4249,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1262,11 +1262,11 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-11",
-    "version": "0.0.70",
+    "time": "2026-12-14",
+    "version": "0.0.72",
     "official": true,
     "downloads": 3306,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1401,7 +1401,7 @@
     "version": "1.0.66",
     "official": true,
     "downloads": 4279,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
