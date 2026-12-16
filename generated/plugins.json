@@ -636,7 +636,7 @@
     "version": "0.2.154",
     "official": true,
     "downloads": 16004,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -654,7 +654,7 @@
     "version": "1.1.84",
     "official": true,
     "downloads": 3676,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -780,7 +780,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 3911,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-13",
-    "version": "0.0.81",
+    "time": "2026-12-14",
+    "version": "0.0.82",
     "official": true,
     "downloads": 3470,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1325,8 +1325,8 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-13",
-    "version": "0.7.38",
+    "time": "2026-12-14",
+    "version": "0.7.40",
     "official": true,
     "downloads": 14610,
     "compatibility": "compatible"
@@ -1451,11 +1451,11 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-13",
-    "version": "0.0.85",
+    "time": "2026-12-14",
+    "version": "0.0.86",
     "official": true,
     "downloads": 4109,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1527,7 +1527,7 @@
     "version": "1.0.69",
     "official": true,
     "downloads": 4497,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
