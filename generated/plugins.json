@@ -267,7 +267,7 @@
     "version": "3.1.84",
     "official": true,
     "downloads": 9087,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -1208,11 +1208,11 @@
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
     "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-13",
-    "version": "1.0.84",
+    "time": "2026-12-14",
+    "version": "1.0.85",
     "official": true,
     "downloads": 4670,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1428,7 +1428,7 @@
     "version": "0.3.111",
     "official": true,
     "downloads": 12742,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
