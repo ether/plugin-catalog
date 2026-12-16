@@ -236,8 +236,8 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-13",
-    "version": "0.0.84",
+    "time": "2026-12-14",
+    "version": "0.0.85",
     "official": true,
     "downloads": 3632,
     "compatibility": "compatible"
@@ -344,11 +344,11 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-13",
-    "version": "0.0.90",
+    "time": "2026-12-14",
+    "version": "0.0.91",
     "official": true,
     "downloads": 3758,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-11",
-    "version": "11.0.49",
+    "time": "2026-12-14",
+    "version": "11.0.51",
     "official": true,
     "downloads": 4638,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
