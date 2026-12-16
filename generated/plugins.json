@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-13",
-    "version": "0.0.81",
+    "time": "2026-12-14",
+    "version": "0.0.82",
     "official": true,
     "downloads": 3563,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -348,7 +348,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 3758,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-12",
-    "version": "1.0.73",
+    "time": "2026-12-14",
+    "version": "1.0.75",
     "official": true,
     "downloads": 4196,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -465,7 +465,7 @@
     "version": "11.0.51",
     "official": true,
     "downloads": 4638,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-13",
-    "version": "1.0.65",
+    "time": "2026-12-14",
+    "version": "1.0.66",
     "official": true,
     "downloads": 4279,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
