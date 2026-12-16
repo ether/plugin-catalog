@@ -677,11 +677,11 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-13",
-    "version": "0.1.33",
+    "time": "2026-12-14",
+    "version": "0.1.34",
     "official": true,
     "downloads": 4748,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -753,7 +753,7 @@
     "version": "0.2.86",
     "official": true,
     "downloads": 3935,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -1172,11 +1172,11 @@
   "ep_print": {
     "name": "ep_print",
     "description": "Support for printing, works cross browser, supports page breaks",
-    "time": "2026-12-13",
-    "version": "11.0.43",
+    "time": "2026-12-14",
+    "version": "11.0.44",
     "official": true,
     "downloads": 3955,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_promclient": {
     "name": "ep_promclient",
