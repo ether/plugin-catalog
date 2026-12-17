@@ -159,7 +159,7 @@
     "version": "1.0.70",
     "official": true,
     "downloads": 4318,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-11",
-    "version": "0.0.84",
+    "time": "2026-12-14",
+    "version": "0.0.86",
     "official": true,
     "downloads": 3860,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -402,7 +402,7 @@
     "version": "1.0.70",
     "official": true,
     "downloads": 3952,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -546,7 +546,7 @@
     "version": "0.4.130",
     "official": true,
     "downloads": 14347,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -582,7 +582,7 @@
     "version": "11.0.46",
     "official": true,
     "downloads": 4302,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -677,8 +677,8 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-14",
-    "version": "0.1.34",
+    "time": "2026-12-15",
+    "version": "0.1.35",
     "official": true,
     "downloads": 5084,
     "compatibility": "failed"
@@ -1221,7 +1221,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 4487,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1383,7 +1383,7 @@
     "version": "0.0.84",
     "official": true,
     "downloads": 4158,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1410,7 +1410,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 4426,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-11",
-    "version": "0.0.81",
+    "time": "2026-12-14",
+    "version": "0.0.83",
     "official": true,
     "downloads": 3906,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-11",
-    "version": "11.0.51",
+    "time": "2026-12-14",
+    "version": "11.0.53",
     "official": true,
     "downloads": 4394,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
