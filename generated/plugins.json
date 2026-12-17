@@ -384,7 +384,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 4268,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -1464,7 +1464,7 @@
     "version": "0.0.80",
     "official": true,
     "downloads": 3861,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
