@@ -186,7 +186,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 3860,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -380,11 +380,11 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-13",
-    "version": "0.0.94",
+    "time": "2026-12-14",
+    "version": "0.0.95",
     "official": true,
     "downloads": 4268,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -407,8 +407,8 @@
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
     "description": "Disable The reset authorship colours button",
-    "time": "2026-12-13",
-    "version": "0.0.83",
+    "time": "2026-12-14",
+    "version": "0.0.84",
     "official": true,
     "downloads": 4262,
     "compatibility": "compatible"
@@ -1460,11 +1460,11 @@
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-11",
-    "version": "0.0.78",
+    "time": "2026-12-14",
+    "version": "0.0.80",
     "official": true,
     "downloads": 3861,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1473,7 +1473,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 3906,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1491,7 +1491,7 @@
     "version": "11.0.53",
     "official": true,
     "downloads": 4394,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
