@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-11",
-    "version": "1.0.68",
+    "time": "2026-12-14",
+    "version": "1.0.70",
     "official": true,
     "downloads": 4318,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -299,8 +299,8 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-13",
-    "version": "0.0.76",
+    "time": "2026-12-14",
+    "version": "0.0.77",
     "official": true,
     "downloads": 3840,
     "compatibility": "compatible"
@@ -398,11 +398,11 @@
   "ep_disable_imports": {
     "name": "ep_disable_imports",
     "description": "Etherpad plugin to selectively or completely disable imports.",
-    "time": "2026-12-11",
-    "version": "1.0.68",
+    "time": "2026-12-14",
+    "version": "1.0.70",
     "official": true,
     "downloads": 3952,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -542,11 +542,11 @@
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-13",
-    "version": "0.4.129",
+    "time": "2026-12-14",
+    "version": "0.4.130",
     "official": true,
     "downloads": 14347,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -578,11 +578,11 @@
   "ep_git_commit_saved_revision": {
     "name": "ep_git_commit_saved_revision",
     "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
-    "time": "2026-12-13",
-    "version": "11.0.45",
+    "time": "2026-12-14",
+    "version": "11.0.46",
     "official": true,
     "downloads": 4302,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -609,7 +609,7 @@
     "version": "11.0.41",
     "official": true,
     "downloads": 12618,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -645,7 +645,7 @@
     "version": "11.0.47",
     "official": true,
     "downloads": 4425,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -1149,7 +1149,7 @@
     "version": "0.1.82",
     "official": true,
     "downloads": 6848,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1218,10 +1218,10 @@
     "name": "ep_public_view",
     "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
     "time": "2026-12-14",
-    "version": "0.0.94",
+    "version": "0.0.95",
     "official": true,
     "downloads": 4487,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1320,7 +1320,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 4456,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
@@ -1356,7 +1356,7 @@
     "version": "0.0.80",
     "official": true,
     "downloads": 3649,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-11",
-    "version": "0.0.82",
+    "time": "2026-12-14",
+    "version": "0.0.84",
     "official": true,
     "downloads": 4158,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1406,11 +1406,11 @@
   "ep_stats": {
     "name": "ep_stats",
     "description": "See pad Stats in Etherpad",
-    "time": "2026-12-11",
-    "version": "0.0.89",
+    "time": "2026-12-14",
+    "version": "0.0.91",
     "official": true,
     "downloads": 4426,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
@@ -1419,7 +1419,7 @@
     "version": "0.1.78",
     "official": true,
     "downloads": 3896,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
