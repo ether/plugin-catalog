@@ -344,11 +344,11 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-14",
-    "version": "0.0.91",
+    "time": "2026-12-16",
+    "version": "0.0.92",
     "official": true,
     "downloads": 4400,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-14",
-    "version": "0.0.84",
+    "time": "2026-12-16",
+    "version": "0.0.85",
     "official": true,
     "downloads": 4195,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -987,7 +987,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 5049,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
