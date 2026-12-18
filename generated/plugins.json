@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-14",
-    "version": "11.0.59",
+    "time": "2026-12-16",
+    "version": "11.0.60",
     "official": true,
     "downloads": 5240,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -1001,11 +1001,11 @@
   "ep_openid_connect": {
     "name": "ep_openid_connect",
     "description": "Etherpad plugin to authenticate users against an OpenID Connect provider.",
-    "time": "2026-12-14",
-    "version": "3.0.73",
+    "time": "2026-12-16",
+    "version": "3.0.74",
     "official": true,
     "downloads": 10909,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1221,7 +1221,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 4704,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1383,7 +1383,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 4379,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1572,7 +1572,7 @@
     "version": "2.5.75",
     "official": true,
     "downloads": 13205,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
