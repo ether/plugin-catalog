@@ -1212,16 +1212,16 @@
     "version": "1.0.86",
     "official": true,
     "downloads": 5287,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
     "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
-    "time": "2026-12-14",
-    "version": "0.0.95",
+    "time": "2026-12-16",
+    "version": "0.0.96",
     "official": true,
     "downloads": 4704,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-14",
-    "version": "0.0.84",
+    "time": "2026-12-16",
+    "version": "0.0.85",
     "official": true,
     "downloads": 4379,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-13",
-    "version": "2.5.73",
+    "time": "2026-12-16",
+    "version": "2.5.75",
     "official": true,
     "downloads": 13205,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
