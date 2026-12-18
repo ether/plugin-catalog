@@ -983,11 +983,11 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-14",
-    "version": "11.0.49",
+    "time": "2026-12-16",
+    "version": "11.0.50",
     "official": true,
     "downloads": 5049,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1158,7 +1158,7 @@
     "version": "0.0.71",
     "official": true,
     "downloads": 3938,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1266,7 +1266,7 @@
     "version": "0.0.73",
     "official": true,
     "downloads": 3767,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
