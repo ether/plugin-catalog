@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-14",
-    "version": "0.0.82",
+    "time": "2026-12-16",
+    "version": "0.0.83",
     "official": true,
     "downloads": 4138,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -384,7 +384,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 4500,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -605,11 +605,11 @@
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-14",
-    "version": "11.0.41",
+    "time": "2026-12-16",
+    "version": "11.0.42",
     "official": true,
     "downloads": 12751,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -780,7 +780,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 4505,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -933,7 +933,7 @@
     "version": "12.0.42",
     "official": true,
     "downloads": 5260,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1176,7 +1176,7 @@
     "version": "11.0.45",
     "official": true,
     "downloads": 4300,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1235,8 +1235,8 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-14",
-    "version": "0.1.36",
+    "time": "2026-12-16",
+    "version": "0.1.37",
     "official": true,
     "downloads": 5028,
     "compatibility": "compatible"
@@ -1284,7 +1284,7 @@
     "version": "11.0.51",
     "official": true,
     "downloads": 4067,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1356,7 +1356,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 3859,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1473,7 +1473,7 @@
     "version": "0.0.84",
     "official": true,
     "downloads": 4147,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
