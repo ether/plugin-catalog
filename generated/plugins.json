@@ -267,7 +267,7 @@
     "version": "3.1.85",
     "official": true,
     "downloads": 9804,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-14",
-    "version": "0.0.77",
+    "time": "2026-12-16",
+    "version": "0.0.78",
     "official": true,
     "downloads": 4068,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -353,11 +353,11 @@
   "ep_disable_chat": {
     "name": "ep_disable_chat",
     "description": "Disable Chat in Etherpad",
-    "time": "2026-12-14",
-    "version": "0.0.72",
+    "time": "2026-12-16",
+    "version": "0.0.73",
     "official": true,
     "downloads": 4754,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_delete_button": {
     "name": "ep_disable_delete_button",
@@ -852,7 +852,7 @@
     "version": "0.1.89",
     "official": true,
     "downloads": 4295,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -960,7 +960,7 @@
     "version": "0.0.77",
     "official": true,
     "downloads": 3886,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-14",
-    "version": "0.0.82",
+    "time": "2026-12-16",
+    "version": "0.0.83",
     "official": true,
     "downloads": 4029,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
