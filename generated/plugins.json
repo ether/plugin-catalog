@@ -159,7 +159,7 @@
     "version": "1.0.71",
     "official": true,
     "downloads": 4545,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-14",
-    "version": "3.1.84",
+    "time": "2026-12-16",
+    "version": "3.1.85",
     "official": true,
     "downloads": 9804,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -645,7 +645,7 @@
     "version": "11.0.48",
     "official": true,
     "downloads": 4687,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -848,11 +848,11 @@
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-14",
-    "version": "0.1.88",
+    "time": "2026-12-16",
+    "version": "0.1.89",
     "official": true,
     "downloads": 4295,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-14",
-    "version": "0.0.76",
+    "time": "2026-12-16",
+    "version": "0.0.77",
     "official": true,
     "downloads": 3886,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1149,7 +1149,7 @@
     "version": "0.1.83",
     "official": true,
     "downloads": 7074,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1392,7 +1392,7 @@
     "version": "0.0.135",
     "official": true,
     "downloads": 13888,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1509,7 +1509,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 4236,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
@@ -1527,7 +1527,7 @@
     "version": "1.0.70",
     "official": true,
     "downloads": 4982,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
