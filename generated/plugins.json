@@ -186,7 +186,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 4097,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -636,7 +636,7 @@
     "version": "0.2.155",
     "official": true,
     "downloads": 17195,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-14",
-    "version": "0.0.70",
+    "time": "2026-12-16",
+    "version": "0.0.71",
     "official": true,
     "downloads": 3938,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1262,11 +1262,11 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-14",
-    "version": "0.0.72",
+    "time": "2026-12-16",
+    "version": "0.0.73",
     "official": true,
     "downloads": 3767,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
