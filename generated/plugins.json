@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-14",
-    "version": "0.0.86",
+    "time": "2026-12-16",
+    "version": "0.0.87",
     "official": true,
     "downloads": 4097,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -618,7 +618,7 @@
     "version": "1.1.79",
     "official": true,
     "downloads": 4011,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-14",
-    "version": "0.2.154",
+    "time": "2026-12-16",
+    "version": "0.2.155",
     "official": true,
     "downloads": 17195,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1410,7 +1410,7 @@
     "version": "0.0.92",
     "official": true,
     "downloads": 4659,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
