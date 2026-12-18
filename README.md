@@ -52,6 +52,14 @@ the `DEPENDABOT_MERGE_APP_CLIENT_ID` variable and
 `DEPENDABOT_MERGE_APP_PRIVATE_KEY` secret, and allow the app to bypass the
 default branch ruleset for publishing.
 
+The release info workflow checks the latest Etherpad release daily and writes
+its version to `generated/info.json`. It uses the same GitHub App credentials and
+branch bypass as catalog publishing.
+
+The generated files are deployed to GitHub Pages when they change and can also
+be deployed manually. Set the Pages source to **GitHub Actions** in the
+repository settings.
+
 ## Local commands
 
 With Node.js 24 or newer:

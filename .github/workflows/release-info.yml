@@ -1,0 +1,54 @@
+name: Update Etherpad release info
+
+on:
+  schedule:
+    - cron: '25 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: etherpad-release-info
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create publish token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.DEPENDABOT_MERGE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.DEPENDABOT_MERGE_APP_PRIVATE_KEY }}
+          permission-contents: write
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+          token: ${{ steps.app-token.outputs.token }}
+      - name: Update release info
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          tag="$(gh api repos/ether/etherpad/releases/latest --jq .tag_name)"
+          [[ "$tag" =~ ^v?[0-9]+\.[0-9]+\.[0-9]+([.-][A-Za-z0-9.-]+)?$ ]]
+          version="${tag#v}"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+            git switch --detach "refs/remotes/origin/$BRANCH"
+            jq -n --arg version "$version" '{latestVersion: $version}' > generated/info.json
+            git add generated/info.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Update Etherpad release info'
+            if git push origin "HEAD:refs/heads/$BRANCH"; then exit 0; fi
+            echo "Publish failed on attempt $attempt; refreshing the branch before retrying." >&2
+          done
+          echo "Could not publish release info after 5 attempts." >&2
+          exit 1
