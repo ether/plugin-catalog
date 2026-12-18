@@ -330,7 +330,7 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 5240,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -1005,7 +1005,7 @@
     "version": "3.0.74",
     "official": true,
     "downloads": 10909,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
