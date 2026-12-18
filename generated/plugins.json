@@ -65,8 +65,8 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-14",
-    "version": "0.0.89",
+    "time": "2026-12-16",
+    "version": "0.0.90",
     "official": true,
     "downloads": 4053,
     "compatibility": "compatible"
@@ -1208,11 +1208,11 @@
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
     "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-14",
-    "version": "1.0.85",
+    "time": "2026-12-16",
+    "version": "1.0.86",
     "official": true,
     "downloads": 5287,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
