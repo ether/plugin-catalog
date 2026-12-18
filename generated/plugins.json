@@ -60,7 +60,7 @@
     "version": "11.0.78",
     "official": true,
     "downloads": 22743,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -519,7 +519,7 @@
     "version": "0.0.174",
     "official": true,
     "downloads": 14745,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-14",
-    "version": "11.0.47",
+    "time": "2026-12-16",
+    "version": "11.0.48",
     "official": true,
     "downloads": 4941,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
