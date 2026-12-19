@@ -582,7 +582,7 @@
     "version": "11.0.49",
     "official": true,
     "downloads": 4985,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -848,11 +848,11 @@
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-16",
-    "version": "0.1.89",
+    "time": "2026-12-18",
+    "version": "0.1.91",
     "official": true,
     "downloads": 4723,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -1005,7 +1005,7 @@
     "version": "3.0.76",
     "official": true,
     "downloads": 11302,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1505,11 +1505,11 @@
   "ep_timesliderdiff": {
     "name": "ep_timesliderdiff",
     "description": "See a diff view showing the changes between the latest pad and a revision",
-    "time": "2026-12-16",
-    "version": "0.0.88",
+    "time": "2026-12-18",
+    "version": "0.0.90",
     "official": true,
     "downloads": 4757,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_translations": {
     "name": "ep_translations",
