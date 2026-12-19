@@ -375,7 +375,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 4666,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-14",
-    "version": "11.0.51",
+    "time": "2026-12-18",
+    "version": "11.0.54",
     "official": true,
     "downloads": 5871,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-14",
-    "version": "0.3.111",
+    "time": "2026-12-18",
+    "version": "0.3.114",
     "official": true,
     "downloads": 14636,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1572,7 +1572,7 @@
     "version": "2.5.77",
     "official": true,
     "downloads": 12865,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
