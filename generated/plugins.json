@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-16",
-    "version": "11.0.60",
+    "time": "2026-12-18",
+    "version": "11.0.63",
     "official": true,
     "downloads": 5893,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -852,7 +852,7 @@
     "version": "0.1.91",
     "official": true,
     "downloads": 4723,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -1509,7 +1509,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 4757,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
