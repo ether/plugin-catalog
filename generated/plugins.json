@@ -186,7 +186,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 4573,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-14",
-    "version": "0.2.76",
+    "time": "2026-12-18",
+    "version": "0.2.79",
     "official": true,
     "downloads": 4282,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -1208,11 +1208,11 @@
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
     "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-16",
-    "version": "1.0.86",
+    "time": "2026-12-18",
+    "version": "1.0.88",
     "official": true,
     "downloads": 5989,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-16",
-    "version": "0.0.85",
+    "time": "2026-12-18",
+    "version": "0.0.87",
     "official": true,
     "downloads": 4855,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
