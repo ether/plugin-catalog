@@ -3340,8 +3340,8 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-14",
-    "version": "0.0.86",
+    "time": "2026-12-16",
+    "version": "0.0.87",
     "official": true,
     "downloads": 5153,
     "compatibility": "compatible",

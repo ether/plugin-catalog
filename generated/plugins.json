@@ -5,7 +5,7 @@
     "time": "2026-04-03",
     "version": "0.2.20",
     "official": false,
-    "downloads": 695,
+    "downloads": 710,
     "compatibility": "compatible"
   },
   "ep_add_hyperlink": {
@@ -23,7 +23,7 @@
     "time": "2024-01-06",
     "version": "3.0.22",
     "official": false,
-    "downloads": 965,
+    "downloads": 981,
     "compatibility": "compatible"
   },
   "ep_ai_chat": {
@@ -32,7 +32,7 @@
     "time": "2026-11-06",
     "version": "1.2.5",
     "official": true,
-    "downloads": 381,
+    "downloads": 382,
     "compatibility": "compatible"
   },
   "ep_ai_core": {
@@ -41,7 +41,7 @@
     "time": "2026-11-04",
     "version": "1.1.0",
     "official": true,
-    "downloads": 3485,
+    "downloads": 3756,
     "compatibility": "compatible"
   },
   "ep_ai_mcp": {
@@ -50,7 +50,7 @@
     "time": "2026-11-07",
     "version": "1.0.5",
     "official": true,
-    "downloads": 2947,
+    "downloads": 3217,
     "compatibility": "compatible"
   },
   "ep_align": {
@@ -59,7 +59,7 @@
     "time": "2026-12-16",
     "version": "11.0.78",
     "official": true,
-    "downloads": 22528,
+    "downloads": 22863,
     "compatibility": "compatible"
   },
   "ep_announce": {
@@ -68,7 +68,7 @@
     "time": "2026-12-16",
     "version": "0.0.90",
     "official": true,
-    "downloads": 4289,
+    "downloads": 4459,
     "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
@@ -77,7 +77,7 @@
     "time": "2024-12-06",
     "version": "1.0.15",
     "official": false,
-    "downloads": 444,
+    "downloads": 462,
     "compatibility": "failed"
   },
   "ep_auth_session": {
@@ -86,7 +86,7 @@
     "time": "2026-02-02",
     "version": "1.1.2",
     "official": false,
-    "downloads": 1667,
+    "downloads": 1928,
     "compatibility": "compatible"
   },
   "ep_author_follow": {
@@ -95,7 +95,7 @@
     "time": "2026-12-14",
     "version": "11.0.50",
     "official": true,
-    "downloads": 5017,
+    "downloads": 5246,
     "compatibility": "compatible"
   },
   "ep_author_hover": {
@@ -104,7 +104,7 @@
     "time": "2026-12-16",
     "version": "11.0.55",
     "official": true,
-    "downloads": 13838,
+    "downloads": 14500,
     "compatibility": "compatible"
   },
   "ep_author_neat2": {
@@ -113,7 +113,7 @@
     "time": "2026-12-13",
     "version": "2.0.72",
     "official": true,
-    "downloads": 3864,
+    "downloads": 3860,
     "compatibility": "compatible"
   },
   "ep_authorship_toggle": {
@@ -122,7 +122,7 @@
     "time": "2023-10-11",
     "version": "0.0.9",
     "official": false,
-    "downloads": 324,
+    "downloads": 336,
     "compatibility": "compatible"
   },
   "ep_back_button2": {
@@ -131,7 +131,7 @@
     "time": "2022-04-24",
     "version": "0.4.0",
     "official": false,
-    "downloads": 207,
+    "downloads": 209,
     "compatibility": "failed"
   },
   "ep_bookmark": {
@@ -149,7 +149,7 @@
     "time": "2026-07-22",
     "version": "0.1.0",
     "official": false,
-    "downloads": 126,
+    "downloads": 127,
     "compatibility": "compatible"
   },
   "ep_button_link": {
@@ -158,7 +158,7 @@
     "time": "2026-12-16",
     "version": "1.0.71",
     "official": true,
-    "downloads": 4763,
+    "downloads": 4995,
     "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
@@ -167,7 +167,7 @@
     "time": "2022-04-20",
     "version": "0.1.1",
     "official": false,
-    "downloads": 240,
+    "downloads": 242,
     "compatibility": "compatible"
   },
   "ep_chat_log_join_leave": {
@@ -176,7 +176,7 @@
     "time": "2026-12-14",
     "version": "1.0.73",
     "official": true,
-    "downloads": 4298,
+    "downloads": 4560,
     "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
@@ -185,7 +185,7 @@
     "time": "2026-12-16",
     "version": "0.0.87",
     "official": true,
-    "downloads": 4333,
+    "downloads": 4573,
     "compatibility": "compatible"
   },
   "ep_clear_formatting": {
@@ -194,7 +194,7 @@
     "time": "2026-12-16",
     "version": "0.0.83",
     "official": true,
-    "downloads": 4381,
+    "downloads": 4629,
     "compatibility": "compatible"
   },
   "ep_cloudron": {
@@ -203,7 +203,7 @@
     "time": "2022-01-31",
     "version": "4.2.5",
     "official": false,
-    "downloads": 462,
+    "downloads": 468,
     "compatibility": "failed"
   },
   "ep_colibris_full_width": {
@@ -221,7 +221,7 @@
     "time": "2026-12-13",
     "version": "11.1.53",
     "official": true,
-    "downloads": 10650,
+    "downloads": 10755,
     "compatibility": "compatible"
   },
   "ep_content_title": {
@@ -230,7 +230,7 @@
     "time": "2022-04-24",
     "version": "0.4.2",
     "official": false,
-    "downloads": 627,
+    "downloads": 639,
     "compatibility": "failed"
   },
   "ep_copy_paste_select_all": {
@@ -239,7 +239,7 @@
     "time": "2026-12-14",
     "version": "0.0.85",
     "official": true,
-    "downloads": 4467,
+    "downloads": 4706,
     "compatibility": "compatible"
   },
   "ep_countable": {
@@ -257,7 +257,7 @@
     "time": "2026-06-16",
     "version": "1.0.1",
     "official": false,
-    "downloads": 140,
+    "downloads": 144,
     "compatibility": "compatible"
   },
   "ep_cursortrace": {
@@ -266,7 +266,7 @@
     "time": "2026-12-16",
     "version": "3.1.85",
     "official": true,
-    "downloads": 10040,
+    "downloads": 10563,
     "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
@@ -275,7 +275,7 @@
     "time": "2023-10-10",
     "version": "1.0.4",
     "official": false,
-    "downloads": 250,
+    "downloads": 266,
     "compatibility": "failed"
   },
   "ep_data_tables": {
@@ -284,7 +284,7 @@
     "time": "2026-07-22",
     "version": "0.1.0",
     "official": false,
-    "downloads": 760,
+    "downloads": 771,
     "compatibility": "compatible"
   },
   "ep_default_colors_off": {
@@ -293,7 +293,7 @@
     "time": "2026-07-22",
     "version": "0.0.2",
     "official": false,
-    "downloads": 155,
+    "downloads": 154,
     "compatibility": "compatible"
   },
   "ep_define": {
@@ -302,7 +302,7 @@
     "time": "2026-12-16",
     "version": "0.0.78",
     "official": true,
-    "downloads": 4316,
+    "downloads": 4552,
     "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
@@ -311,7 +311,7 @@
     "time": "2025-09-16",
     "version": "0.0.36",
     "official": false,
-    "downloads": 818,
+    "downloads": 839,
     "compatibility": "compatible"
   },
   "ep_delete_empty_pads": {
@@ -320,7 +320,7 @@
     "time": "2025-09-16",
     "version": "0.0.11",
     "official": false,
-    "downloads": 557,
+    "downloads": 560,
     "compatibility": "failed"
   },
   "ep_desktop_notifications": {
@@ -329,7 +329,7 @@
     "time": "2026-12-16",
     "version": "11.0.60",
     "official": true,
-    "downloads": 5472,
+    "downloads": 5893,
     "compatibility": "compatible"
   },
   "ep_dg_auth": {
@@ -338,7 +338,7 @@
     "time": "2023-09-04",
     "version": "0.0.3",
     "official": false,
-    "downloads": 163,
+    "downloads": 162,
     "compatibility": "compatible"
   },
   "ep_disable_change_author_name": {
@@ -347,7 +347,7 @@
     "time": "2026-12-16",
     "version": "0.0.92",
     "official": true,
-    "downloads": 4627,
+    "downloads": 4864,
     "compatibility": "compatible"
   },
   "ep_disable_chat": {
@@ -356,7 +356,7 @@
     "time": "2026-12-16",
     "version": "0.0.73",
     "official": true,
-    "downloads": 5024,
+    "downloads": 5255,
     "compatibility": "compatible"
   },
   "ep_disable_delete_button": {
@@ -365,7 +365,7 @@
     "time": "2026-07-22",
     "version": "0.0.2",
     "official": false,
-    "downloads": 148,
+    "downloads": 149,
     "compatibility": "compatible"
   },
   "ep_disable_drag_and_drop": {
@@ -374,7 +374,7 @@
     "time": "2026-12-16",
     "version": "0.0.85",
     "official": true,
-    "downloads": 4413,
+    "downloads": 4666,
     "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
@@ -383,7 +383,7 @@
     "time": "2026-12-16",
     "version": "0.0.96",
     "official": true,
-    "downloads": 4777,
+    "downloads": 5018,
     "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
@@ -392,7 +392,7 @@
     "time": "2026-07-22",
     "version": "0.0.34",
     "official": false,
-    "downloads": 206,
+    "downloads": 208,
     "compatibility": "failed"
   },
   "ep_disable_imports": {
@@ -401,7 +401,7 @@
     "time": "2026-12-14",
     "version": "1.0.70",
     "official": true,
-    "downloads": 4454,
+    "downloads": 4745,
     "compatibility": "failed"
   },
   "ep_disable_reset_authorship_colours": {
@@ -410,7 +410,7 @@
     "time": "2026-12-14",
     "version": "0.0.84",
     "official": true,
-    "downloads": 4720,
+    "downloads": 4892,
     "compatibility": "compatible"
   },
   "ep_discordauth": {
@@ -419,7 +419,7 @@
     "time": "2024-09-24",
     "version": "0.1.2",
     "official": false,
-    "downloads": 158,
+    "downloads": 160,
     "compatibility": "failed"
   },
   "ep_divider_line": {
@@ -428,7 +428,7 @@
     "time": "2026-01-28",
     "version": "1.0.1",
     "official": false,
-    "downloads": 227,
+    "downloads": 221,
     "compatibility": "compatible"
   },
   "ep_dm_demo": {
@@ -437,7 +437,7 @@
     "time": "2024-07-05",
     "version": "0.0.24",
     "official": false,
-    "downloads": 508,
+    "downloads": 527,
     "compatibility": "compatible"
   },
   "ep_docx_html_customizer": {
@@ -446,7 +446,7 @@
     "time": "2026-07-27",
     "version": "0.1.76",
     "official": false,
-    "downloads": 527,
+    "downloads": 531,
     "compatibility": "compatible"
   },
   "ep_dynamic_default_content": {
@@ -455,7 +455,7 @@
     "time": "2026-12-14",
     "version": "1.0.75",
     "official": true,
-    "downloads": 4956,
+    "downloads": 5198,
     "compatibility": "compatible"
   },
   "ep_email_notifications": {
@@ -464,7 +464,7 @@
     "time": "2026-12-14",
     "version": "11.0.51",
     "official": true,
-    "downloads": 5651,
+    "downloads": 5871,
     "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
@@ -473,7 +473,7 @@
     "time": "2023-10-11",
     "version": "0.0.8",
     "official": false,
-    "downloads": 283,
+    "downloads": 296,
     "compatibility": "compatible"
   },
   "ep_embedmedia": {
@@ -482,7 +482,7 @@
     "time": "2026-12-14",
     "version": "0.0.132",
     "official": true,
-    "downloads": 4996,
+    "downloads": 5251,
     "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
@@ -491,7 +491,7 @@
     "time": "2026-07-22",
     "version": "0.1.2",
     "official": false,
-    "downloads": 174,
+    "downloads": 177,
     "compatibility": "compatible"
   },
   "ep_file_menu_toolbar": {
@@ -500,7 +500,7 @@
     "time": "2026-12-14",
     "version": "0.2.76",
     "official": true,
-    "downloads": 4066,
+    "downloads": 4282,
     "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
@@ -509,7 +509,7 @@
     "time": "2022-06-28",
     "version": "0.0.15",
     "official": false,
-    "downloads": 400,
+    "downloads": 407,
     "compatibility": "compatible"
   },
   "ep_font_color": {
@@ -518,7 +518,7 @@
     "time": "2026-12-16",
     "version": "0.0.174",
     "official": true,
-    "downloads": 15060,
+    "downloads": 15636,
     "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
@@ -527,7 +527,7 @@
     "time": "2026-07-22",
     "version": "0.1.4",
     "official": false,
-    "downloads": 183,
+    "downloads": 188,
     "compatibility": "compatible"
   },
   "ep_font_family": {
@@ -536,7 +536,7 @@
     "time": "2026-12-14",
     "version": "0.5.124",
     "official": true,
-    "downloads": 6551,
+    "downloads": 6881,
     "compatibility": "compatible"
   },
   "ep_font_size": {
@@ -545,7 +545,7 @@
     "time": "2026-12-14",
     "version": "0.4.130",
     "official": true,
-    "downloads": 14538,
+    "downloads": 15152,
     "compatibility": "compatible"
   },
   "ep_foot_note": {
@@ -554,7 +554,7 @@
     "time": "2023-10-11",
     "version": "0.1.7",
     "official": false,
-    "downloads": 427,
+    "downloads": 454,
     "compatibility": "compatible"
   },
   "ep_framasoft": {
@@ -563,7 +563,7 @@
     "time": "2025-09-16",
     "version": "0.0.6",
     "official": false,
-    "downloads": 149,
+    "downloads": 150,
     "compatibility": "compatible"
   },
   "ep_framasoft_table_of_contents": {
@@ -572,7 +572,7 @@
     "time": "2023-01-24",
     "version": "0.4.2",
     "official": false,
-    "downloads": 156,
+    "downloads": 154,
     "compatibility": "compatible"
   },
   "ep_git_commit_saved_revision": {
@@ -581,7 +581,7 @@
     "time": "2026-12-14",
     "version": "11.0.46",
     "official": true,
-    "downloads": 4757,
+    "downloads": 4985,
     "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
@@ -590,7 +590,7 @@
     "time": "2022-09-23",
     "version": "1.0.1",
     "official": false,
-    "downloads": 153,
+    "downloads": 157,
     "compatibility": "compatible"
   },
   "ep_guest": {
@@ -599,7 +599,7 @@
     "time": "2026-04-17",
     "version": "1.0.72",
     "official": true,
-    "downloads": 8683,
+    "downloads": 9109,
     "compatibility": "compatible"
   },
   "ep_hash_auth": {
@@ -608,7 +608,7 @@
     "time": "2026-12-16",
     "version": "11.0.42",
     "official": true,
-    "downloads": 12763,
+    "downloads": 13472,
     "compatibility": "compatible"
   },
   "ep_headerauth": {
@@ -617,7 +617,7 @@
     "time": "2026-12-16",
     "version": "1.1.79",
     "official": true,
-    "downloads": 4249,
+    "downloads": 4531,
     "compatibility": "compatible"
   },
   "ep_heading_plugin": {
@@ -626,7 +626,7 @@
     "time": "2022-04-24",
     "version": "0.2.0",
     "official": false,
-    "downloads": 266,
+    "downloads": 271,
     "compatibility": "compatible"
   },
   "ep_headings2": {
@@ -635,7 +635,7 @@
     "time": "2026-12-16",
     "version": "0.2.155",
     "official": true,
-    "downloads": 17242,
+    "downloads": 18051,
     "compatibility": "compatible"
   },
   "ep_helmet": {
@@ -644,7 +644,7 @@
     "time": "2026-12-16",
     "version": "11.0.48",
     "official": true,
-    "downloads": 4991,
+    "downloads": 5221,
     "compatibility": "failed"
   },
   "ep_help_bubbles": {
@@ -653,7 +653,7 @@
     "time": "2026-12-14",
     "version": "1.1.84",
     "official": true,
-    "downloads": 4202,
+    "downloads": 4436,
     "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
@@ -662,7 +662,7 @@
     "time": "2026-12-13",
     "version": "0.0.69",
     "official": true,
-    "downloads": 3782,
+    "downloads": 3773,
     "compatibility": "compatible"
   },
   "ep_hide_referrer": {
@@ -671,7 +671,7 @@
     "time": "2026-12-14",
     "version": "0.0.91",
     "official": true,
-    "downloads": 4691,
+    "downloads": 4935,
     "compatibility": "compatible"
   },
   "ep_hljs": {
@@ -680,7 +680,7 @@
     "time": "2026-12-15",
     "version": "0.1.35",
     "official": true,
-    "downloads": 5738,
+    "downloads": 6023,
     "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
@@ -689,7 +689,7 @@
     "time": "2026-08-04",
     "version": "0.2.7",
     "official": false,
-    "downloads": 335,
+    "downloads": 339,
     "compatibility": "compatible"
   },
   "ep_icatplus_auth": {
@@ -698,7 +698,7 @@
     "time": "2022-09-09",
     "version": "0.0.5",
     "official": false,
-    "downloads": 203,
+    "downloads": 204,
     "compatibility": "compatible"
   },
   "ep_image_insert": {
@@ -707,7 +707,7 @@
     "time": "2023-03-24",
     "version": "1.0.7",
     "official": false,
-    "downloads": 246,
+    "downloads": 248,
     "compatibility": "compatible"
   },
   "ep_image_upload": {
@@ -716,7 +716,7 @@
     "time": "2024-01-25",
     "version": "1.0.105",
     "official": false,
-    "downloads": 4348,
+    "downloads": 4384,
     "compatibility": "compatible"
   },
   "ep_images_extended": {
@@ -725,7 +725,7 @@
     "time": "2026-07-22",
     "version": "1.1.5",
     "official": false,
-    "downloads": 507,
+    "downloads": 502,
     "compatibility": "compatible"
   },
   "ep_images_extended_v2": {
@@ -734,7 +734,7 @@
     "time": "2026-06-16",
     "version": "2.0.6",
     "official": false,
-    "downloads": 249,
+    "downloads": 258,
     "compatibility": "compatible"
   },
   "ep_infini": {
@@ -752,7 +752,7 @@
     "time": "2026-12-14",
     "version": "0.2.86",
     "official": true,
-    "downloads": 4642,
+    "downloads": 4884,
     "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
@@ -761,7 +761,7 @@
     "time": "2022-04-14",
     "version": "0.0.7",
     "official": false,
-    "downloads": 216,
+    "downloads": 218,
     "compatibility": "failed"
   },
   "ep_inline_voting": {
@@ -770,7 +770,7 @@
     "time": "2023-10-10",
     "version": "0.0.16",
     "official": false,
-    "downloads": 418,
+    "downloads": 439,
     "compatibility": "compatible"
   },
   "ep_invite_via_email": {
@@ -779,7 +779,7 @@
     "time": "2026-12-16",
     "version": "0.0.90",
     "official": true,
-    "downloads": 4755,
+    "downloads": 4989,
     "compatibility": "compatible"
   },
   "ep_joewang_123": {
@@ -788,7 +788,7 @@
     "time": "2022-09-23",
     "version": "1.0.2",
     "official": false,
-    "downloads": 162,
+    "downloads": 164,
     "compatibility": "compatible"
   },
   "ep_kaput": {
@@ -797,7 +797,7 @@
     "time": "2025-08-25",
     "version": "0.0.18",
     "official": true,
-    "downloads": 341,
+    "downloads": 360,
     "compatibility": "failed"
   },
   "ep_kodama": {
@@ -806,7 +806,7 @@
     "time": "2024-06-08",
     "version": "0.2.1",
     "official": false,
-    "downloads": 221,
+    "downloads": 253,
     "compatibility": "compatible"
   },
   "ep_kotocoop_image_upload": {
@@ -815,7 +815,7 @@
     "time": "2025-12-10",
     "version": "1.2.1",
     "official": false,
-    "downloads": 495,
+    "downloads": 498,
     "compatibility": "compatible"
   },
   "ep_ldapauth_ng": {
@@ -824,7 +824,7 @@
     "time": "2022-11-03",
     "version": "0.4.36",
     "official": false,
-    "downloads": 1254,
+    "downloads": 1274,
     "compatibility": "failed"
   },
   "ep_line_spacing": {
@@ -833,7 +833,7 @@
     "time": "2022-01-24",
     "version": "1.0.2",
     "official": false,
-    "downloads": 281,
+    "downloads": 283,
     "compatibility": "compatible"
   },
   "ep_linkify2": {
@@ -842,7 +842,7 @@
     "time": "2023-02-27",
     "version": "0.1.3",
     "official": false,
-    "downloads": 141,
+    "downloads": 142,
     "compatibility": "compatible"
   },
   "ep_list_pads": {
@@ -851,7 +851,7 @@
     "time": "2026-12-16",
     "version": "0.1.89",
     "official": true,
-    "downloads": 4567,
+    "downloads": 4723,
     "compatibility": "compatible"
   },
   "ep_loading_message": {
@@ -860,7 +860,7 @@
     "time": "2026-12-14",
     "version": "0.0.89",
     "official": true,
-    "downloads": 4754,
+    "downloads": 5149,
     "compatibility": "compatible"
   },
   "ep_maadix": {
@@ -869,7 +869,7 @@
     "time": "2025-10-31",
     "version": "3.0.2",
     "official": false,
-    "downloads": 320,
+    "downloads": 323,
     "compatibility": "compatible"
   },
   "ep_mammoth": {
@@ -878,7 +878,7 @@
     "time": "2026-05-09",
     "version": "11.0.22",
     "official": true,
-    "downloads": 884,
+    "downloads": 910,
     "compatibility": "compatible"
   },
   "ep_markdown": {
@@ -887,7 +887,7 @@
     "time": "2026-12-16",
     "version": "12.0.54",
     "official": true,
-    "downloads": 23047,
+    "downloads": 23671,
     "compatibility": "compatible"
   },
   "ep_markdown_toc": {
@@ -896,7 +896,7 @@
     "time": "2025-12-28",
     "version": "1.0.10",
     "official": false,
-    "downloads": 197,
+    "downloads": 196,
     "compatibility": "compatible"
   },
   "ep_mathjax": {
@@ -905,7 +905,7 @@
     "time": "2026-12-16",
     "version": "2.0.76",
     "official": true,
-    "downloads": 5162,
+    "downloads": 5392,
     "compatibility": "compatible"
   },
   "ep_matomo": {
@@ -914,7 +914,7 @@
     "time": "2024-01-31",
     "version": "0.0.2",
     "official": false,
-    "downloads": 135,
+    "downloads": 138,
     "compatibility": "compatible"
   },
   "ep_media_upload": {
@@ -923,7 +923,7 @@
     "time": "2026-07-28",
     "version": "0.2.6",
     "official": false,
-    "downloads": 265,
+    "downloads": 263,
     "compatibility": "compatible"
   },
   "ep_mediawiki": {
@@ -932,7 +932,7 @@
     "time": "2026-12-16",
     "version": "12.0.42",
     "official": true,
-    "downloads": 5569,
+    "downloads": 5833,
     "compatibility": "compatible"
   },
   "ep_mention": {
@@ -941,7 +941,7 @@
     "time": "2023-05-05",
     "version": "0.0.2",
     "official": false,
-    "downloads": 141,
+    "downloads": 142,
     "compatibility": "failed"
   },
   "ep_mention_plugin": {
@@ -950,7 +950,7 @@
     "time": "2022-04-24",
     "version": "0.2.9",
     "official": false,
-    "downloads": 641,
+    "downloads": 659,
     "compatibility": "failed"
   },
   "ep_monospace_default": {
@@ -959,7 +959,7 @@
     "time": "2026-12-16",
     "version": "0.0.77",
     "official": true,
-    "downloads": 4149,
+    "downloads": 4389,
     "compatibility": "compatible"
   },
   "ep_mypads": {
@@ -968,7 +968,7 @@
     "time": "2026-05-18",
     "version": "2.0.1",
     "official": false,
-    "downloads": 1938,
+    "downloads": 1922,
     "compatibility": "failed"
   },
   "ep_no_console": {
@@ -977,7 +977,7 @@
     "time": "2022-04-24",
     "version": "0.3.0",
     "official": false,
-    "downloads": 135,
+    "downloads": 137,
     "compatibility": "failed"
   },
   "ep_oauth": {
@@ -986,7 +986,7 @@
     "time": "2026-12-16",
     "version": "11.0.50",
     "official": true,
-    "downloads": 5272,
+    "downloads": 5741,
     "compatibility": "compatible"
   },
   "ep_offline_edit": {
@@ -995,7 +995,7 @@
     "time": "2026-12-14",
     "version": "0.0.94",
     "official": true,
-    "downloads": 4593,
+    "downloads": 4831,
     "compatibility": "compatible"
   },
   "ep_openid_connect": {
@@ -1004,7 +1004,7 @@
     "time": "2026-12-16",
     "version": "3.0.74",
     "official": true,
-    "downloads": 11022,
+    "downloads": 11302,
     "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
@@ -1013,7 +1013,7 @@
     "time": "2026-11-08",
     "version": "0.1.0",
     "official": false,
-    "downloads": 185,
+    "downloads": 186,
     "compatibility": "failed"
   },
   "ep_pad_activity_nofication_in_title": {
@@ -1022,7 +1022,7 @@
     "time": "2026-12-14",
     "version": "0.1.83",
     "official": true,
-    "downloads": 4458,
+    "downloads": 4689,
     "compatibility": "compatible"
   },
   "ep_pad_title": {
@@ -1031,7 +1031,7 @@
     "time": "2026-12-14",
     "version": "11.0.45",
     "official": true,
-    "downloads": 4114,
+    "downloads": 4349,
     "compatibility": "compatible"
   },
   "ep_pad-lister": {
@@ -1040,7 +1040,7 @@
     "time": "2026-03-13",
     "version": "1.3.0",
     "official": false,
-    "downloads": 291,
+    "downloads": 293,
     "compatibility": "compatible"
   },
   "ep_pad-lister2": {
@@ -1049,7 +1049,7 @@
     "time": "2026-11-30",
     "version": "2.0.2",
     "official": false,
-    "downloads": 904,
+    "downloads": 913,
     "compatibility": "compatible"
   },
   "ep_padlist2": {
@@ -1058,7 +1058,7 @@
     "time": "2026-12-14",
     "version": "2.1.108",
     "official": true,
-    "downloads": 4612,
+    "downloads": 4902,
     "compatibility": "compatible"
   },
   "ep_padlisting": {
@@ -1067,7 +1067,7 @@
     "time": "2025-02-16",
     "version": "0.0.10",
     "official": false,
-    "downloads": 136,
+    "downloads": 137,
     "compatibility": "compatible"
   },
   "ep_pads_api": {
@@ -1076,7 +1076,7 @@
     "time": "2026-06-30",
     "version": "1.1.0",
     "official": false,
-    "downloads": 210,
+    "downloads": 218,
     "compatibility": "compatible"
   },
   "ep_pads_stats": {
@@ -1085,7 +1085,7 @@
     "time": "2026-03-31",
     "version": "0.0.12",
     "official": false,
-    "downloads": 272,
+    "downloads": 276,
     "compatibility": "compatible"
   },
   "ep_pads_view": {
@@ -1094,7 +1094,7 @@
     "time": "2026-06-18",
     "version": "1.0.6",
     "official": false,
-    "downloads": 177,
+    "downloads": 184,
     "compatibility": "compatible"
   },
   "ep_page_breaks": {
@@ -1103,7 +1103,7 @@
     "time": "2024-04-30",
     "version": "1.0.9",
     "official": false,
-    "downloads": 248,
+    "downloads": 260,
     "compatibility": "compatible"
   },
   "ep_pdf_export_chromium": {
@@ -1112,7 +1112,7 @@
     "time": "2026-06-16",
     "version": "1.0.6",
     "official": false,
-    "downloads": 203,
+    "downloads": 212,
     "compatibility": "compatible"
   },
   "ep_pdf_export_print": {
@@ -1121,7 +1121,7 @@
     "time": "2026-06-18",
     "version": "1.0.7",
     "official": false,
-    "downloads": 244,
+    "downloads": 258,
     "compatibility": "compatible"
   },
   "ep_performance_test_hooks": {
@@ -1130,7 +1130,7 @@
     "time": "2026-12-14",
     "version": "0.0.78",
     "official": true,
-    "downloads": 4070,
+    "downloads": 4296,
     "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
@@ -1139,7 +1139,7 @@
     "time": "2026-12-09",
     "version": "0.6.13",
     "official": true,
-    "downloads": 31672,
+    "downloads": 32862,
     "compatibility": "compatible"
   },
   "ep_post_data": {
@@ -1148,7 +1148,7 @@
     "time": "2026-12-16",
     "version": "0.1.83",
     "official": true,
-    "downloads": 7295,
+    "downloads": 7777,
     "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
@@ -1157,7 +1157,7 @@
     "time": "2026-12-16",
     "version": "0.0.71",
     "official": true,
-    "downloads": 4165,
+    "downloads": 4442,
     "compatibility": "compatible"
   },
   "ep_previewtable": {
@@ -1175,7 +1175,7 @@
     "time": "2026-12-16",
     "version": "11.0.45",
     "official": true,
-    "downloads": 4537,
+    "downloads": 4765,
     "compatibility": "compatible"
   },
   "ep_promclient": {
@@ -1193,7 +1193,7 @@
     "time": "2026-12-16",
     "version": "0.0.83",
     "official": true,
-    "downloads": 4216,
+    "downloads": 4466,
     "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
@@ -1211,7 +1211,7 @@
     "time": "2026-12-16",
     "version": "1.0.86",
     "official": true,
-    "downloads": 5507,
+    "downloads": 5989,
     "compatibility": "compatible"
   },
   "ep_public_view": {
@@ -1220,7 +1220,7 @@
     "time": "2026-12-16",
     "version": "0.0.96",
     "official": true,
-    "downloads": 4989,
+    "downloads": 5385,
     "compatibility": "compatible"
   },
   "ep_real_time_chat": {
@@ -1229,7 +1229,7 @@
     "time": "2026-12-16",
     "version": "11.0.48",
     "official": true,
-    "downloads": 5173,
+    "downloads": 5442,
     "compatibility": "compatible"
   },
   "ep_reference": {
@@ -1238,7 +1238,7 @@
     "time": "2026-12-16",
     "version": "0.1.37",
     "official": true,
-    "downloads": 5248,
+    "downloads": 5458,
     "compatibility": "compatible"
   },
   "ep_resize": {
@@ -1247,7 +1247,7 @@
     "time": "2023-10-11",
     "version": "0.0.18",
     "official": false,
-    "downloads": 410,
+    "downloads": 443,
     "compatibility": "compatible"
   },
   "ep_rewrite_share_paths": {
@@ -1256,7 +1256,7 @@
     "time": "2026-12-16",
     "version": "1.0.82",
     "official": true,
-    "downloads": 4000,
+    "downloads": 4223,
     "compatibility": "compatible"
   },
   "ep_right_to_left": {
@@ -1265,7 +1265,7 @@
     "time": "2026-12-16",
     "version": "0.0.73",
     "official": true,
-    "downloads": 3973,
+    "downloads": 4221,
     "compatibility": "compatible"
   },
   "ep_rocketchat": {
@@ -1274,7 +1274,7 @@
     "time": "2022-06-29",
     "version": "0.0.3",
     "official": false,
-    "downloads": 170,
+    "downloads": 172,
     "compatibility": "compatible"
   },
   "ep_rss": {
@@ -1283,7 +1283,7 @@
     "time": "2026-12-16",
     "version": "11.0.51",
     "official": true,
-    "downloads": 4275,
+    "downloads": 4529,
     "compatibility": "compatible"
   },
   "ep_sciencemesh": {
@@ -1292,7 +1292,7 @@
     "time": "2023-01-09",
     "version": "0.2.1",
     "official": false,
-    "downloads": 375,
+    "downloads": 396,
     "compatibility": "failed"
   },
   "ep_script_elements": {
@@ -1301,7 +1301,7 @@
     "time": "2024-04-29",
     "version": "0.0.1",
     "official": false,
-    "downloads": 5657,
+    "downloads": 5403,
     "compatibility": "failed"
   },
   "ep_script_page_view": {
@@ -1319,7 +1319,7 @@
     "time": "2026-12-14",
     "version": "0.0.86",
     "official": true,
-    "downloads": 4978,
+    "downloads": 5216,
     "compatibility": "compatible"
   },
   "ep_set_title_on_pad": {
@@ -1328,7 +1328,7 @@
     "time": "2026-12-14",
     "version": "0.7.40",
     "official": true,
-    "downloads": 15966,
+    "downloads": 16915,
     "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
@@ -1337,7 +1337,7 @@
     "time": "2023-09-20",
     "version": "3.0.5",
     "official": false,
-    "downloads": 147,
+    "downloads": 151,
     "compatibility": "compatible"
   },
   "ep_short_edition_countable": {
@@ -1355,7 +1355,7 @@
     "time": "2026-12-16",
     "version": "0.0.81",
     "official": true,
-    "downloads": 4077,
+    "downloads": 4294,
     "compatibility": "compatible"
   },
   "ep_simple_creator": {
@@ -1364,7 +1364,7 @@
     "time": "2026-12-03",
     "version": "0.0.7",
     "official": false,
-    "downloads": 452,
+    "downloads": 457,
     "compatibility": "compatible"
   },
   "ep_small_list": {
@@ -1373,7 +1373,7 @@
     "time": "2026-11-11",
     "version": "0.6.0",
     "official": false,
-    "downloads": 317,
+    "downloads": 327,
     "compatibility": "compatible"
   },
   "ep_special_characters": {
@@ -1382,7 +1382,7 @@
     "time": "2026-12-16",
     "version": "0.0.85",
     "official": true,
-    "downloads": 4607,
+    "downloads": 4855,
     "compatibility": "compatible"
   },
   "ep_spellcheck": {
@@ -1391,7 +1391,7 @@
     "time": "2026-12-16",
     "version": "0.0.135",
     "official": true,
-    "downloads": 13985,
+    "downloads": 14764,
     "compatibility": "compatible"
   },
   "ep_stable_authorid": {
@@ -1400,7 +1400,7 @@
     "time": "2026-12-14",
     "version": "1.0.66",
     "official": true,
-    "downloads": 5045,
+    "downloads": 5299,
     "compatibility": "compatible"
   },
   "ep_stats": {
@@ -1409,7 +1409,7 @@
     "time": "2026-12-16",
     "version": "0.0.92",
     "official": true,
-    "downloads": 4931,
+    "downloads": 5171,
     "compatibility": "compatible"
   },
   "ep_sticky_attributes": {
@@ -1418,7 +1418,7 @@
     "time": "2026-12-14",
     "version": "0.1.78",
     "official": true,
-    "downloads": 4326,
+    "downloads": 4551,
     "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
@@ -1427,7 +1427,7 @@
     "time": "2026-12-14",
     "version": "0.3.111",
     "official": true,
-    "downloads": 14013,
+    "downloads": 14636,
     "compatibility": "compatible"
   },
   "ep_table_export": {
@@ -1436,7 +1436,7 @@
     "time": "2026-06-16",
     "version": "1.0.5",
     "official": false,
-    "downloads": 295,
+    "downloads": 309,
     "compatibility": "compatible"
   },
   "ep_table_of_contents": {
@@ -1445,7 +1445,7 @@
     "time": "2026-12-14",
     "version": "0.4.26",
     "official": true,
-    "downloads": 14276,
+    "downloads": 14919,
     "compatibility": "compatible"
   },
   "ep_template_content": {
@@ -1454,7 +1454,7 @@
     "time": "2026-12-16",
     "version": "0.0.87",
     "official": true,
-    "downloads": 4913,
+    "downloads": 5153,
     "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
@@ -1463,7 +1463,7 @@
     "time": "2026-12-14",
     "version": "0.0.80",
     "official": true,
-    "downloads": 4381,
+    "downloads": 4606,
     "compatibility": "compatible"
   },
   "ep_text_statistics": {
@@ -1472,7 +1472,7 @@
     "time": "2026-12-16",
     "version": "0.0.84",
     "official": true,
-    "downloads": 4429,
+    "downloads": 4662,
     "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
@@ -1481,7 +1481,7 @@
     "time": "2026-09-26",
     "version": "1.0.5",
     "official": false,
-    "downloads": 187,
+    "downloads": 194,
     "compatibility": "compatible"
   },
   "ep_themes": {
@@ -1490,7 +1490,7 @@
     "time": "2026-12-16",
     "version": "11.0.54",
     "official": true,
-    "downloads": 4721,
+    "downloads": 4996,
     "compatibility": "compatible"
   },
   "ep_themes_ext": {
@@ -1499,7 +1499,7 @@
     "time": "2023-10-10",
     "version": "0.0.10",
     "official": false,
-    "downloads": 322,
+    "downloads": 347,
     "compatibility": "compatible"
   },
   "ep_timesliderdiff": {
@@ -1508,7 +1508,7 @@
     "time": "2026-12-16",
     "version": "0.0.88",
     "official": true,
-    "downloads": 4516,
+    "downloads": 4757,
     "compatibility": "compatible"
   },
   "ep_translations": {
@@ -1517,7 +1517,7 @@
     "time": "2023-10-10",
     "version": "0.0.17",
     "official": false,
-    "downloads": 392,
+    "downloads": 429,
     "compatibility": "compatible"
   },
   "ep_user_displayname": {
@@ -1526,7 +1526,7 @@
     "time": "2026-12-16",
     "version": "1.0.70",
     "official": true,
-    "downloads": 5180,
+    "downloads": 5369,
     "compatibility": "compatible"
   },
   "ep_vim": {
@@ -1535,7 +1535,7 @@
     "time": "2026-03-03",
     "version": "1.0.2",
     "official": false,
-    "downloads": 350,
+    "downloads": 364,
     "compatibility": "compatible"
   },
   "ep_wags": {
@@ -1544,7 +1544,7 @@
     "time": "2022-02-28",
     "version": "0.0.58",
     "official": false,
-    "downloads": 866,
+    "downloads": 884,
     "compatibility": "compatible"
   },
   "ep_warn_too_much_chars": {
@@ -1553,7 +1553,7 @@
     "time": "2025-03-25",
     "version": "0.0.6",
     "official": false,
-    "downloads": 214,
+    "downloads": 213,
     "compatibility": "compatible"
   },
   "ep_webhooks": {
@@ -1562,7 +1562,7 @@
     "time": "2024-12-06",
     "version": "1.0.17",
     "official": false,
-    "downloads": 483,
+    "downloads": 499,
     "compatibility": "compatible"
   },
   "ep_webrtc": {
@@ -1571,7 +1571,7 @@
     "time": "2026-12-16",
     "version": "2.5.75",
     "official": true,
-    "downloads": 12921,
+    "downloads": 12865,
     "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
@@ -1580,7 +1580,7 @@
     "time": "2026-12-16",
     "version": "0.0.138",
     "official": true,
-    "downloads": 4987,
+    "downloads": 5245,
     "compatibility": "compatible"
   },
   "ep_who_did_what": {
@@ -1589,7 +1589,7 @@
     "time": "2026-12-14",
     "version": "11.0.55",
     "official": true,
-    "downloads": 5177,
+    "downloads": 5438,
     "compatibility": "compatible"
   }
 }
