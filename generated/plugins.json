@@ -654,7 +654,7 @@
     "version": "1.1.87",
     "official": true,
     "downloads": 4436,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1176,7 +1176,7 @@
     "version": "11.0.47",
     "official": true,
     "downloads": 4765,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1446,7 +1446,7 @@
     "version": "0.4.29",
     "official": true,
     "downloads": 14919,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
