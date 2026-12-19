@@ -501,7 +501,7 @@
     "version": "0.2.79",
     "official": true,
     "downloads": 4282,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-16",
-    "version": "0.0.90",
+    "time": "2026-12-18",
+    "version": "0.0.92",
     "official": true,
     "downloads": 4989,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1212,7 +1212,7 @@
     "version": "1.0.88",
     "official": true,
     "downloads": 5989,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1383,16 +1383,16 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 4855,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-16",
-    "version": "0.0.135",
+    "time": "2026-12-18",
+    "version": "0.0.138",
     "official": true,
     "downloads": 14764,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
