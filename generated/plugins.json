@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-16",
-    "version": "0.0.78",
+    "time": "2026-12-18",
+    "version": "0.0.80",
     "official": true,
     "downloads": 4552,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -861,7 +861,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 5149,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -996,7 +996,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 4831,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-16",
-    "version": "0.0.71",
+    "time": "2026-12-18",
+    "version": "0.0.73",
     "official": true,
     "downloads": 4442,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
