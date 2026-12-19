@@ -614,11 +614,11 @@
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-16",
-    "version": "1.1.79",
+    "time": "2026-12-18",
+    "version": "1.1.81",
     "official": true,
     "downloads": 4531,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-16",
-    "version": "0.2.155",
+    "time": "2026-12-18",
+    "version": "0.2.158",
     "official": true,
     "downloads": 18051,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-16",
-    "version": "0.0.77",
+    "time": "2026-12-18",
+    "version": "0.0.79",
     "official": true,
     "downloads": 4389,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1329,7 +1329,7 @@
     "version": "0.7.44",
     "official": true,
     "downloads": 16915,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
