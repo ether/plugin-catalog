@@ -479,8 +479,8 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-14",
-    "version": "0.0.132",
+    "time": "2026-12-18",
+    "version": "0.0.135",
     "official": true,
     "downloads": 5251,
     "compatibility": "compatible"
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-16",
-    "version": "0.0.84",
+    "time": "2026-12-18",
+    "version": "0.0.86",
     "official": true,
     "downloads": 4662,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
