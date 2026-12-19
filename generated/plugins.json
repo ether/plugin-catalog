@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-16",
-    "version": "11.0.48",
+    "time": "2026-12-18",
+    "version": "11.0.50",
     "official": true,
     "downloads": 5221,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -1460,11 +1460,11 @@
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-14",
-    "version": "0.0.80",
+    "time": "2026-12-18",
+    "version": "0.0.83",
     "official": true,
     "downloads": 4606,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1473,7 +1473,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 4662,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
