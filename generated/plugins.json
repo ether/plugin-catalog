@@ -60,7 +60,7 @@
     "version": "11.0.80",
     "official": true,
     "downloads": 22863,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -402,7 +402,7 @@
     "version": "1.0.73",
     "official": true,
     "downloads": 4745,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-14",
-    "version": "1.0.75",
+    "time": "2026-12-18",
+    "version": "1.0.78",
     "official": true,
     "downloads": 5198,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -888,7 +888,7 @@
     "version": "12.0.56",
     "official": true,
     "downloads": 23671,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1266,7 +1266,7 @@
     "version": "0.0.75",
     "official": true,
     "downloads": 4221,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1577,17 +1577,17 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-16",
-    "version": "0.0.138",
+    "time": "2026-12-18",
+    "version": "0.0.140",
     "official": true,
     "downloads": 5245,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-14",
-    "version": "11.0.55",
+    "time": "2026-12-18",
+    "version": "11.0.58",
     "official": true,
     "downloads": 5438,
     "compatibility": "compatible"
