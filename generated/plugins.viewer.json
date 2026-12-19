@@ -1543,7 +1543,7 @@
     "version": "0.1.38",
     "official": true,
     "downloads": 6023,
-    "compatibility": "unknown",
+    "compatibility": "failed",
     "created": "2026-05-08T12:09:28.535Z",
     "modified": "2026-12-19T06:58:51.114Z",
     "license": "Apache-2.0",

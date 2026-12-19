@@ -681,7 +681,7 @@
     "version": "0.1.38",
     "official": true,
     "downloads": 6023,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
