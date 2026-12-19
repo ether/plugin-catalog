@@ -537,7 +537,7 @@
     "version": "0.5.128",
     "official": true,
     "downloads": 6881,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -1059,7 +1059,7 @@
     "version": "2.1.111",
     "official": true,
     "downloads": 4902,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1131,7 +1131,7 @@
     "version": "0.0.80",
     "official": true,
     "downloads": 4296,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1253,11 +1253,11 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-16",
-    "version": "1.0.82",
+    "time": "2026-12-18",
+    "version": "1.0.84",
     "official": true,
     "downloads": 4223,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
