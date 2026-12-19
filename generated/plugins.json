@@ -645,7 +645,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 5221,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-16",
-    "version": "12.0.42",
+    "time": "2026-12-18",
+    "version": "12.0.44",
     "official": true,
     "downloads": 5833,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1464,7 +1464,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 4606,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
