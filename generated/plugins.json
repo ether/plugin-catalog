@@ -65,8 +65,8 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-16",
-    "version": "0.0.90",
+    "time": "2026-12-18",
+    "version": "0.0.92",
     "official": true,
     "downloads": 4459,
     "compatibility": "compatible"
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-16",
-    "version": "0.0.85",
+    "time": "2026-12-18",
+    "version": "0.0.87",
     "official": true,
     "downloads": 4666,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -1257,7 +1257,7 @@
     "version": "1.0.84",
     "official": true,
     "downloads": 4223,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-16",
-    "version": "2.5.75",
+    "time": "2026-12-18",
+    "version": "2.5.77",
     "official": true,
     "downloads": 12865,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
