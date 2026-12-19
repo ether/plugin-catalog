@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-16",
-    "version": "0.0.83",
+    "time": "2026-12-18",
+    "version": "0.0.85",
     "official": true,
     "downloads": 4466,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1352,8 +1352,8 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-16",
-    "version": "0.0.81",
+    "time": "2026-12-18",
+    "version": "0.0.83",
     "official": true,
     "downloads": 4294,
     "compatibility": "compatible"
