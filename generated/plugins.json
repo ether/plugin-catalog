@@ -456,7 +456,7 @@
     "version": "1.0.78",
     "official": true,
     "downloads": 5198,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-14",
-    "version": "1.1.84",
+    "time": "2026-12-18",
+    "version": "1.1.87",
     "official": true,
     "downloads": 4436,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1172,11 +1172,11 @@
   "ep_print": {
     "name": "ep_print",
     "description": "Support for printing, works cross browser, supports page breaks",
-    "time": "2026-12-16",
-    "version": "11.0.45",
+    "time": "2026-12-18",
+    "version": "11.0.47",
     "official": true,
     "downloads": 4765,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-14",
-    "version": "0.4.26",
+    "time": "2026-12-18",
+    "version": "0.4.29",
     "official": true,
     "downloads": 14919,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1581,7 +1581,7 @@
     "version": "0.0.140",
     "official": true,
     "downloads": 5245,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
