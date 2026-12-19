@@ -902,11 +902,11 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-16",
-    "version": "2.0.76",
+    "time": "2026-12-18",
+    "version": "2.0.78",
     "official": true,
     "downloads": 5392,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -933,7 +933,7 @@
     "version": "12.0.44",
     "official": true,
     "downloads": 5833,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-16",
-    "version": "11.0.54",
+    "time": "2026-12-18",
+    "version": "11.0.56",
     "official": true,
     "downloads": 4996,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
