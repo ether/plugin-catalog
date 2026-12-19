@@ -138,7 +138,7 @@ jobs:
             git switch --detach "refs/remotes/origin/$BRANCH"
             node scripts/compatibility.js merge artifacts
             node scripts/catalog.js
-            git add generated/plugins.json generated/compatibility-tests.json
+            git add generated/plugins.json generated/plugins.viewer.json generated/compatibility-tests.json
             if git diff --cached --quiet; then exit 0; fi
             git commit -m 'Update plugin catalog and compatibility status'
             if git push origin "HEAD:refs/heads/$BRANCH"; then exit 0; fi

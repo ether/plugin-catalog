@@ -5,6 +5,7 @@ const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOG_PATH = path.join(ROOT, 'generated', 'plugins.json');
+const VIEWER_PATH = path.join(ROOT, 'generated', 'plugins.viewer.json');
 const COMPATIBILITY_PATH = path.join(ROOT, 'generated', 'compatibility-tests.json');
 const PLUGIN_NAME = /^ep_[a-z0-9._-]+$/;
 const VERSION = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
@@ -96,7 +97,50 @@ function validTestedAt(value) {
   return !Number.isNaN(date.getTime()) && date.toISOString() === value;
 }
 
-async function generate(manifest, statuses, request = getJson) {
+function viewerAuthor(author) {
+  if (author == null) return { name: null, email: null };
+  if (typeof author === 'string') {
+    const match = author.match(/^([^<(]*?)\s*(?:<([^>]+)>)?(?:\s*\([^)]*\))?\s*$/);
+    return { name: match ? match[1].trim() || null : author, email: match?.[2] || null };
+  }
+  if (typeof author !== 'object' || Array.isArray(author) ||
+      (author.name != null && typeof author.name !== 'string') ||
+      (author.email != null && typeof author.email !== 'string')) {
+    throw new Error('Invalid registry author');
+  }
+  return {
+    name: author.name ?? null,
+    email: author.email ?? null,
+  };
+}
+
+function viewerMetadata(metadata, release, name) {
+  const { created = null, modified = null } = metadata.time;
+  for (const [field, value] of Object.entries({ created, modified })) {
+    if (value !== null && (typeof value !== 'string' || Number.isNaN(Date.parse(value)))) {
+      throw new Error(`Invalid ${field} timestamp for ${name}`);
+    }
+  }
+  const license = release.license == null ? null
+    : typeof release.license === 'string' ? release.license : release.license.type;
+  if (license != null && typeof license !== 'string') throw new Error(`Invalid license for ${name}`);
+  if (release.license != null && license == null) throw new Error(`Invalid license for ${name}`);
+  if (release.keywords != null &&
+      (!Array.isArray(release.keywords) || release.keywords.some((keyword) => typeof keyword !== 'string'))) {
+    throw new Error(`Invalid keywords for ${name}`);
+  }
+  if (metadata.readme != null && typeof metadata.readme !== 'string') throw new Error(`Invalid readme for ${name}`);
+  return {
+    created,
+    modified,
+    license,
+    keywords: release.keywords ?? [],
+    readme: metadata.readme ?? '',
+    author: viewerAuthor(release.author),
+  };
+}
+
+async function generateCatalogs(manifest, statuses, request = getJson) {
   const entries = pluginsFromManifest(manifest);
   const compatibility = compatibilityByPlugin(statuses);
   const official = await officialRepositories(request);
@@ -126,7 +170,7 @@ async function generate(manifest, statuses, request = getJson) {
     if (release.description != null && typeof release.description !== 'string') {
       throw new Error(`Invalid description for ${name}@${version}`);
     }
-    return [name, {
+    const catalog = {
       name,
       description: release.description || '',
       time: new Date(date).toISOString().slice(0, 10),
@@ -136,9 +180,21 @@ async function generate(manifest, statuses, request = getJson) {
       compatibility: status?.pluginVersion === version
         ? (status.success ? 'compatible' : 'failed')
         : 'unknown',
-    }];
+    };
+    const viewer = {
+      ...catalog,
+      ...viewerMetadata(metadata, release, name),
+    };
+    return [name, catalog, viewer];
   });
-  return Object.fromEntries(records);
+  return {
+    catalog: Object.fromEntries(records.map(([name, catalog]) => [name, catalog])),
+    viewer: Object.fromEntries(records.map(([name, , viewer]) => [name, viewer])),
+  };
+}
+
+async function generate(manifest, statuses, request = getJson) {
+  return (await generateCatalogs(manifest, statuses, request)).catalog;
 }
 
 async function writeAtomic(file, data) {
@@ -154,10 +210,11 @@ async function writeAtomic(file, data) {
 async function main() {
   const manifest = JSON.parse(await fs.readFile(path.join(ROOT, 'package.json'), 'utf8'));
   const statuses = JSON.parse(await fs.readFile(COMPATIBILITY_PATH, 'utf8'));
-  const catalog = await generate(manifest, statuses);
+  const { catalog, viewer } = await generateCatalogs(manifest, statuses);
   await writeAtomic(CATALOG_PATH, `${JSON.stringify(catalog, null, 2)}\n`);
+  await writeAtomic(VIEWER_PATH, `${JSON.stringify(viewer, null, 2)}\n`);
   console.log(`Generated ${Object.keys(catalog).length} plugins`);
 }
 
 if (require.main === module) main().catch((error) => { console.error(error); process.exitCode = 1; });
-module.exports = { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, validTestedAt, writeAtomic };
+module.exports = { CATALOG_PATH, VIEWER_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, generateCatalogs, getJson, pluginsFromManifest, validTestedAt, writeAtomic };
