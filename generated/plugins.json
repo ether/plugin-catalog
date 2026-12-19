@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-14",
-    "version": "0.0.91",
+    "time": "2026-12-18",
+    "version": "0.0.94",
     "official": true,
     "downloads": 4935,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -906,7 +906,7 @@
     "version": "2.0.78",
     "official": true,
     "downloads": 5392,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1491,7 +1491,7 @@
     "version": "11.0.56",
     "official": true,
     "downloads": 4996,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
