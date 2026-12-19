@@ -605,11 +605,11 @@
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-16",
-    "version": "11.0.42",
+    "time": "2026-12-18",
+    "version": "11.0.44",
     "official": true,
     "downloads": 13472,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -983,8 +983,8 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-16",
-    "version": "11.0.50",
+    "time": "2026-12-18",
+    "version": "11.0.52",
     "official": true,
     "downloads": 5741,
     "compatibility": "compatible"
