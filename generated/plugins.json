@@ -195,7 +195,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 4629,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
