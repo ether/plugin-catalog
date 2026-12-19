@@ -56,11 +56,11 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-16",
-    "version": "11.0.78",
+    "time": "2026-12-18",
+    "version": "11.0.80",
     "official": true,
     "downloads": 22863,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -105,7 +105,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 14500,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -240,7 +240,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 4706,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -267,7 +267,7 @@
     "version": "3.1.87",
     "official": true,
     "downloads": 10563,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -398,11 +398,11 @@
   "ep_disable_imports": {
     "name": "ep_disable_imports",
     "description": "Etherpad plugin to selectively or completely disable imports.",
-    "time": "2026-12-14",
-    "version": "1.0.70",
+    "time": "2026-12-18",
+    "version": "1.0.73",
     "official": true,
     "downloads": 4745,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -884,11 +884,11 @@
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-16",
-    "version": "12.0.54",
+    "time": "2026-12-18",
+    "version": "12.0.56",
     "official": true,
     "downloads": 23671,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1032,7 +1032,7 @@
     "version": "11.0.48",
     "official": true,
     "downloads": 4349,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1230,7 +1230,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 5442,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1262,11 +1262,11 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-16",
-    "version": "0.0.73",
+    "time": "2026-12-18",
+    "version": "0.0.75",
     "official": true,
     "downloads": 4221,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1284,7 +1284,7 @@
     "version": "11.0.53",
     "official": true,
     "downloads": 4529,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1320,7 +1320,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 5216,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
