@@ -96,7 +96,7 @@
     "version": "11.0.53",
     "official": true,
     "downloads": 5246,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -357,7 +357,7 @@
     "version": "0.0.75",
     "official": true,
     "downloads": 5255,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_delete_button": {
     "name": "ep_disable_delete_button",
@@ -380,8 +380,8 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-16",
-    "version": "0.0.96",
+    "time": "2026-12-18",
+    "version": "0.0.98",
     "official": true,
     "downloads": 5018,
     "compatibility": "compatible"
@@ -1239,7 +1239,7 @@
     "version": "0.1.39",
     "official": true,
     "downloads": 5458,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
