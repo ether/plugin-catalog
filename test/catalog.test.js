@@ -6,7 +6,7 @@ const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { CATALOG_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, getJson, pluginsFromManifest, writeAtomic } = require('../scripts/catalog');
+const { CATALOG_PATH, VIEWER_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, generateCatalogs, getJson, pluginsFromManifest, writeAtomic } = require('../scripts/catalog');
 const { batches, mergeStatuses, selectPlugins, verifySelection } = require('../scripts/compatibility');
 
 const response = (data, link = '') => ({
@@ -26,6 +26,18 @@ test('committed compatibility results are readable from the generated directory'
   assert.equal(COMPATIBILITY_PATH, path.join(__dirname, '..', 'generated', 'compatibility-tests.json'));
   const statuses = JSON.parse(await fs.readFile(COMPATIBILITY_PATH, 'utf8'));
   assert.ok(compatibilityByPlugin(statuses).size > 0);
+});
+
+test('committed viewer catalog contains the same plugins and common fields as the catalog', async () => {
+  const catalog = JSON.parse(await fs.readFile(CATALOG_PATH, 'utf8'));
+  const viewer = JSON.parse(await fs.readFile(VIEWER_PATH, 'utf8'));
+  assert.deepEqual(Object.keys(viewer), Object.keys(catalog));
+  for (const [name, record] of Object.entries(catalog)) {
+    for (const [field, value] of Object.entries(record)) assert.deepEqual(viewer[name][field], value);
+    for (const field of ['created', 'modified', 'license', 'keywords', 'readme', 'author']) {
+      assert.ok(Object.hasOwn(viewer[name], field), `${name} is missing ${field}`);
+    }
+  }
 });
 
 function requestFixture(overrides = {}) {
@@ -73,6 +85,79 @@ test('generates the required sorted catalog using only statuses for pinned versi
   assert.equal(catalog.ep_other.official, false);
   assert.equal(fixture.calls.filter((url) => url.includes('downloads/point')).length, 1);
   assert.ok(fixture.calls.includes('https://api.github.com/page2'));
+});
+
+test('generates a viewer catalog from the same registry responses as the original catalog', async () => {
+  const fixture = requestFixture({
+    'https://registry.npmjs.org/ep_first': {
+      versions: {
+        '1.0.0': {
+          name: 'ep_first', version: '1.0.0', description: 'Pinned release',
+          license: 'Apache-2.0', keywords: ['etherpad', 'plugin'],
+          author: { name: 'Example', email: 'example@example.test' },
+        },
+        '2.0.0': { name: 'ep_first', version: '2.0.0', license: 'MIT' },
+      },
+      time: {
+        created: '2024-01-01T00:00:00.000Z', modified: '2026-01-01T00:00:00.000Z',
+        '1.0.0': '2025-01-02T03:04:05.000Z',
+      },
+      readme: '# Current README\r\n',
+    },
+  });
+  const { catalog, viewer } = await generateCatalogs(
+    { dependencies: { ep_other: '1.0.0', ep_first: '1.0.0' } },
+    [{ plugin: 'ep_first', pluginVersion: '1.0.0', success: true }],
+    fixture.request,
+  );
+  assert.equal(VIEWER_PATH, path.join(__dirname, '..', 'generated', 'plugins.viewer.json'));
+  assert.deepEqual(Object.keys(viewer), Object.keys(catalog));
+  assert.deepEqual(viewer.ep_first, {
+    ...catalog.ep_first,
+    created: '2024-01-01T00:00:00.000Z',
+    modified: '2026-01-01T00:00:00.000Z',
+    license: 'Apache-2.0',
+    keywords: ['etherpad', 'plugin'],
+    readme: '# Current README\r\n',
+    author: { name: 'Example', email: 'example@example.test' },
+  });
+  assert.deepEqual(viewer.ep_other, {
+    ...catalog.ep_other, created: null, modified: null, license: null,
+    keywords: [], readme: '', author: { name: null, email: null },
+  });
+  assert.equal(fixture.calls.filter((url) => url.startsWith('https://registry.npmjs.org/')).length, 2);
+});
+
+test('normalizes string authors and legacy licenses in viewer records', async () => {
+  const fixture = requestFixture({
+    'https://registry.npmjs.org/ep_first': {
+      versions: { '1.0.0': {
+        name: 'ep_first', version: '1.0.0', author: 'Example Person <example@example.test> (https://example.test)',
+        license: { type: 'MIT' },
+      } },
+      time: { '1.0.0': '2025-01-02T03:04:05.000Z' },
+    },
+  });
+  const { viewer } = await generateCatalogs({ dependencies: { ep_first: '1.0.0' } }, [], fixture.request);
+  assert.deepEqual(viewer.ep_first.author, { name: 'Example Person', email: 'example@example.test' });
+  assert.equal(viewer.ep_first.license, 'MIT');
+});
+
+test('rejects malformed viewer metadata instead of publishing misleading defaults', async () => {
+  const manifest = { dependencies: { ep_first: '1.0.0' } };
+  const release = { name: 'ep_first', version: '1.0.0' };
+  const time = { '1.0.0': '2025-01-02T03:04:05.000Z' };
+  for (const [metadata, message] of [
+    [{ versions: { '1.0.0': release }, time: { ...time, created: 'invalid' } }, /Invalid created/],
+    [{ versions: { '1.0.0': { ...release, license: {} } }, time }, /Invalid license/],
+    [{ versions: { '1.0.0': { ...release, keywords: [1] } }, time }, /Invalid keywords/],
+    [{ versions: { '1.0.0': { ...release, author: { name: 1 } } }, time }, /Invalid registry author/],
+    [{ versions: { '1.0.0': release }, time, readme: {} }, /Invalid readme/],
+  ]) {
+    await assert.rejects(generateCatalogs(manifest, [], requestFixture({
+      'https://registry.npmjs.org/ep_first': metadata,
+    }).request), message);
+  }
 });
 
 test('rejects invalid manifest, missing metadata, invalid download data and duplicate status', async () => {

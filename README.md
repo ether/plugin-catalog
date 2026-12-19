@@ -1,7 +1,11 @@
 # Etherpad plugin catalog
 
 This repository tracks Etherpad plugins in `package.json` and generates
-`generated/plugins.json`. Compatibility test results are stored in
+`generated/plugins.json` and the richer `generated/plugins.viewer.json`.
+The viewer catalog includes npm package creation and modification timestamps,
+the pinned version's license, keywords and author, and the registry's current
+README (which may describe a newer version). Missing optional fields use null,
+an empty array, or an empty string. Compatibility test results are stored in
 `generated/compatibility-tests.json`.
 
 ## Adding a plugin
