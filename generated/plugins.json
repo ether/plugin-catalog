@@ -303,7 +303,7 @@
     "version": "0.0.80",
     "official": true,
     "downloads": 4552,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -1145,11 +1145,11 @@
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-16",
-    "version": "0.1.83",
+    "time": "2026-12-18",
+    "version": "0.1.85",
     "official": true,
     "downloads": 7777,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1158,7 +1158,7 @@
     "version": "0.0.73",
     "official": true,
     "downloads": 4442,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
