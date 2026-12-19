@@ -1325,11 +1325,11 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-14",
-    "version": "0.7.40",
+    "time": "2026-12-18",
+    "version": "0.7.44",
     "official": true,
     "downloads": 16915,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1401,7 +1401,7 @@
     "version": "1.0.69",
     "official": true,
     "downloads": 5299,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1455,7 +1455,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 5153,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
