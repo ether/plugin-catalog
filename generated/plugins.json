@@ -618,7 +618,7 @@
     "version": "1.1.81",
     "official": true,
     "downloads": 4531,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -636,7 +636,7 @@
     "version": "0.2.158",
     "official": true,
     "downloads": 18051,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -960,7 +960,7 @@
     "version": "0.0.79",
     "official": true,
     "downloads": 4389,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
