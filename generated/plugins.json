@@ -101,11 +101,11 @@
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-16",
-    "version": "11.0.55",
+    "time": "2026-12-18",
+    "version": "11.0.57",
     "official": true,
     "downloads": 14500,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -177,7 +177,7 @@
     "version": "1.0.76",
     "official": true,
     "downloads": 4560,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -236,11 +236,11 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-14",
-    "version": "0.0.85",
+    "time": "2026-12-18",
+    "version": "0.0.88",
     "official": true,
     "downloads": 4706,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-16",
-    "version": "3.1.85",
+    "time": "2026-12-18",
+    "version": "3.1.87",
     "official": true,
     "downloads": 10563,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -407,8 +407,8 @@
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
     "description": "Disable The reset authorship colours button",
-    "time": "2026-12-14",
-    "version": "0.0.84",
+    "time": "2026-12-18",
+    "version": "0.0.87",
     "official": true,
     "downloads": 4892,
     "compatibility": "compatible"
@@ -546,7 +546,7 @@
     "version": "0.4.133",
     "official": true,
     "downloads": 15152,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-14",
-    "version": "11.0.45",
+    "time": "2026-12-18",
+    "version": "11.0.48",
     "official": true,
     "downloads": 4349,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1221,16 +1221,16 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 5385,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-16",
-    "version": "11.0.48",
+    "time": "2026-12-18",
+    "version": "11.0.50",
     "official": true,
     "downloads": 5442,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1280,11 +1280,11 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-16",
-    "version": "11.0.51",
+    "time": "2026-12-18",
+    "version": "11.0.53",
     "official": true,
     "downloads": 4529,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1316,11 +1316,11 @@
   "ep_search": {
     "name": "ep_search",
     "description": "Search through all pads for a string",
-    "time": "2026-12-14",
-    "version": "0.0.86",
+    "time": "2026-12-18",
+    "version": "0.0.89",
     "official": true,
     "downloads": 5216,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
@@ -1410,7 +1410,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 5171,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
@@ -1527,7 +1527,7 @@
     "version": "1.0.72",
     "official": true,
     "downloads": 5369,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
