@@ -609,7 +609,7 @@
     "version": "11.0.44",
     "official": true,
     "downloads": 13472,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -857,11 +857,11 @@
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-14",
-    "version": "0.0.89",
+    "time": "2026-12-18",
+    "version": "0.0.93",
     "official": true,
     "downloads": 5149,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-14",
-    "version": "0.0.94",
+    "time": "2026-12-18",
+    "version": "0.0.97",
     "official": true,
     "downloads": 4831,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
