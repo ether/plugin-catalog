@@ -155,8 +155,8 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-16",
-    "version": "1.0.71",
+    "time": "2026-12-18",
+    "version": "1.0.73",
     "official": true,
     "downloads": 4995,
     "compatibility": "compatible"
@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-16",
-    "version": "0.0.87",
+    "time": "2026-12-18",
+    "version": "0.0.89",
     "official": true,
     "downloads": 4573,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
