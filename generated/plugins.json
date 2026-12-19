@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-14",
-    "version": "11.0.50",
+    "time": "2026-12-18",
+    "version": "11.0.53",
     "official": true,
     "downloads": 5246,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -353,11 +353,11 @@
   "ep_disable_chat": {
     "name": "ep_disable_chat",
     "description": "Disable Chat in Etherpad",
-    "time": "2026-12-16",
-    "version": "0.0.73",
+    "time": "2026-12-18",
+    "version": "0.0.75",
     "official": true,
     "downloads": 5255,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_delete_button": {
     "name": "ep_disable_delete_button",
@@ -519,7 +519,7 @@
     "version": "0.0.177",
     "official": true,
     "downloads": 15636,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -1023,7 +1023,7 @@
     "version": "0.1.86",
     "official": true,
     "downloads": 4689,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1235,11 +1235,11 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-16",
-    "version": "0.1.37",
+    "time": "2026-12-18",
+    "version": "0.1.39",
     "official": true,
     "downloads": 5458,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
