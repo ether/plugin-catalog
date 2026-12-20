@@ -8,6 +8,13 @@ README (which may describe a newer version). Missing optional fields use null,
 an empty array, or an empty string. Compatibility test results are stored in
 `generated/compatibility-tests.json`.
 
+`generated/plugins.full.json` is not committed: it holds every `plugins.json`
+entry plus the full npm registry document of that package under `data`, which
+consumers such as Etherpad core's stale plugin check still read from
+`https://static.etherpad.org/plugins.full.json`. The deploy workflow generates
+it at deploy time with `node scripts/full-catalog.js`; a failed or mismatched
+registry fetch aborts the deployment.
+
 ## Adding a plugin
 
 1. Add the published npm package to `dependencies` in `package.json`. Its name
@@ -71,6 +78,7 @@ With Node.js 24 or newer:
 ```sh
 node scripts/check-malware.js  # Check the tracked plugins against OSV
 node scripts/catalog.js        # Regenerate the catalog
+node scripts/full-catalog.js   # Regenerate plugins.full.json from plugins.json
 node --test                    # Run the local tests
 ```
 

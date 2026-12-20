@@ -217,4 +217,4 @@ async function main() {
 }
 
 if (require.main === module) main().catch((error) => { console.error(error); process.exitCode = 1; });
-module.exports = { CATALOG_PATH, VIEWER_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, generateCatalogs, getJson, pluginsFromManifest, validTestedAt, writeAtomic };
+module.exports = { CATALOG_PATH, VIEWER_PATH, COMPATIBILITY_PATH, compatibilityByPlugin, generate, generateCatalogs, getJson, mapLimit, pluginsFromManifest, validTestedAt, writeAtomic };
