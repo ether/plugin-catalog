@@ -1,6 +1,7 @@
 node_modules/
 artifacts/
 selected-plugins.json
+generated/plugins.full.json
 *.tmp
 
 .idea/
