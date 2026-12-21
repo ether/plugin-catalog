@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-18",
-    "version": "0.0.85",
+    "time": "2026-12-19",
+    "version": "0.0.86",
     "official": true,
     "downloads": 4829,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -1023,7 +1023,7 @@
     "version": "0.1.87",
     "official": true,
     "downloads": 4913,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
