@@ -105,7 +105,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 14809,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-18",
-    "version": "0.0.97",
+    "time": "2026-12-19",
+    "version": "0.0.98",
     "official": true,
     "downloads": 5062,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
