@@ -1059,7 +1059,7 @@
     "version": "2.1.112",
     "official": true,
     "downloads": 5115,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1446,7 +1446,7 @@
     "version": "0.4.30",
     "official": true,
     "downloads": 15185,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-18",
-    "version": "11.0.56",
+    "time": "2026-12-19",
+    "version": "11.0.57",
     "official": true,
     "downloads": 5220,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
