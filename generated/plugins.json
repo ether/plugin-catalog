@@ -60,7 +60,7 @@
     "version": "11.0.81",
     "official": true,
     "downloads": 22909,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-18",
-    "version": "11.0.53",
+    "time": "2026-12-19",
+    "version": "11.0.54",
     "official": true,
     "downloads": 5482,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -330,7 +330,7 @@
     "version": "11.0.64",
     "official": true,
     "downloads": 6120,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -906,7 +906,7 @@
     "version": "2.0.79",
     "official": true,
     "downloads": 5599,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_matomo": {
     "name": "ep_matomo",
