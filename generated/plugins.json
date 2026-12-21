@@ -479,11 +479,11 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-18",
-    "version": "0.0.135",
+    "time": "2026-12-19",
+    "version": "0.0.136",
     "official": true,
     "downloads": 5464,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-18",
-    "version": "0.0.85",
+    "time": "2026-12-19",
+    "version": "0.0.86",
     "official": true,
     "downloads": 4680,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1235,8 +1235,8 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-18",
-    "version": "0.1.39",
+    "time": "2026-12-19",
+    "version": "0.1.40",
     "official": true,
     "downloads": 5677,
     "compatibility": "compatible"
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-18",
-    "version": "11.0.58",
+    "time": "2026-12-19",
+    "version": "11.0.59",
     "official": true,
     "downloads": 5653,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
