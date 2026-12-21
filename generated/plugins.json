@@ -861,7 +861,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 5368,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -1401,7 +1401,7 @@
     "version": "1.0.70",
     "official": true,
     "downloads": 5538,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
