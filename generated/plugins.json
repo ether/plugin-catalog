@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-18",
-    "version": "0.0.80",
+    "time": "2026-12-19",
+    "version": "0.0.81",
     "official": true,
     "downloads": 4785,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-18",
-    "version": "11.0.54",
+    "time": "2026-12-19",
+    "version": "11.0.55",
     "official": true,
     "downloads": 6089,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -515,11 +515,11 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-18",
-    "version": "0.0.177",
+    "time": "2026-12-19",
+    "version": "0.0.178",
     "official": true,
     "downloads": 15958,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-18",
-    "version": "0.2.88",
+    "time": "2026-12-19",
+    "version": "0.2.89",
     "official": true,
     "downloads": 5029,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-18",
-    "version": "0.0.92",
+    "time": "2026-12-19",
+    "version": "0.0.93",
     "official": true,
     "downloads": 5203,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-18",
-    "version": "0.0.73",
+    "time": "2026-12-19",
+    "version": "0.0.74",
     "official": true,
     "downloads": 4658,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1379,8 +1379,8 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-18",
-    "version": "0.0.87",
+    "time": "2026-12-19",
+    "version": "0.0.88",
     "official": true,
     "downloads": 5041,
     "compatibility": "compatible"
@@ -1415,11 +1415,11 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-18",
-    "version": "0.1.81",
+    "time": "2026-12-19",
+    "version": "0.1.82",
     "official": true,
     "downloads": 4771,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
