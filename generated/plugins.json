@@ -1131,7 +1131,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 4507,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1280,11 +1280,11 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-18",
-    "version": "11.0.53",
+    "time": "2026-12-19",
+    "version": "11.0.54",
     "official": true,
     "downloads": 4751,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1428,7 +1428,7 @@
     "version": "0.3.115",
     "official": true,
     "downloads": 14964,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-18",
-    "version": "0.0.86",
+    "time": "2026-12-19",
+    "version": "0.0.87",
     "official": true,
     "downloads": 4837,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
