@@ -857,11 +857,11 @@
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-18",
-    "version": "0.0.93",
+    "time": "2026-12-19",
+    "version": "0.0.94",
     "official": true,
     "downloads": 5368,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-18",
-    "version": "1.0.69",
+    "time": "2026-12-19",
+    "version": "1.0.70",
     "official": true,
     "downloads": 5538,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1491,7 +1491,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 5220,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
