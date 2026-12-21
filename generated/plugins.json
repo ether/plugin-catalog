@@ -65,8 +65,8 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-18",
-    "version": "0.0.92",
+    "time": "2026-12-19",
+    "version": "0.0.93",
     "official": true,
     "downloads": 4725,
     "compatibility": "compatible"
@@ -344,11 +344,11 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-18",
-    "version": "0.0.94",
+    "time": "2026-12-19",
+    "version": "0.0.95",
     "official": true,
     "downloads": 5069,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-18",
-    "version": "0.0.94",
+    "time": "2026-12-19",
+    "version": "0.0.95",
     "official": true,
     "downloads": 5149,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-18",
-    "version": "12.0.44",
+    "time": "2026-12-19",
+    "version": "12.0.45",
     "official": true,
     "downloads": 5983,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
