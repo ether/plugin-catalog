@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-18",
-    "version": "1.0.78",
+    "time": "2026-12-19",
+    "version": "1.0.79",
     "official": true,
     "downloads": 5428,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-18",
-    "version": "11.0.50",
+    "time": "2026-12-19",
+    "version": "11.0.51",
     "official": true,
     "downloads": 5719,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1577,8 +1577,8 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-18",
-    "version": "0.0.140",
+    "time": "2026-12-19",
+    "version": "0.0.141",
     "official": true,
     "downloads": 5445,
     "compatibility": "compatible"
