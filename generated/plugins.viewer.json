@@ -3498,7 +3498,7 @@
     "version": "1.0.73",
     "official": true,
     "downloads": 5636,
-    "compatibility": "unknown",
+    "compatibility": "compatible",
     "created": "2022-03-04T08:10:49.565Z",
     "modified": "2026-12-20T07:07:49.141Z",
     "license": "Apache-2.0",

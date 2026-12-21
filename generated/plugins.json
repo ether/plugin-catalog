@@ -1527,7 +1527,7 @@
     "version": "1.0.73",
     "official": true,
     "downloads": 5636,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
