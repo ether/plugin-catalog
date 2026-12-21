@@ -267,7 +267,7 @@
     "version": "3.1.88",
     "official": true,
     "downloads": 10911,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -375,7 +375,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 4872,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -537,7 +537,7 @@
     "version": "0.5.129",
     "official": true,
     "downloads": 7282,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -618,7 +618,7 @@
     "version": "1.1.82",
     "official": true,
     "downloads": 4754,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -1149,7 +1149,7 @@
     "version": "0.1.86",
     "official": true,
     "downloads": 8155,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1257,16 +1257,16 @@
     "version": "1.0.85",
     "official": true,
     "downloads": 4421,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-18",
-    "version": "0.0.75",
+    "time": "2026-12-19",
+    "version": "0.0.76",
     "official": true,
     "downloads": 4429,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1325,11 +1325,11 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-18",
-    "version": "0.7.44",
+    "time": "2026-12-19",
+    "version": "0.7.45",
     "official": true,
     "downloads": 17283,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1455,7 +1455,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 5410,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-18",
-    "version": "2.5.77",
+    "time": "2026-12-19",
+    "version": "2.5.78",
     "official": true,
     "downloads": 12808,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
