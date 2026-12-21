@@ -582,7 +582,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 5217,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -1212,7 +1212,7 @@
     "version": "1.0.89",
     "official": true,
     "downloads": 6427,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
