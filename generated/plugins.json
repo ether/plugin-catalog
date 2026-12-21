@@ -605,11 +605,11 @@
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-18",
-    "version": "11.0.44",
+    "time": "2026-12-19",
+    "version": "11.0.45",
     "official": true,
     "downloads": 13826,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -641,8 +641,8 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-18",
-    "version": "11.0.50",
+    "time": "2026-12-19",
+    "version": "11.0.51",
     "official": true,
     "downloads": 5457,
     "compatibility": "failed"
@@ -681,7 +681,7 @@
     "version": "0.1.39",
     "official": true,
     "downloads": 6271,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -960,7 +960,7 @@
     "version": "0.0.80",
     "official": true,
     "downloads": 4554,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1001,11 +1001,11 @@
   "ep_openid_connect": {
     "name": "ep_openid_connect",
     "description": "Etherpad plugin to authenticate users against an OpenID Connect provider.",
-    "time": "2026-12-18",
-    "version": "3.0.76",
+    "time": "2026-12-19",
+    "version": "3.0.77",
     "official": true,
     "downloads": 11518,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
