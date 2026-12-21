@@ -56,11 +56,11 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-18",
-    "version": "11.0.80",
+    "time": "2026-12-19",
+    "version": "11.0.81",
     "official": true,
     "downloads": 22909,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-18",
-    "version": "11.0.63",
+    "time": "2026-12-19",
+    "version": "11.0.64",
     "official": true,
     "downloads": 6120,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -456,7 +456,7 @@
     "version": "1.0.79",
     "official": true,
     "downloads": 5428,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -902,11 +902,11 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-18",
-    "version": "2.0.78",
+    "time": "2026-12-19",
+    "version": "2.0.79",
     "official": true,
     "downloads": 5599,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1217,8 +1217,8 @@
   "ep_public_view": {
     "name": "ep_public_view",
     "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
-    "time": "2026-12-18",
-    "version": "0.0.99",
+    "time": "2026-12-19",
+    "version": "0.0.100",
     "official": true,
     "downloads": 5566,
     "compatibility": "compatible"
@@ -1230,7 +1230,7 @@
     "version": "11.0.51",
     "official": true,
     "downloads": 5719,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
