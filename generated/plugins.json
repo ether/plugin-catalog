@@ -848,8 +848,8 @@
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-18",
-    "version": "0.1.91",
+    "time": "2026-12-19",
+    "version": "0.1.92",
     "official": true,
     "downloads": 4999,
     "compatibility": "compatible"
@@ -1172,11 +1172,11 @@
   "ep_print": {
     "name": "ep_print",
     "description": "Support for printing, works cross browser, supports page breaks",
-    "time": "2026-12-18",
-    "version": "11.0.47",
+    "time": "2026-12-19",
+    "version": "11.0.48",
     "official": true,
     "downloads": 4955,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1284,7 +1284,7 @@
     "version": "11.0.54",
     "official": true,
     "downloads": 4751,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1388,11 +1388,11 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-18",
-    "version": "0.0.138",
+    "time": "2026-12-19",
+    "version": "0.0.139",
     "official": true,
     "downloads": 15059,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1473,7 +1473,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 4837,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
