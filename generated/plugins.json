@@ -155,8 +155,8 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-18",
-    "version": "1.0.73",
+    "time": "2026-12-19",
+    "version": "1.0.74",
     "official": true,
     "downloads": 5213,
     "compatibility": "compatible"
@@ -348,7 +348,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 5069,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-18",
-    "version": "0.2.79",
+    "time": "2026-12-19",
+    "version": "0.2.80",
     "official": true,
     "downloads": 4494,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-18",
-    "version": "0.2.158",
+    "time": "2026-12-19",
+    "version": "0.2.159",
     "official": true,
     "downloads": 18401,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-18",
-    "version": "1.1.87",
+    "time": "2026-12-19",
+    "version": "1.1.88",
     "official": true,
     "downloads": 4626,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -672,7 +672,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 5149,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -933,7 +933,7 @@
     "version": "12.0.45",
     "official": true,
     "downloads": 5983,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
