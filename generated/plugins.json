@@ -101,11 +101,11 @@
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-18",
-    "version": "11.0.57",
+    "time": "2026-12-19",
+    "version": "11.0.58",
     "official": true,
     "downloads": 14809,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -483,7 +483,7 @@
     "version": "0.0.136",
     "official": true,
     "downloads": 5464,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -1194,7 +1194,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 4680,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1590,6 +1590,6 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 5653,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
