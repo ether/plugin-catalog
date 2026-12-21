@@ -96,7 +96,7 @@
     "version": "11.0.54",
     "official": true,
     "downloads": 5482,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -677,11 +677,11 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-18",
-    "version": "0.1.38",
+    "time": "2026-12-19",
+    "version": "0.1.39",
     "official": true,
     "downloads": 6271,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-18",
-    "version": "0.0.79",
+    "time": "2026-12-19",
+    "version": "0.0.80",
     "official": true,
     "downloads": 4554,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
