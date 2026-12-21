@@ -173,8 +173,8 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-18",
-    "version": "1.0.76",
+    "time": "2026-12-19",
+    "version": "1.0.77",
     "official": true,
     "downloads": 4769,
     "compatibility": "failed"
@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-18",
-    "version": "3.1.87",
+    "time": "2026-12-19",
+    "version": "3.1.88",
     "official": true,
     "downloads": 10911,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -303,7 +303,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 4785,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-18",
-    "version": "0.0.87",
+    "time": "2026-12-19",
+    "version": "0.0.88",
     "official": true,
     "downloads": 4872,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -465,7 +465,7 @@
     "version": "11.0.55",
     "official": true,
     "downloads": 6089,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -519,7 +519,7 @@
     "version": "0.0.178",
     "official": true,
     "downloads": 15958,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-18",
-    "version": "0.5.128",
+    "time": "2026-12-19",
+    "version": "0.5.129",
     "official": true,
     "downloads": 7282,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -614,11 +614,11 @@
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-18",
-    "version": "1.1.81",
+    "time": "2026-12-19",
+    "version": "1.1.82",
     "official": true,
     "downloads": 4754,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -753,7 +753,7 @@
     "version": "0.2.89",
     "official": true,
     "downloads": 5029,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -780,7 +780,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 5203,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1145,11 +1145,11 @@
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-18",
-    "version": "0.1.85",
+    "time": "2026-12-19",
+    "version": "0.1.86",
     "official": true,
     "downloads": 8155,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1158,7 +1158,7 @@
     "version": "0.0.74",
     "official": true,
     "downloads": 4658,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1253,11 +1253,11 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-18",
-    "version": "1.0.84",
+    "time": "2026-12-19",
+    "version": "1.0.85",
     "official": true,
     "downloads": 4421,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1419,7 +1419,7 @@
     "version": "0.1.82",
     "official": true,
     "downloads": 4771,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1451,11 +1451,11 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-18",
-    "version": "0.0.89",
+    "time": "2026-12-19",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5410,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
