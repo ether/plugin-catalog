@@ -1176,7 +1176,7 @@
     "version": "11.0.48",
     "official": true,
     "downloads": 4955,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1392,7 +1392,7 @@
     "version": "0.0.139",
     "official": true,
     "downloads": 15059,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
