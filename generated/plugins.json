@@ -888,7 +888,7 @@
     "version": "12.0.57",
     "official": true,
     "downloads": 24005,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1523,11 +1523,11 @@
   "ep_user_displayname": {
     "name": "ep_user_displayname",
     "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
-    "time": "2026-12-18",
-    "version": "1.0.72",
+    "time": "2026-12-19",
+    "version": "1.0.73",
     "official": true,
     "downloads": 5636,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_vim": {
     "name": "ep_vim",
