@@ -501,7 +501,7 @@
     "version": "0.2.80",
     "official": true,
     "downloads": 4494,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -636,7 +636,7 @@
     "version": "0.2.159",
     "official": true,
     "downloads": 18401,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -654,7 +654,7 @@
     "version": "1.1.88",
     "official": true,
     "downloads": 4626,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1019,11 +1019,11 @@
   "ep_pad_activity_nofication_in_title": {
     "name": "ep_pad_activity_nofication_in_title",
     "description": "* in pad title when an edit event has happened that you might not have seen",
-    "time": "2026-12-18",
-    "version": "0.1.86",
+    "time": "2026-12-19",
+    "version": "0.1.87",
     "official": true,
     "downloads": 4913,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
