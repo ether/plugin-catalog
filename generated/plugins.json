@@ -177,7 +177,7 @@
     "version": "1.0.78",
     "official": true,
     "downloads": 4978,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -537,7 +537,7 @@
     "version": "0.5.130",
     "official": true,
     "downloads": 7491,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
