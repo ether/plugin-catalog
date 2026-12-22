@@ -614,11 +614,11 @@
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-19",
-    "version": "1.1.82",
+    "time": "2026-12-20",
+    "version": "1.1.83",
     "official": true,
     "downloads": 4961,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-19",
-    "version": "0.0.95",
+    "time": "2026-12-20",
+    "version": "0.0.96",
     "official": true,
     "downloads": 5343,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -1581,7 +1581,7 @@
     "version": "0.0.142",
     "official": true,
     "downloads": 5652,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
