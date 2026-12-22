@@ -1636,8 +1636,8 @@
   },
   {
     "plugin": "ep_oauth",
-    "pluginVersion": "11.0.53",
-    "testedAt": "2026-12-21T10:44:54.688Z",
+    "pluginVersion": "11.0.54",
+    "testedAt": "2026-12-22T03:04:24.784Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
