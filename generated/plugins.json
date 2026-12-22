@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-19",
-    "version": "12.0.45",
+    "time": "2026-12-20",
+    "version": "12.0.46",
     "official": true,
     "downloads": 6191,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -996,7 +996,7 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 5260,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1032,7 +1032,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 4801,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1176,7 +1176,7 @@
     "version": "11.0.49",
     "official": true,
     "downloads": 5167,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1235,11 +1235,11 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-19",
-    "version": "0.1.40",
+    "time": "2026-12-20",
+    "version": "0.1.41",
     "official": true,
     "downloads": 5887,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1257,7 +1257,7 @@
     "version": "1.0.86",
     "official": true,
     "downloads": 4636,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1491,7 +1491,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 5433,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
