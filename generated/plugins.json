@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-19",
-    "version": "0.0.90",
+    "time": "2026-12-20",
+    "version": "0.0.91",
     "official": true,
     "downloads": 4993,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -609,7 +609,7 @@
     "version": "11.0.46",
     "official": true,
     "downloads": 13500,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
