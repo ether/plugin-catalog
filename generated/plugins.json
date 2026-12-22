@@ -645,7 +645,7 @@
     "version": "11.0.52",
     "official": true,
     "downloads": 5677,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -1230,7 +1230,7 @@
     "version": "11.0.52",
     "official": true,
     "downloads": 5911,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
