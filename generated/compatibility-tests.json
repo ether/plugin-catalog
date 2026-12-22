@@ -856,8 +856,8 @@
   },
   {
     "plugin": "ep_font_color",
-    "pluginVersion": "0.0.178",
-    "testedAt": "2026-12-21T10:39:57.639Z",
+    "pluginVersion": "0.0.179",
+    "testedAt": "2026-12-22T03:30:25.741Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -901,8 +901,8 @@
   },
   {
     "plugin": "ep_font_size",
-    "pluginVersion": "0.4.133",
-    "testedAt": "2026-12-21T10:40:02.767Z",
+    "pluginVersion": "0.4.135",
+    "testedAt": "2026-12-22T03:30:26.167Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

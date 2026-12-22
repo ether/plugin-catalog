@@ -519,7 +519,7 @@
     "version": "0.0.179",
     "official": true,
     "downloads": 15712,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -546,7 +546,7 @@
     "version": "0.4.135",
     "official": true,
     "downloads": 15072,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-19",
-    "version": "0.0.80",
+    "time": "2026-12-20",
+    "version": "0.0.81",
     "official": true,
     "downloads": 4758,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1001,11 +1001,11 @@
   "ep_openid_connect": {
     "name": "ep_openid_connect",
     "description": "Etherpad plugin to authenticate users against an OpenID Connect provider.",
-    "time": "2026-12-19",
-    "version": "3.0.77",
+    "time": "2026-12-20",
+    "version": "3.0.78",
     "official": true,
     "downloads": 11789,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1208,11 +1208,11 @@
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
     "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-19",
-    "version": "1.0.89",
+    "time": "2026-12-20",
+    "version": "1.0.90",
     "official": true,
     "downloads": 6884,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
