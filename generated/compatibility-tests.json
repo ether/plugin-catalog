@@ -256,8 +256,8 @@
   },
   {
     "plugin": "ep_button_link",
-    "pluginVersion": "1.0.74",
-    "testedAt": "2026-12-21T10:36:29.003Z",
+    "pluginVersion": "1.0.75",
+    "testedAt": "2026-12-22T02:39:25.797Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -796,8 +796,8 @@
   },
   {
     "plugin": "ep_embedmedia",
-    "pluginVersion": "0.0.136",
-    "testedAt": "2026-12-21T10:39:56.660Z",
+    "pluginVersion": "0.0.137",
+    "testedAt": "2026-12-22T02:39:16.220Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -826,8 +826,8 @@
   },
   {
     "plugin": "ep_file_menu_toolbar",
-    "pluginVersion": "0.2.80",
-    "testedAt": "2026-12-21T10:39:55.582Z",
+    "pluginVersion": "0.2.81",
+    "testedAt": "2026-12-22T02:39:20.648Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2311,8 +2311,8 @@
   },
   {
     "plugin": "ep_spellcheck",
-    "pluginVersion": "0.0.139",
-    "testedAt": "2026-12-21T10:48:57.647Z",
+    "pluginVersion": "0.0.140",
+    "testedAt": "2026-12-22T02:39:23.655Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

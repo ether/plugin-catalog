@@ -159,7 +159,7 @@
     "version": "1.0.75",
     "official": true,
     "downloads": 5417,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -483,7 +483,7 @@
     "version": "0.0.137",
     "official": true,
     "downloads": 5686,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -497,8 +497,8 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-19",
-    "version": "0.2.80",
+    "time": "2026-12-20",
+    "version": "0.2.81",
     "official": true,
     "downloads": 4708,
     "compatibility": "compatible"
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-19",
-    "version": "0.0.98",
+    "time": "2026-12-20",
+    "version": "0.0.99",
     "official": true,
     "downloads": 5260,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-19",
-    "version": "11.0.49",
+    "time": "2026-12-20",
+    "version": "11.0.50",
     "official": true,
     "downloads": 4801,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1172,11 +1172,11 @@
   "ep_print": {
     "name": "ep_print",
     "description": "Support for printing, works cross browser, supports page breaks",
-    "time": "2026-12-19",
-    "version": "11.0.48",
+    "time": "2026-12-20",
+    "version": "11.0.49",
     "official": true,
     "downloads": 5167,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1253,11 +1253,11 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-19",
-    "version": "1.0.85",
+    "time": "2026-12-20",
+    "version": "1.0.86",
     "official": true,
     "downloads": 4636,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1392,7 +1392,7 @@
     "version": "0.0.140",
     "official": true,
     "downloads": 14742,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-19",
-    "version": "11.0.57",
+    "time": "2026-12-20",
+    "version": "11.0.58",
     "official": true,
     "downloads": 5433,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
