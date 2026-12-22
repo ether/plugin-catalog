@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-19",
-    "version": "1.0.74",
+    "time": "2026-12-20",
+    "version": "1.0.75",
     "official": true,
     "downloads": 5417,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -479,11 +479,11 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-19",
-    "version": "0.0.136",
+    "time": "2026-12-20",
+    "version": "0.0.137",
     "official": true,
     "downloads": 5686,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -632,8 +632,8 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-19",
-    "version": "0.2.159",
+    "time": "2026-12-20",
+    "version": "0.2.160",
     "official": true,
     "downloads": 18084,
     "compatibility": "compatible"
@@ -1388,11 +1388,11 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-19",
-    "version": "0.0.139",
+    "time": "2026-12-20",
+    "version": "0.0.140",
     "official": true,
     "downloads": 14742,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
