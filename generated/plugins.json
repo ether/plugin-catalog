@@ -960,7 +960,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 4758,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1005,7 +1005,7 @@
     "version": "3.0.78",
     "official": true,
     "downloads": 11789,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1055,11 +1055,11 @@
   "ep_padlist2": {
     "name": "ep_padlist2",
     "description": "Etherpad plugin to display a list of pads.",
-    "time": "2026-12-19",
-    "version": "2.1.112",
+    "time": "2026-12-20",
+    "version": "2.1.113",
     "official": true,
     "downloads": 5356,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1212,7 +1212,7 @@
     "version": "1.0.90",
     "official": true,
     "downloads": 6884,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
