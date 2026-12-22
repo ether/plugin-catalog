@@ -186,7 +186,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 4993,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-19",
-    "version": "11.0.51",
+    "time": "2026-12-20",
+    "version": "11.0.52",
     "official": true,
     "downloads": 5677,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-19",
-    "version": "11.0.51",
+    "time": "2026-12-20",
+    "version": "11.0.52",
     "official": true,
     "downloads": 5911,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
