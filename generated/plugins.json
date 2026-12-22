@@ -173,11 +173,11 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-19",
-    "version": "1.0.77",
+    "time": "2026-12-20",
+    "version": "1.0.78",
     "official": true,
     "downloads": 4978,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -303,7 +303,7 @@
     "version": "0.0.82",
     "official": true,
     "downloads": 4992,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -330,7 +330,7 @@
     "version": "11.0.65",
     "official": true,
     "downloads": 6341,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-19",
-    "version": "0.5.129",
+    "time": "2026-12-20",
+    "version": "0.5.130",
     "official": true,
     "downloads": 7491,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -1473,7 +1473,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 5026,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1527,7 +1527,7 @@
     "version": "1.0.74",
     "official": true,
     "downloads": 5892,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",

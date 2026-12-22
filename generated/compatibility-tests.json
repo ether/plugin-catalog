@@ -496,8 +496,8 @@
   },
   {
     "plugin": "ep_define",
-    "pluginVersion": "0.0.81",
-    "testedAt": "2026-12-21T10:37:48.239Z",
+    "pluginVersion": "0.0.82",
+    "testedAt": "2026-12-22T02:57:24.710Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -541,8 +541,8 @@
   },
   {
     "plugin": "ep_desktop_notifications",
-    "pluginVersion": "11.0.64",
-    "testedAt": "2026-12-21T10:37:56.445Z",
+    "pluginVersion": "11.0.65",
+    "testedAt": "2026-12-22T02:57:35.525Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2446,8 +2446,8 @@
   },
   {
     "plugin": "ep_text_statistics",
-    "pluginVersion": "0.0.87",
-    "testedAt": "2026-12-21T10:49:50.416Z",
+    "pluginVersion": "0.0.88",
+    "testedAt": "2026-12-22T02:57:37.859Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2536,8 +2536,8 @@
   },
   {
     "plugin": "ep_user_displayname",
-    "pluginVersion": "1.0.73",
-    "testedAt": "2026-12-21T10:50:37.364Z",
+    "pluginVersion": "1.0.74",
+    "testedAt": "2026-12-22T02:57:33.121Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
