@@ -263,8 +263,8 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-19",
-    "version": "3.1.88",
+    "time": "2026-12-20",
+    "version": "3.1.89",
     "official": true,
     "downloads": 10926,
     "compatibility": "compatible"
@@ -1145,11 +1145,11 @@
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-19",
-    "version": "0.1.86",
+    "time": "2026-12-20",
+    "version": "0.1.87",
     "official": true,
     "downloads": 8213,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
