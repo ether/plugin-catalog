@@ -1059,7 +1059,7 @@
     "version": "2.1.113",
     "official": true,
     "downloads": 5356,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1154,8 +1154,8 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-19",
-    "version": "0.0.74",
+    "time": "2026-12-20",
+    "version": "0.0.75",
     "official": true,
     "downloads": 4849,
     "compatibility": "compatible"
@@ -1217,8 +1217,8 @@
   "ep_public_view": {
     "name": "ep_public_view",
     "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
-    "time": "2026-12-19",
-    "version": "0.0.100",
+    "time": "2026-12-20",
+    "version": "0.0.101",
     "official": true,
     "downloads": 5775,
     "compatibility": "compatible"
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-19",
-    "version": "2.5.78",
+    "time": "2026-12-20",
+    "version": "2.5.79",
     "official": true,
     "downloads": 12751,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
