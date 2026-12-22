@@ -195,7 +195,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 5039,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -515,11 +515,11 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-19",
-    "version": "0.0.178",
+    "time": "2026-12-20",
+    "version": "0.0.179",
     "official": true,
     "downloads": 15712,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -542,11 +542,11 @@
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-18",
-    "version": "0.4.133",
+    "time": "2026-12-20",
+    "version": "0.4.135",
     "official": true,
     "downloads": 15072,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -681,7 +681,7 @@
     "version": "0.1.40",
     "official": true,
     "downloads": 6492,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -1509,7 +1509,7 @@
     "version": "0.0.92",
     "official": true,
     "downloads": 5180,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
