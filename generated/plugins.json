@@ -1023,7 +1023,7 @@
     "version": "0.1.88",
     "official": true,
     "downloads": 5121,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1194,7 +1194,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 4873,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",

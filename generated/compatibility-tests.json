@@ -1696,8 +1696,8 @@
   },
   {
     "plugin": "ep_pad_activity_nofication_in_title",
-    "pluginVersion": "0.1.87",
-    "testedAt": "2026-12-21T10:45:27.888Z",
+    "pluginVersion": "0.1.88",
+    "testedAt": "2026-12-22T03:06:55.718Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1981,8 +1981,8 @@
   },
   {
     "plugin": "ep_prometheus",
-    "pluginVersion": "0.0.86",
-    "testedAt": "2026-12-21T10:47:15.613Z",
+    "pluginVersion": "0.0.87",
+    "testedAt": "2026-12-22T03:06:52.051Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
