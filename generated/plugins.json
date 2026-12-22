@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-19",
-    "version": "0.0.88",
+    "time": "2026-12-20",
+    "version": "0.0.89",
     "official": true,
     "downloads": 5066,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -582,7 +582,7 @@
     "version": "11.0.51",
     "official": true,
     "downloads": 5415,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -848,11 +848,11 @@
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-19",
-    "version": "0.1.92",
+    "time": "2026-12-20",
+    "version": "0.1.93",
     "official": true,
     "downloads": 5210,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -884,11 +884,11 @@
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-19",
-    "version": "12.0.57",
+    "time": "2026-12-20",
+    "version": "12.0.58",
     "official": true,
     "downloads": 23695,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1352,11 +1352,11 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-18",
-    "version": "0.0.83",
+    "time": "2026-12-20",
+    "version": "0.0.85",
     "official": true,
     "downloads": 4747,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1428,7 +1428,7 @@
     "version": "0.3.116",
     "official": true,
     "downloads": 14627,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
