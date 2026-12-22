@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-19",
-    "version": "0.0.86",
+    "time": "2026-12-20",
+    "version": "0.0.87",
     "official": true,
     "downloads": 5039,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -618,7 +618,7 @@
     "version": "1.1.83",
     "official": true,
     "downloads": 4961,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -672,16 +672,16 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 5343,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-19",
-    "version": "0.1.39",
+    "time": "2026-12-20",
+    "version": "0.1.40",
     "official": true,
     "downloads": 6492,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -1505,11 +1505,11 @@
   "ep_timesliderdiff": {
     "name": "ep_timesliderdiff",
     "description": "See a diff view showing the changes between the latest pad and a revision",
-    "time": "2026-12-19",
-    "version": "0.0.91",
+    "time": "2026-12-20",
+    "version": "0.0.92",
     "official": true,
     "downloads": 5180,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_translations": {
     "name": "ep_translations",
