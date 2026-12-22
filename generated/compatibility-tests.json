@@ -1081,8 +1081,8 @@
   },
   {
     "plugin": "ep_help_bubbles",
-    "pluginVersion": "1.1.88",
-    "testedAt": "2026-12-21T10:41:43.031Z",
+    "pluginVersion": "1.1.89",
+    "testedAt": "2026-12-22T02:54:25.735Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2131,8 +2131,8 @@
   },
   {
     "plugin": "ep_rss",
-    "pluginVersion": "11.0.54",
-    "testedAt": "2026-12-21T10:48:22.479Z",
+    "pluginVersion": "11.0.55",
+    "testedAt": "2026-12-22T02:54:15.932Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2641,8 +2641,8 @@
   },
   {
     "plugin": "ep_who_did_what",
-    "pluginVersion": "11.0.59",
-    "testedAt": "2026-12-21T10:51:12.831Z",
+    "pluginVersion": "11.0.60",
+    "testedAt": "2026-12-22T02:54:29.930Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-19",
-    "version": "0.0.81",
+    "time": "2026-12-20",
+    "version": "0.0.82",
     "official": true,
     "downloads": 4992,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-19",
-    "version": "11.0.64",
+    "time": "2026-12-20",
+    "version": "11.0.65",
     "official": true,
     "downloads": 6341,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -654,7 +654,7 @@
     "version": "1.1.89",
     "official": true,
     "downloads": 4831,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1284,7 +1284,7 @@
     "version": "11.0.55",
     "official": true,
     "downloads": 4972,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-19",
-    "version": "0.0.87",
+    "time": "2026-12-20",
+    "version": "0.0.88",
     "official": true,
     "downloads": 5026,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1523,11 +1523,11 @@
   "ep_user_displayname": {
     "name": "ep_user_displayname",
     "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
-    "time": "2026-12-19",
-    "version": "1.0.73",
+    "time": "2026-12-20",
+    "version": "1.0.74",
     "official": true,
     "downloads": 5892,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_vim": {
     "name": "ep_vim",
@@ -1590,6 +1590,6 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 5863,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
