@@ -1149,7 +1149,7 @@
     "version": "0.1.87",
     "official": true,
     "downloads": 8213,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-19",
-    "version": "0.0.141",
+    "time": "2026-12-20",
+    "version": "0.0.142",
     "official": true,
     "downloads": 5652,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
