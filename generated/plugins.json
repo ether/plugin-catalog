@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-19",
-    "version": "11.0.54",
+    "time": "2026-12-20",
+    "version": "11.0.55",
     "official": true,
     "downloads": 5707,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -236,11 +236,11 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-18",
-    "version": "0.0.88",
+    "time": "2026-12-20",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5133,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -375,7 +375,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 5066,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-19",
-    "version": "11.0.55",
+    "time": "2026-12-20",
+    "version": "11.0.56",
     "official": true,
     "downloads": 6128,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -852,16 +852,16 @@
     "version": "0.1.93",
     "official": true,
     "downloads": 5210,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-19",
-    "version": "0.0.94",
+    "time": "2026-12-20",
+    "version": "0.0.95",
     "official": true,
     "downloads": 5568,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -888,7 +888,7 @@
     "version": "12.0.58",
     "official": true,
     "downloads": 23695,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1127,11 +1127,11 @@
   "ep_performance_test_hooks": {
     "name": "ep_performance_test_hooks",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-19",
-    "version": "0.0.81",
+    "time": "2026-12-20",
+    "version": "0.0.82",
     "official": true,
     "downloads": 4724,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1356,7 +1356,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 4747,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
