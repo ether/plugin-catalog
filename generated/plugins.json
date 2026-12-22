@@ -578,11 +578,11 @@
   "ep_git_commit_saved_revision": {
     "name": "ep_git_commit_saved_revision",
     "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
-    "time": "2026-12-19",
-    "version": "11.0.50",
+    "time": "2026-12-20",
+    "version": "11.0.51",
     "official": true,
     "downloads": 5415,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -933,7 +933,7 @@
     "version": "12.0.46",
     "official": true,
     "downloads": 6191,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1239,7 +1239,7 @@
     "version": "0.1.41",
     "official": true,
     "downloads": 5887,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-19",
-    "version": "0.3.115",
+    "time": "2026-12-20",
+    "version": "0.3.116",
     "official": true,
     "downloads": 14627,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
