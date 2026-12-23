@@ -1428,7 +1428,7 @@
     "version": "0.3.118",
     "official": true,
     "downloads": 15450,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1451,20 +1451,20 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-19",
-    "version": "0.0.90",
+    "time": "2026-12-22",
+    "version": "0.0.92",
     "official": true,
     "downloads": 5850,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-19",
-    "version": "0.0.84",
+    "time": "2026-12-22",
+    "version": "0.0.86",
     "official": true,
     "downloads": 5241,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
