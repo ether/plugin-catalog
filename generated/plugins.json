@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-19",
-    "version": "1.0.79",
+    "time": "2026-12-20",
+    "version": "1.0.80",
     "official": true,
     "downloads": 5667,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -465,7 +465,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 6288,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -681,7 +681,7 @@
     "version": "0.1.41",
     "official": true,
     "downloads": 6729,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-19",
-    "version": "0.2.89",
+    "time": "2026-12-20",
+    "version": "0.2.90",
     "official": true,
     "downloads": 5259,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -780,7 +780,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 5453,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1005,7 +1005,7 @@
     "version": "3.0.79",
     "official": true,
     "downloads": 12004,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
