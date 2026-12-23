@@ -1401,7 +1401,7 @@
     "version": "1.0.71",
     "official": true,
     "downloads": 6028,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1419,16 +1419,16 @@
     "version": "0.1.83",
     "official": true,
     "downloads": 5178,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-20",
-    "version": "0.3.116",
+    "time": "2026-12-22",
+    "version": "0.3.118",
     "official": true,
     "downloads": 15450,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1446,7 +1446,7 @@
     "version": "0.4.31",
     "official": true,
     "downloads": 15560,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
