@@ -1455,7 +1455,7 @@
     "version": "0.0.92",
     "official": true,
     "downloads": 5850,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1464,7 +1464,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 5241,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
