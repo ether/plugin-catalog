@@ -456,7 +456,7 @@
     "version": "1.0.80",
     "official": true,
     "downloads": 5667,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -753,7 +753,7 @@
     "version": "0.2.90",
     "official": true,
     "downloads": 5259,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
