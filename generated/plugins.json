@@ -501,7 +501,7 @@
     "version": "0.2.82",
     "official": true,
     "downloads": 4928,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -780,7 +780,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 5836,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1005,7 +1005,7 @@
     "version": "3.0.80",
     "official": true,
     "downloads": 12254,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1419,7 +1419,7 @@
     "version": "0.1.84",
     "official": true,
     "downloads": 5178,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
