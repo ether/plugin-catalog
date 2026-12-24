@@ -1501,8 +1501,8 @@
   },
   {
     "plugin": "ep_mathjax",
-    "pluginVersion": "2.0.79",
-    "testedAt": "2026-12-21T10:44:20.967Z",
+    "pluginVersion": "2.0.81",
+    "testedAt": "2026-12-24T02:58:44.619Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
