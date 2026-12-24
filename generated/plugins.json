@@ -465,7 +465,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 6475,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",

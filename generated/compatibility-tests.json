@@ -766,8 +766,8 @@
   },
   {
     "plugin": "ep_email_notifications",
-    "pluginVersion": "11.0.57",
-    "testedAt": "2026-12-23T02:40:14.671Z",
+    "pluginVersion": "11.0.58",
+    "testedAt": "2026-12-24T03:08:59.379Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
