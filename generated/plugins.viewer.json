@@ -905,8 +905,8 @@
   "ep_disable_imports": {
     "name": "ep_disable_imports",
     "description": "Etherpad plugin to selectively or completely disable imports.",
-    "time": "2026-12-18",
-    "version": "1.0.73",
+    "time": "2026-12-22",
+    "version": "1.0.76",
     "official": true,
     "downloads": 5355,
     "compatibility": "failed",

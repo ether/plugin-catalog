@@ -661,8 +661,8 @@
   },
   {
     "plugin": "ep_disable_imports",
-    "pluginVersion": "1.0.73",
-    "testedAt": "2026-12-21T10:39:20.069Z",
+    "pluginVersion": "1.0.76",
+    "testedAt": "2026-12-24T03:11:39.926Z",
     "success": false,
     "status": "failed",
     "node": "24.24.0",
