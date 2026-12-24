@@ -886,8 +886,8 @@
   },
   {
     "plugin": "ep_font_family",
-    "pluginVersion": "0.5.130",
-    "testedAt": "2026-12-22T03:00:02.548Z",
+    "pluginVersion": "0.5.131",
+    "testedAt": "2026-12-24T02:50:53.264Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -961,8 +961,8 @@
   },
   {
     "plugin": "ep_git_commit_saved_revision",
-    "pluginVersion": "11.0.51",
-    "testedAt": "2026-12-22T02:46:40.452Z",
+    "pluginVersion": "11.0.52",
+    "testedAt": "2026-12-24T02:50:44.551Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1591,8 +1591,8 @@
   },
   {
     "plugin": "ep_monospace_default",
-    "pluginVersion": "0.0.81",
-    "testedAt": "2026-12-22T03:32:55.720Z",
+    "pluginVersion": "0.0.82",
+    "testedAt": "2026-12-24T02:50:49.115Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2191,8 +2191,8 @@
   },
   {
     "plugin": "ep_search",
-    "pluginVersion": "0.0.89",
-    "testedAt": "2026-12-21T10:48:47.133Z",
+    "pluginVersion": "0.0.92",
+    "testedAt": "2026-12-24T02:51:03.325Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
