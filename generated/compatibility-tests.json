@@ -1546,8 +1546,8 @@
   },
   {
     "plugin": "ep_mediawiki",
-    "pluginVersion": "12.0.46",
-    "testedAt": "2026-12-22T02:44:33.767Z",
+    "pluginVersion": "12.0.47",
+    "testedAt": "2026-12-24T03:23:18.509Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
