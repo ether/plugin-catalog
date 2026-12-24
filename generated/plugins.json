@@ -240,7 +240,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 5365,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -267,7 +267,7 @@
     "version": "3.1.90",
     "official": true,
     "downloads": 11441,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -668,8 +668,8 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-20",
-    "version": "0.0.96",
+    "time": "2026-12-22",
+    "version": "0.0.97",
     "official": true,
     "downloads": 5550,
     "compatibility": "compatible"
@@ -861,7 +861,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 5801,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -1032,7 +1032,7 @@
     "version": "11.0.51",
     "official": true,
     "downloads": 4987,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1257,7 +1257,7 @@
     "version": "1.0.87",
     "official": true,
     "downloads": 4820,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1491,7 +1491,7 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 5624,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
@@ -1572,7 +1572,7 @@
     "version": "2.5.80",
     "official": true,
     "downloads": 12437,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
