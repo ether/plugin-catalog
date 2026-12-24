@@ -195,7 +195,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 5199,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -681,7 +681,7 @@
     "version": "0.1.42",
     "official": true,
     "downloads": 6974,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
