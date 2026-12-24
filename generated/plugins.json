@@ -411,7 +411,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 5485,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -1208,11 +1208,11 @@
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
     "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-20",
-    "version": "1.0.90",
+    "time": "2026-12-22",
+    "version": "1.0.91",
     "official": true,
     "downloads": 7620,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1235,11 +1235,11 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-20",
-    "version": "0.1.41",
+    "time": "2026-12-22",
+    "version": "0.1.42",
     "official": true,
     "downloads": 6078,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1280,8 +1280,8 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-20",
-    "version": "11.0.55",
+    "time": "2026-12-22",
+    "version": "11.0.56",
     "official": true,
     "downloads": 5183,
     "compatibility": "compatible"
