@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-20",
-    "version": "1.0.75",
+    "time": "2026-12-22",
+    "version": "1.0.76",
     "official": true,
     "downloads": 5665,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -330,7 +330,7 @@
     "version": "11.0.66",
     "official": true,
     "downloads": 6565,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -614,11 +614,11 @@
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-21",
-    "version": "1.1.84",
+    "time": "2026-12-22",
+    "version": "1.1.85",
     "official": true,
     "downloads": 5374,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -1131,7 +1131,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 4919,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
