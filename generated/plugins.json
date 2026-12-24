@@ -1383,7 +1383,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 5456,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1401,7 +1401,7 @@
     "version": "1.0.72",
     "official": true,
     "downloads": 6028,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
