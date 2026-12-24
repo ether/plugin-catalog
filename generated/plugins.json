@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-21",
-    "version": "11.0.57",
+    "time": "2026-12-22",
+    "version": "11.0.58",
     "official": true,
     "downloads": 6475,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -1176,7 +1176,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 5373,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1194,7 +1194,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 5089,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
