@@ -380,8 +380,8 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-18",
-    "version": "0.0.98",
+    "time": "2026-12-22",
+    "version": "0.0.101",
     "official": true,
     "downloads": 5601,
     "compatibility": "compatible"
@@ -407,11 +407,11 @@
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
     "description": "Disable The reset authorship colours button",
-    "time": "2026-12-19",
-    "version": "0.0.88",
+    "time": "2026-12-22",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5485,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -483,7 +483,7 @@
     "version": "0.0.138",
     "official": true,
     "downloads": 5903,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
