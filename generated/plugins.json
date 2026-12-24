@@ -69,7 +69,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 5142,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -186,7 +186,7 @@
     "version": "0.0.92",
     "official": true,
     "downloads": 5303,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -303,7 +303,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 5207,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-20",
-    "version": "0.0.89",
+    "time": "2026-12-22",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5265,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -1149,7 +1149,7 @@
     "version": "0.1.88",
     "official": true,
     "downloads": 8702,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1221,7 +1221,7 @@
     "version": "0.0.102",
     "official": true,
     "downloads": 5995,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1356,7 +1356,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 4967,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1446,7 +1446,7 @@
     "version": "0.4.32",
     "official": true,
     "downloads": 15560,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
