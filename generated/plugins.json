@@ -96,7 +96,7 @@
     "version": "11.0.56",
     "official": true,
     "downloads": 5895,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -542,11 +542,11 @@
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-20",
-    "version": "0.4.135",
+    "time": "2026-12-22",
+    "version": "0.4.136",
     "official": true,
     "downloads": 15750,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -1325,11 +1325,11 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-19",
-    "version": "0.7.45",
+    "time": "2026-12-22",
+    "version": "0.7.47",
     "official": true,
     "downloads": 17777,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",

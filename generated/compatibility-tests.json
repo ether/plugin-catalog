@@ -151,8 +151,8 @@
   },
   {
     "plugin": "ep_author_follow",
-    "pluginVersion": "11.0.55",
-    "testedAt": "2026-12-22T02:51:57.763Z",
+    "pluginVersion": "11.0.56",
+    "testedAt": "2026-12-24T03:18:26.377Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
