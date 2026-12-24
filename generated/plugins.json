@@ -101,8 +101,8 @@
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-19",
-    "version": "11.0.58",
+    "time": "2026-12-22",
+    "version": "11.0.61",
     "official": true,
     "downloads": 15315,
     "compatibility": "compatible"
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-20",
-    "version": "0.5.130",
+    "time": "2026-12-22",
+    "version": "0.5.131",
     "official": true,
     "downloads": 7712,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -578,11 +578,11 @@
   "ep_git_commit_saved_revision": {
     "name": "ep_git_commit_saved_revision",
     "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
-    "time": "2026-12-20",
-    "version": "11.0.51",
+    "time": "2026-12-22",
+    "version": "11.0.52",
     "official": true,
     "downloads": 5593,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -1316,11 +1316,11 @@
   "ep_search": {
     "name": "ep_search",
     "description": "Search through all pads for a string",
-    "time": "2026-12-18",
-    "version": "0.0.89",
+    "time": "2026-12-22",
+    "version": "0.0.92",
     "official": true,
     "downloads": 5761,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
