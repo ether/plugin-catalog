@@ -286,8 +286,8 @@
   },
   {
     "plugin": "ep_chat_log_join_leave",
-    "pluginVersion": "1.0.78",
-    "testedAt": "2026-12-22T02:59:57.247Z",
+    "pluginVersion": "1.0.79",
+    "testedAt": "2026-12-24T03:30:34.342Z",
     "success": false,
     "status": "failed",
     "node": "24.24.0",
@@ -1051,8 +1051,8 @@
   },
   {
     "plugin": "ep_headings2",
-    "pluginVersion": "0.2.160",
-    "testedAt": "2026-12-22T02:36:58.943Z",
+    "pluginVersion": "0.2.161",
+    "testedAt": "2026-12-24T03:30:31.591Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1921,8 +1921,8 @@
   },
   {
     "plugin": "ep_prefer_color_scheme",
-    "pluginVersion": "0.0.75",
-    "testedAt": "2026-12-22T03:35:34.111Z",
+    "pluginVersion": "0.0.76",
+    "testedAt": "2026-12-24T03:30:25.033Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

@@ -177,7 +177,7 @@
     "version": "1.0.79",
     "official": true,
     "downloads": 5173,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -479,11 +479,11 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-20",
-    "version": "0.0.137",
+    "time": "2026-12-22",
+    "version": "0.0.138",
     "official": true,
     "downloads": 5903,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -636,7 +636,7 @@
     "version": "0.2.161",
     "official": true,
     "downloads": 18873,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1158,7 +1158,7 @@
     "version": "0.0.76",
     "official": true,
     "downloads": 5064,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
