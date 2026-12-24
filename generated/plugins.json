@@ -173,11 +173,11 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-20",
-    "version": "1.0.78",
+    "time": "2026-12-22",
+    "version": "1.0.79",
     "official": true,
     "downloads": 5173,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -609,7 +609,7 @@
     "version": "11.0.47",
     "official": true,
     "downloads": 14223,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-20",
-    "version": "0.2.160",
+    "time": "2026-12-22",
+    "version": "0.2.161",
     "official": true,
     "downloads": 18873,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -645,7 +645,7 @@
     "version": "11.0.53",
     "official": true,
     "downloads": 5914,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-20",
-    "version": "0.0.75",
+    "time": "2026-12-22",
+    "version": "0.0.76",
     "official": true,
     "downloads": 5064,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
