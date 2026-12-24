@@ -515,8 +515,8 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-20",
-    "version": "0.0.179",
+    "time": "2026-12-22",
+    "version": "0.0.180",
     "official": true,
     "downloads": 16389,
     "compatibility": "compatible"
@@ -1212,7 +1212,7 @@
     "version": "1.0.91",
     "official": true,
     "downloads": 7620,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1239,7 +1239,7 @@
     "version": "0.1.42",
     "official": true,
     "downloads": 6078,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-20",
-    "version": "0.0.89",
+    "time": "2026-12-22",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5456,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-20",
-    "version": "1.0.71",
+    "time": "2026-12-22",
+    "version": "1.0.72",
     "official": true,
     "downloads": 6028,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",

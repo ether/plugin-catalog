@@ -856,8 +856,8 @@
   },
   {
     "plugin": "ep_font_color",
-    "pluginVersion": "0.0.179",
-    "testedAt": "2026-12-22T03:30:25.741Z",
+    "pluginVersion": "0.0.180",
+    "testedAt": "2026-12-24T03:37:53.038Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2011,8 +2011,8 @@
   },
   {
     "plugin": "ep_prompt_for_name",
-    "pluginVersion": "1.0.90",
-    "testedAt": "2026-12-22T03:32:53.969Z",
+    "pluginVersion": "1.0.91",
+    "testedAt": "2026-12-24T03:37:49.419Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2056,8 +2056,8 @@
   },
   {
     "plugin": "ep_reference",
-    "pluginVersion": "0.1.41",
-    "testedAt": "2026-12-22T02:44:37.245Z",
+    "pluginVersion": "0.1.42",
+    "testedAt": "2026-12-24T03:37:48.007Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
