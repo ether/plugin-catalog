@@ -186,7 +186,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 5632,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -330,7 +330,7 @@
     "version": "11.0.67",
     "official": true,
     "downloads": 6697,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -375,7 +375,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 5422,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -384,7 +384,7 @@
     "version": "0.0.102",
     "official": true,
     "downloads": 5811,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -483,7 +483,7 @@
     "version": "0.0.139",
     "official": true,
     "downloads": 6021,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -519,7 +519,7 @@
     "version": "0.0.181",
     "official": true,
     "downloads": 16250,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -537,7 +537,7 @@
     "version": "0.5.132",
     "official": true,
     "downloads": 7877,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -578,11 +578,11 @@
   "ep_git_commit_saved_revision": {
     "name": "ep_git_commit_saved_revision",
     "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
-    "time": "2026-12-22",
-    "version": "11.0.52",
+    "time": "2026-12-23",
+    "version": "11.0.53",
     "official": true,
     "downloads": 5772,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -672,7 +672,7 @@
     "version": "0.0.98",
     "official": true,
     "downloads": 5749,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -780,7 +780,7 @@
     "version": "0.0.98",
     "official": true,
     "downloads": 6056,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1023,7 +1023,7 @@
     "version": "0.1.90",
     "official": true,
     "downloads": 5513,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1257,7 +1257,7 @@
     "version": "1.0.88",
     "official": true,
     "downloads": 4984,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1401,7 +1401,7 @@
     "version": "1.0.74",
     "official": true,
     "downloads": 6379,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1473,7 +1473,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 5414,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1509,7 +1509,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 5590,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
