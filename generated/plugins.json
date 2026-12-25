@@ -906,7 +906,7 @@
     "version": "2.0.82",
     "official": true,
     "downloads": 6170,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-22",
-    "version": "0.0.82",
+    "time": "2026-12-23",
+    "version": "0.0.83",
     "official": true,
     "downloads": 5170,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1590,6 +1590,6 @@
     "version": "11.0.62",
     "official": true,
     "downloads": 6191,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
