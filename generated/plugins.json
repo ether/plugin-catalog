@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-22",
-    "version": "0.2.161",
+    "time": "2026-12-23",
+    "version": "0.2.162",
     "official": true,
     "downloads": 18755,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1262,11 +1262,11 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-22",
-    "version": "0.0.78",
+    "time": "2026-12-23",
+    "version": "0.0.79",
     "official": true,
     "downloads": 5001,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1392,7 +1392,7 @@
     "version": "0.0.142",
     "official": true,
     "downloads": 15540,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1428,7 +1428,7 @@
     "version": "0.3.119",
     "official": true,
     "downloads": 15440,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1446,7 +1446,7 @@
     "version": "0.4.33",
     "official": true,
     "downloads": 15488,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
