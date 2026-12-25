@@ -636,7 +636,7 @@
     "version": "0.2.162",
     "official": true,
     "downloads": 18755,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-22",
-    "version": "1.1.90",
+    "time": "2026-12-23",
+    "version": "1.1.91",
     "official": true,
     "downloads": 5181,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1266,7 +1266,7 @@
     "version": "0.0.79",
     "official": true,
     "downloads": 5001,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1451,20 +1451,20 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-22",
-    "version": "0.0.92",
+    "time": "2026-12-23",
+    "version": "0.0.93",
     "official": true,
     "downloads": 6020,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-22",
-    "version": "0.0.86",
+    "time": "2026-12-23",
+    "version": "0.0.87",
     "official": true,
     "downloads": 5402,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
