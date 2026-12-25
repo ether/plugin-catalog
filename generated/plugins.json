@@ -654,7 +654,7 @@
     "version": "1.1.91",
     "official": true,
     "downloads": 5181,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -677,8 +677,8 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-22",
-    "version": "0.1.42",
+    "time": "2026-12-23",
+    "version": "0.1.43",
     "official": true,
     "downloads": 7218,
     "compatibility": "failed"
@@ -1455,7 +1455,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 6020,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1464,7 +1464,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 5402,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-22",
-    "version": "11.0.59",
+    "time": "2026-12-23",
+    "version": "11.0.60",
     "official": true,
     "downloads": 5776,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
