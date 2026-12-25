@@ -101,11 +101,11 @@
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-22",
-    "version": "11.0.61",
+    "time": "2026-12-23",
+    "version": "11.0.62",
     "official": true,
     "downloads": 15330,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -605,11 +605,11 @@
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-22",
-    "version": "11.0.47",
+    "time": "2026-12-23",
+    "version": "11.0.48",
     "official": true,
     "downloads": 14262,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -1172,11 +1172,11 @@
   "ep_print": {
     "name": "ep_print",
     "description": "Support for printing, works cross browser, supports page breaks",
-    "time": "2026-12-22",
-    "version": "11.0.50",
+    "time": "2026-12-23",
+    "version": "11.0.51",
     "official": true,
     "downloads": 5528,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1415,8 +1415,8 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-22",
-    "version": "0.1.84",
+    "time": "2026-12-23",
+    "version": "0.1.85",
     "official": true,
     "downloads": 5373,
     "compatibility": "compatible"
