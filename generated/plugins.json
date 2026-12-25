@@ -173,11 +173,11 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-22",
-    "version": "1.0.79",
+    "time": "2026-12-23",
+    "version": "1.0.80",
     "official": true,
     "downloads": 5368,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-22",
-    "version": "1.0.81",
+    "time": "2026-12-23",
+    "version": "1.0.82",
     "official": true,
     "downloads": 6075,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -1221,7 +1221,7 @@
     "version": "0.0.103",
     "official": true,
     "downloads": 6137,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1280,11 +1280,11 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-22",
-    "version": "11.0.56",
+    "time": "2026-12-23",
+    "version": "11.0.57",
     "official": true,
     "downloads": 5326,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
