@@ -902,11 +902,11 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-22",
-    "version": "2.0.81",
+    "time": "2026-12-23",
+    "version": "2.0.82",
     "official": true,
     "downloads": 6170,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1131,7 +1131,7 @@
     "version": "0.0.84",
     "official": true,
     "downloads": 5052,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1356,7 +1356,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 5107,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-20",
-    "version": "11.0.60",
+    "time": "2026-12-23",
+    "version": "11.0.62",
     "official": true,
     "downloads": 6191,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
