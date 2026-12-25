@@ -96,7 +96,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 6101,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -267,7 +267,7 @@
     "version": "3.1.91",
     "official": true,
     "downloads": 11730,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -1127,11 +1127,11 @@
   "ep_performance_test_hooks": {
     "name": "ep_performance_test_hooks",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-22",
-    "version": "0.0.83",
+    "time": "2026-12-23",
+    "version": "0.0.84",
     "official": true,
     "downloads": 5052,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1149,7 +1149,7 @@
     "version": "0.1.89",
     "official": true,
     "downloads": 9022,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1352,11 +1352,11 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-22",
-    "version": "0.0.86",
+    "time": "2026-12-23",
+    "version": "0.0.87",
     "official": true,
     "downloads": 5107,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
