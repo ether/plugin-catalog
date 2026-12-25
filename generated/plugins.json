@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-22",
-    "version": "1.0.76",
+    "time": "2026-12-23",
+    "version": "1.0.77",
     "official": true,
     "downloads": 5843,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-22",
-    "version": "0.0.88",
+    "time": "2026-12-23",
+    "version": "0.0.89",
     "official": true,
     "downloads": 5416,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-22",
-    "version": "11.0.58",
+    "time": "2026-12-23",
+    "version": "11.0.59",
     "official": true,
     "downloads": 6694,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -933,7 +933,7 @@
     "version": "12.0.48",
     "official": true,
     "downloads": 6576,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-22",
-    "version": "11.0.53",
+    "time": "2026-12-23",
+    "version": "11.0.54",
     "official": true,
     "downloads": 6286,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1239,7 +1239,7 @@
     "version": "0.1.43",
     "official": true,
     "downloads": 6208,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1316,11 +1316,11 @@
   "ep_search": {
     "name": "ep_search",
     "description": "Search through all pads for a string",
-    "time": "2026-12-22",
-    "version": "0.0.92",
+    "time": "2026-12-23",
+    "version": "0.0.93",
     "official": true,
     "downloads": 5921,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
