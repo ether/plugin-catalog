@@ -888,7 +888,7 @@
     "version": "12.0.60",
     "official": true,
     "downloads": 24536,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-22",
-    "version": "12.0.47",
+    "time": "2026-12-23",
+    "version": "12.0.48",
     "official": true,
     "downloads": 6576,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1158,7 +1158,7 @@
     "version": "0.0.77",
     "official": true,
     "downloads": 5247,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1235,11 +1235,11 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-22",
-    "version": "0.1.42",
+    "time": "2026-12-23",
+    "version": "0.1.43",
     "official": true,
     "downloads": 6208,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1581,7 +1581,7 @@
     "version": "0.0.144",
     "official": true,
     "downloads": 6057,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
