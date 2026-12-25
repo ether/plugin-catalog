@@ -159,7 +159,7 @@
     "version": "1.0.77",
     "official": true,
     "downloads": 5843,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -195,7 +195,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 5416,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -465,7 +465,7 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 6694,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -1230,7 +1230,7 @@
     "version": "11.0.54",
     "official": true,
     "downloads": 6286,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1320,7 +1320,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 5921,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
@@ -1388,11 +1388,11 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-22",
-    "version": "0.0.141",
+    "time": "2026-12-23",
+    "version": "0.0.142",
     "official": true,
     "downloads": 15540,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-22",
-    "version": "0.3.118",
+    "time": "2026-12-23",
+    "version": "0.3.119",
     "official": true,
     "downloads": 15440,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-22",
-    "version": "0.4.32",
+    "time": "2026-12-23",
+    "version": "0.4.33",
     "official": true,
     "downloads": 15488,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
