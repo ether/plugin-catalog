@@ -1491,7 +1491,7 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 5776,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
