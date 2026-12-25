@@ -105,7 +105,7 @@
     "version": "11.0.62",
     "official": true,
     "downloads": 15330,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -609,7 +609,7 @@
     "version": "11.0.48",
     "official": true,
     "downloads": 14262,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -884,11 +884,11 @@
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-22",
-    "version": "12.0.59",
+    "time": "2026-12-23",
+    "version": "12.0.60",
     "official": true,
     "downloads": 24536,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-22",
-    "version": "0.0.76",
+    "time": "2026-12-23",
+    "version": "0.0.77",
     "official": true,
     "downloads": 5247,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1176,7 +1176,7 @@
     "version": "11.0.51",
     "official": true,
     "downloads": 5528,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-20",
-    "version": "0.0.142",
+    "time": "2026-12-23",
+    "version": "0.0.144",
     "official": true,
     "downloads": 6057,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
