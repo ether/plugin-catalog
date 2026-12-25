@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-22",
-    "version": "11.0.56",
+    "time": "2026-12-23",
+    "version": "11.0.57",
     "official": true,
     "downloads": 6101,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-22",
-    "version": "3.1.90",
+    "time": "2026-12-23",
+    "version": "3.1.91",
     "official": true,
     "downloads": 11730,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -582,7 +582,7 @@
     "version": "11.0.53",
     "official": true,
     "downloads": 5772,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -1145,11 +1145,11 @@
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-22",
-    "version": "0.1.88",
+    "time": "2026-12-23",
+    "version": "0.1.89",
     "official": true,
     "downloads": 9022,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
