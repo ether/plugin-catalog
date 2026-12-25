@@ -177,7 +177,7 @@
     "version": "1.0.80",
     "official": true,
     "downloads": 5368,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -456,7 +456,7 @@
     "version": "1.0.82",
     "official": true,
     "downloads": 6075,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -1284,7 +1284,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 5326,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
