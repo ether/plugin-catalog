@@ -645,7 +645,7 @@
     "version": "11.0.56",
     "official": true,
     "downloads": 6545,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -1230,7 +1230,7 @@
     "version": "11.0.56",
     "official": true,
     "downloads": 6628,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1239,7 +1239,7 @@
     "version": "0.1.45",
     "official": true,
     "downloads": 6397,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1509,7 +1509,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 5871,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
