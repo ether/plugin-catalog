@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-23",
-    "version": "11.0.54",
+    "time": "2026-12-26",
+    "version": "11.0.56",
     "official": true,
     "downloads": 6545,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -672,7 +672,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 6025,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -1176,7 +1176,7 @@
     "version": "11.0.53",
     "official": true,
     "downloads": 5961,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1212,7 +1212,7 @@
     "version": "1.0.94",
     "official": true,
     "downloads": 9225,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1226,20 +1226,20 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-23",
-    "version": "11.0.54",
+    "time": "2026-12-26",
+    "version": "11.0.56",
     "official": true,
     "downloads": 6628,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-23",
-    "version": "0.1.43",
+    "time": "2026-12-26",
+    "version": "0.1.45",
     "official": true,
     "downloads": 6397,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1446,7 +1446,7 @@
     "version": "0.4.35",
     "official": true,
     "downloads": 16710,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1491,7 +1491,7 @@
     "version": "11.0.62",
     "official": true,
     "downloads": 5901,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
@@ -1505,11 +1505,11 @@
   "ep_timesliderdiff": {
     "name": "ep_timesliderdiff",
     "description": "See a diff view showing the changes between the latest pad and a revision",
-    "time": "2026-12-23",
-    "version": "0.0.94",
+    "time": "2026-12-26",
+    "version": "0.0.96",
     "official": true,
     "downloads": 5871,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_translations": {
     "name": "ep_translations",
