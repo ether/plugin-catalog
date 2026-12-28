@@ -105,7 +105,7 @@
     "version": "11.0.64",
     "official": true,
     "downloads": 16440,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -173,8 +173,8 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-23",
-    "version": "1.0.80",
+    "time": "2026-12-26",
+    "version": "1.0.82",
     "official": true,
     "downloads": 5469,
     "compatibility": "failed"
@@ -348,7 +348,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 5981,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -384,7 +384,7 @@
     "version": "0.0.104",
     "official": true,
     "downloads": 5856,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -402,7 +402,7 @@
     "version": "1.0.79",
     "official": true,
     "downloads": 5908,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -1253,11 +1253,11 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-23",
-    "version": "1.0.88",
+    "time": "2026-12-26",
+    "version": "1.0.90",
     "official": true,
     "downloads": 5368,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-23",
-    "version": "1.0.74",
+    "time": "2026-12-26",
+    "version": "1.0.76",
     "official": true,
     "downloads": 6827,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1415,11 +1415,11 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-23",
-    "version": "0.1.85",
+    "time": "2026-12-26",
+    "version": "0.1.87",
     "official": true,
     "downloads": 5580,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
