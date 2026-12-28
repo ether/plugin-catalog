@@ -483,7 +483,7 @@
     "version": "0.0.141",
     "official": true,
     "downloads": 6321,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -515,8 +515,8 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-23",
-    "version": "0.0.181",
+    "time": "2026-12-26",
+    "version": "0.0.183",
     "official": true,
     "downloads": 17241,
     "compatibility": "compatible"
@@ -605,11 +605,11 @@
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-23",
-    "version": "11.0.48",
+    "time": "2026-12-26",
+    "version": "11.0.50",
     "official": true,
     "downloads": 15406,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-23",
-    "version": "1.1.91",
+    "time": "2026-12-26",
+    "version": "1.1.93",
     "official": true,
     "downloads": 5599,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-23",
-    "version": "0.0.98",
+    "time": "2026-12-26",
+    "version": "0.0.100",
     "official": true,
     "downloads": 6382,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -857,11 +857,11 @@
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-23",
-    "version": "0.0.97",
+    "time": "2026-12-26",
+    "version": "0.0.99",
     "official": true,
     "downloads": 6043,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -1455,7 +1455,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 6266,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1590,6 +1590,6 @@
     "version": "11.0.66",
     "official": true,
     "downloads": 6920,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
