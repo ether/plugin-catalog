@@ -501,7 +501,7 @@
     "version": "0.2.85",
     "official": true,
     "downloads": 5462,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -546,7 +546,7 @@
     "version": "0.4.139",
     "official": true,
     "downloads": 16969,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -677,11 +677,11 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-23",
-    "version": "0.1.43",
+    "time": "2026-12-26",
+    "version": "0.1.45",
     "official": true,
     "downloads": 7557,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-20",
-    "version": "0.2.90",
+    "time": "2026-12-26",
+    "version": "0.2.94",
     "official": true,
     "downloads": 5697,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -884,11 +884,11 @@
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-23",
-    "version": "12.0.60",
+    "time": "2026-12-26",
+    "version": "12.0.62",
     "official": true,
     "downloads": 25748,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -1158,7 +1158,7 @@
     "version": "0.0.79",
     "official": true,
     "downloads": 5657,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1352,11 +1352,11 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-23",
-    "version": "0.0.87",
+    "time": "2026-12-26",
+    "version": "0.0.89",
     "official": true,
     "downloads": 5566,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1473,7 +1473,7 @@
     "version": "0.0.92",
     "official": true,
     "downloads": 5657,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1581,7 +1581,7 @@
     "version": "0.0.146",
     "official": true,
     "downloads": 6427,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
