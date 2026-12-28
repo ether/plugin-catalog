@@ -1257,7 +1257,7 @@
     "version": "1.0.90",
     "official": true,
     "downloads": 5368,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-23",
-    "version": "0.0.91",
+    "time": "2026-12-26",
+    "version": "0.0.93",
     "official": true,
     "downloads": 6129,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1401,7 +1401,7 @@
     "version": "1.0.76",
     "official": true,
     "downloads": 6827,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1419,7 +1419,7 @@
     "version": "0.1.87",
     "official": true,
     "downloads": 5580,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1460,11 +1460,11 @@
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-23",
-    "version": "0.0.87",
+    "time": "2026-12-26",
+    "version": "0.0.89",
     "official": true,
     "downloads": 5658,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-23",
-    "version": "2.5.81",
+    "time": "2026-12-26",
+    "version": "2.5.83",
     "official": true,
     "downloads": 11877,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
