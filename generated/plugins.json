@@ -159,7 +159,7 @@
     "version": "1.0.79",
     "official": true,
     "downloads": 6048,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-22",
-    "version": "0.2.82",
+    "time": "2026-12-26",
+    "version": "0.2.85",
     "official": true,
     "downloads": 5462,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -542,11 +542,11 @@
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-22",
-    "version": "0.4.136",
+    "time": "2026-12-26",
+    "version": "0.4.139",
     "official": true,
     "downloads": 16969,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-23",
-    "version": "0.0.77",
+    "time": "2026-12-26",
+    "version": "0.0.79",
     "official": true,
     "downloads": 5657,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-23",
-    "version": "0.0.90",
+    "time": "2026-12-26",
+    "version": "0.0.92",
     "official": true,
     "downloads": 5657,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1527,7 +1527,7 @@
     "version": "1.0.78",
     "official": true,
     "downloads": 6541,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-23",
-    "version": "0.0.144",
+    "time": "2026-12-26",
+    "version": "0.0.146",
     "official": true,
     "downloads": 6427,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
