@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-23",
-    "version": "11.0.67",
+    "time": "2026-12-26",
+    "version": "11.0.69",
     "official": true,
     "downloads": 6833,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-23",
-    "version": "0.0.91",
+    "time": "2026-12-26",
+    "version": "0.0.93",
     "official": true,
     "downloads": 5722,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -636,7 +636,7 @@
     "version": "0.2.164",
     "official": true,
     "downloads": 19906,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -933,7 +933,7 @@
     "version": "12.0.50",
     "official": true,
     "downloads": 6734,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-22",
-    "version": "11.0.51",
+    "time": "2026-12-26",
+    "version": "11.0.54",
     "official": true,
     "downloads": 5486,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1221,7 +1221,7 @@
     "version": "0.0.105",
     "official": true,
     "downloads": 6240,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
