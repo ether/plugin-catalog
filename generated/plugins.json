@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-23",
-    "version": "0.2.162",
+    "time": "2026-12-26",
+    "version": "0.2.164",
     "official": true,
     "downloads": 19906,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -681,7 +681,7 @@
     "version": "0.1.45",
     "official": true,
     "downloads": 7557,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -753,7 +753,7 @@
     "version": "0.2.94",
     "official": true,
     "downloads": 5697,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -888,7 +888,7 @@
     "version": "12.0.62",
     "official": true,
     "downloads": 25748,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-23",
-    "version": "12.0.48",
+    "time": "2026-12-26",
+    "version": "12.0.50",
     "official": true,
     "downloads": 6734,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1217,11 +1217,11 @@
   "ep_public_view": {
     "name": "ep_public_view",
     "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
-    "time": "2026-12-23",
-    "version": "0.0.103",
+    "time": "2026-12-26",
+    "version": "0.0.105",
     "official": true,
     "downloads": 6240,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1356,7 +1356,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 5566,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
