@@ -609,7 +609,7 @@
     "version": "11.0.50",
     "official": true,
     "downloads": 15406,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -654,7 +654,7 @@
     "version": "1.1.93",
     "official": true,
     "downloads": 5599,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -780,7 +780,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 6382,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -861,7 +861,7 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 6043,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-23",
-    "version": "0.0.89",
+    "time": "2026-12-26",
+    "version": "0.0.91",
     "official": true,
     "downloads": 5548,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
