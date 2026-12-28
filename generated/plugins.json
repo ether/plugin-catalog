@@ -60,7 +60,7 @@
     "version": "11.0.86",
     "official": true,
     "downloads": 22496,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -69,7 +69,7 @@
     "version": "0.0.98",
     "official": true,
     "downloads": 5596,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-23",
-    "version": "1.0.77",
+    "time": "2026-12-26",
+    "version": "1.0.79",
     "official": true,
     "downloads": 6048,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -195,7 +195,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 5728,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -263,8 +263,8 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-23",
-    "version": "3.1.91",
+    "time": "2026-12-26",
+    "version": "3.1.93",
     "official": true,
     "downloads": 12325,
     "compatibility": "compatible"
@@ -303,7 +303,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 5805,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -411,7 +411,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 5951,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -456,7 +456,7 @@
     "version": "1.0.85",
     "official": true,
     "downloads": 6524,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -852,7 +852,7 @@
     "version": "0.1.97",
     "official": true,
     "downloads": 5998,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -960,7 +960,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 5458,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -987,7 +987,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 8879,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1023,7 +1023,7 @@
     "version": "0.1.92",
     "official": true,
     "downloads": 5805,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1262,8 +1262,8 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-23",
-    "version": "0.0.79",
+    "time": "2026-12-26",
+    "version": "0.0.81",
     "official": true,
     "downloads": 5353,
     "compatibility": "compatible"
@@ -1428,7 +1428,7 @@
     "version": "0.3.121",
     "official": true,
     "downloads": 16422,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1523,11 +1523,11 @@
   "ep_user_displayname": {
     "name": "ep_user_displayname",
     "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
-    "time": "2026-12-20",
-    "version": "1.0.74",
+    "time": "2026-12-26",
+    "version": "1.0.78",
     "official": true,
     "downloads": 6541,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_vim": {
     "name": "ep_vim",
