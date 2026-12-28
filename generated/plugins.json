@@ -240,7 +240,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 5924,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -479,11 +479,11 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-23",
-    "version": "0.0.139",
+    "time": "2026-12-26",
+    "version": "0.0.141",
     "official": true,
     "downloads": 6321,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -1284,7 +1284,7 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 5721,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1392,7 +1392,7 @@
     "version": "0.0.144",
     "official": true,
     "downloads": 16622,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1451,11 +1451,11 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-23",
-    "version": "0.0.93",
+    "time": "2026-12-26",
+    "version": "0.0.95",
     "official": true,
     "downloads": 6266,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-23",
-    "version": "11.0.62",
+    "time": "2026-12-26",
+    "version": "11.0.66",
     "official": true,
     "downloads": 6920,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
