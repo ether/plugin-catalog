@@ -465,7 +465,7 @@
     "version": "11.0.61",
     "official": true,
     "downloads": 7191,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -537,7 +537,7 @@
     "version": "0.5.134",
     "official": true,
     "downloads": 8142,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -582,7 +582,7 @@
     "version": "11.0.55",
     "official": true,
     "downloads": 6124,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -618,7 +618,7 @@
     "version": "1.1.90",
     "official": true,
     "downloads": 6303,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-23",
-    "version": "0.0.98",
+    "time": "2026-12-26",
+    "version": "0.0.100",
     "official": true,
     "downloads": 6025,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -1172,11 +1172,11 @@
   "ep_print": {
     "name": "ep_print",
     "description": "Support for printing, works cross browser, supports page breaks",
-    "time": "2026-12-23",
-    "version": "11.0.51",
+    "time": "2026-12-26",
+    "version": "11.0.53",
     "official": true,
     "downloads": 5961,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1207,12 +1207,12 @@
   },
   "ep_prompt_for_name": {
     "name": "ep_prompt_for_name",
-    "description": "Prompt an author for their name 5 seconds after they type",
-    "time": "2026-12-23",
-    "version": "1.0.92",
+    "description": "Ask users without a name for one when the pad opens",
+    "time": "2026-12-24",
+    "version": "1.0.94",
     "official": true,
     "downloads": 9225,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_public_view": {
     "name": "ep_public_view",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-23",
-    "version": "0.4.33",
+    "time": "2026-12-26",
+    "version": "0.4.35",
     "official": true,
     "downloads": 16710,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-23",
-    "version": "11.0.60",
+    "time": "2026-12-26",
+    "version": "11.0.62",
     "official": true,
     "downloads": 5901,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
