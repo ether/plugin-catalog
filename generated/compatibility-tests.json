@@ -1651,8 +1651,8 @@
   },
   {
     "plugin": "ep_offline_edit",
-    "pluginVersion": "0.0.99",
-    "testedAt": "2026-12-28T11:51:10.192Z",
+    "pluginVersion": "0.0.104",
+    "testedAt": "2026-12-29T02:47:32.852Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2506,8 +2506,8 @@
   },
   {
     "plugin": "ep_timesliderdiff",
-    "pluginVersion": "0.0.96",
-    "testedAt": "2026-12-28T12:01:48.951Z",
+    "pluginVersion": "0.0.97",
+    "testedAt": "2026-12-29T02:47:21.663Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

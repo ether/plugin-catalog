@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-26",
-    "version": "0.0.95",
+    "time": "2026-12-27",
+    "version": "0.0.96",
     "official": true,
     "downloads": 6175,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-26",
-    "version": "0.2.85",
+    "time": "2026-12-27",
+    "version": "0.2.86",
     "official": true,
     "downloads": 5670,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -578,11 +578,11 @@
   "ep_git_commit_saved_revision": {
     "name": "ep_git_commit_saved_revision",
     "description": "Hooks on Saved Revision calls, designed to git commit a pad text when a user clicks Saved Revision Star",
-    "time": "2026-12-26",
-    "version": "11.0.55",
+    "time": "2026-12-27",
+    "version": "11.0.56",
     "official": true,
     "downloads": 6380,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -677,11 +677,11 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-26",
-    "version": "0.1.45",
+    "time": "2026-12-27",
+    "version": "0.1.46",
     "official": true,
     "downloads": 7818,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -996,7 +996,7 @@
     "version": "0.0.104",
     "official": true,
     "downloads": 5990,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1055,11 +1055,11 @@
   "ep_padlist2": {
     "name": "ep_padlist2",
     "description": "Etherpad plugin to display a list of pads.",
-    "time": "2026-12-20",
-    "version": "2.1.113",
+    "time": "2026-12-27",
+    "version": "2.1.118",
     "official": true,
     "downloads": 6336,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1509,7 +1509,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6136,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
