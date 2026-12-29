@@ -65,11 +65,11 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-26",
-    "version": "0.0.98",
+    "time": "2026-12-27",
+    "version": "0.0.99",
     "official": true,
     "downloads": 5803,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -177,7 +177,7 @@
     "version": "1.0.83",
     "official": true,
     "downloads": 5747,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-26",
-    "version": "0.0.86",
+    "time": "2026-12-27",
+    "version": "0.0.87",
     "official": true,
     "downloads": 6025,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-26",
-    "version": "0.0.93",
+    "time": "2026-12-27",
+    "version": "0.0.94",
     "official": true,
     "downloads": 5843,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-26",
-    "version": "11.0.61",
+    "time": "2026-12-27",
+    "version": "11.0.62",
     "official": true,
     "downloads": 7252,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -618,7 +618,7 @@
     "version": "1.1.91",
     "official": true,
     "downloads": 6555,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -857,11 +857,11 @@
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-26",
-    "version": "0.0.99",
+    "time": "2026-12-27",
+    "version": "0.0.100",
     "official": true,
     "downloads": 6321,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -902,11 +902,11 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-26",
-    "version": "2.0.84",
+    "time": "2026-12-27",
+    "version": "2.0.85",
     "official": true,
     "downloads": 6777,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -960,7 +960,7 @@
     "version": "0.0.86",
     "official": true,
     "downloads": 5813,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1131,7 +1131,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 5675,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1149,7 +1149,7 @@
     "version": "0.1.92",
     "official": true,
     "downloads": 10349,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1230,7 +1230,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 6701,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1280,11 +1280,11 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-26",
-    "version": "11.0.59",
+    "time": "2026-12-27",
+    "version": "11.0.60",
     "official": true,
     "downloads": 5964,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1329,7 +1329,7 @@
     "version": "0.7.51",
     "official": true,
     "downloads": 19625,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-26",
-    "version": "0.0.93",
+    "time": "2026-12-27",
+    "version": "0.0.94",
     "official": true,
     "downloads": 6193,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1451,11 +1451,11 @@
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-26",
-    "version": "0.0.95",
+    "time": "2026-12-27",
+    "version": "0.0.96",
     "official": true,
     "downloads": 6357,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-26",
-    "version": "11.0.66",
+    "time": "2026-12-27",
+    "version": "11.0.67",
     "official": true,
     "downloads": 7033,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
