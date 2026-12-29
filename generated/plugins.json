@@ -56,11 +56,11 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-26",
-    "version": "11.0.86",
+    "time": "2026-12-27",
+    "version": "11.0.87",
     "official": true,
     "downloads": 22918,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -69,7 +69,7 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 5803,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -236,11 +236,11 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-26",
-    "version": "0.0.94",
+    "time": "2026-12-27",
+    "version": "0.0.95",
     "official": true,
     "downloads": 6120,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -303,7 +303,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 6025,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -375,7 +375,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 5843,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -465,7 +465,7 @@
     "version": "11.0.62",
     "official": true,
     "downloads": 7252,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-26",
-    "version": "0.0.100",
+    "time": "2026-12-27",
+    "version": "0.0.101",
     "official": true,
     "downloads": 6582,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -861,7 +861,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 6321,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -906,7 +906,7 @@
     "version": "2.0.85",
     "official": true,
     "downloads": 6777,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1284,7 +1284,7 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 5964,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1383,7 +1383,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 6193,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1455,7 +1455,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 6357,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1590,6 +1590,6 @@
     "version": "11.0.67",
     "official": true,
     "downloads": 7033,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
