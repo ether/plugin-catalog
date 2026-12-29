@@ -380,11 +380,11 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-26",
-    "version": "0.0.104",
+    "time": "2026-12-27",
+    "version": "0.0.105",
     "official": true,
     "downloads": 5988,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -398,11 +398,11 @@
   "ep_disable_imports": {
     "name": "ep_disable_imports",
     "description": "Etherpad plugin to selectively or completely disable imports.",
-    "time": "2026-12-26",
-    "version": "1.0.79",
+    "time": "2026-12-27",
+    "version": "1.0.80",
     "official": true,
     "downloads": 5921,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -456,7 +456,7 @@
     "version": "1.0.86",
     "official": true,
     "downloads": 6729,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -933,7 +933,7 @@
     "version": "12.0.51",
     "official": true,
     "downloads": 6980,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1352,11 +1352,11 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-26",
-    "version": "0.0.89",
+    "time": "2026-12-27",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5804,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1401,7 +1401,7 @@
     "version": "1.0.77",
     "official": true,
     "downloads": 6851,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1415,8 +1415,8 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-26",
-    "version": "0.1.87",
+    "time": "2026-12-27",
+    "version": "0.1.88",
     "official": true,
     "downloads": 5940,
     "compatibility": "compatible"
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-26",
-    "version": "2.5.83",
+    "time": "2026-12-27",
+    "version": "2.5.84",
     "official": true,
     "downloads": 11727,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
