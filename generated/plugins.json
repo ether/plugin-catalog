@@ -60,7 +60,7 @@
     "version": "11.0.87",
     "official": true,
     "downloads": 22918,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -240,7 +240,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 6120,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -780,7 +780,7 @@
     "version": "0.0.101",
     "official": true,
     "downloads": 6582,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
