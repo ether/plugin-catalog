@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-26",
-    "version": "11.0.59",
+    "time": "2026-12-27",
+    "version": "11.0.60",
     "official": true,
     "downloads": 6618,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -263,8 +263,8 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-26",
-    "version": "3.1.93",
+    "time": "2026-12-27",
+    "version": "3.1.94",
     "official": true,
     "downloads": 12682,
     "compatibility": "compatible"
@@ -344,11 +344,11 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-26",
-    "version": "0.0.100",
+    "time": "2026-12-27",
+    "version": "0.0.101",
     "official": true,
     "downloads": 6274,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -407,11 +407,11 @@
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
     "description": "Disable The reset authorship colours button",
-    "time": "2026-12-26",
-    "version": "0.0.93",
+    "time": "2026-12-27",
+    "version": "0.0.94",
     "official": true,
     "downloads": 6182,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -542,11 +542,11 @@
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-26",
-    "version": "0.4.139",
+    "time": "2026-12-27",
+    "version": "0.4.140",
     "official": true,
     "downloads": 17534,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-26",
-    "version": "11.0.56",
+    "time": "2026-12-27",
+    "version": "11.0.57",
     "official": true,
     "downloads": 6815,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-26",
-    "version": "0.2.94",
+    "time": "2026-12-27",
+    "version": "0.2.95",
     "official": true,
     "downloads": 5841,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-26",
-    "version": "0.0.91",
+    "time": "2026-12-27",
+    "version": "0.0.92",
     "official": true,
     "downloads": 5764,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1262,11 +1262,11 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-26",
-    "version": "0.0.81",
+    "time": "2026-12-27",
+    "version": "0.0.82",
     "official": true,
     "downloads": 5596,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1388,11 +1388,11 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-26",
-    "version": "0.0.144",
+    "time": "2026-12-27",
+    "version": "0.0.145",
     "official": true,
     "downloads": 16923,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-26",
-    "version": "0.3.121",
+    "time": "2026-12-27",
+    "version": "0.3.122",
     "official": true,
     "downloads": 17031,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-26",
-    "version": "0.0.92",
+    "time": "2026-12-27",
+    "version": "0.0.93",
     "official": true,
     "downloads": 5945,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-26",
-    "version": "0.0.146",
+    "time": "2026-12-27",
+    "version": "0.0.147",
     "official": true,
     "downloads": 6520,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
