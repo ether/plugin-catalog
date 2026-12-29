@@ -330,7 +330,7 @@
     "version": "11.0.70",
     "official": true,
     "downloads": 6986,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-26",
-    "version": "1.0.85",
+    "time": "2026-12-27",
+    "version": "1.0.86",
     "official": true,
     "downloads": 6729,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -884,8 +884,8 @@
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-26",
-    "version": "12.0.62",
+    "time": "2026-12-27",
+    "version": "12.0.63",
     "official": true,
     "downloads": 26194,
     "compatibility": "compatible"
@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-26",
-    "version": "12.0.50",
+    "time": "2026-12-27",
+    "version": "12.0.51",
     "official": true,
     "downloads": 6980,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -987,7 +987,7 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 9420,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1221,7 +1221,7 @@
     "version": "0.0.106",
     "official": true,
     "downloads": 6542,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1239,7 +1239,7 @@
     "version": "0.1.46",
     "official": true,
     "downloads": 6466,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-26",
-    "version": "1.0.76",
+    "time": "2026-12-27",
+    "version": "1.0.77",
     "official": true,
     "downloads": 6851,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
