@@ -886,8 +886,8 @@
   },
   {
     "plugin": "ep_font_family",
-    "pluginVersion": "0.5.134",
-    "testedAt": "2026-12-28T11:41:10.122Z",
+    "pluginVersion": "0.5.135",
+    "testedAt": "2026-12-29T03:40:16.070Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1051,8 +1051,8 @@
   },
   {
     "plugin": "ep_headings2",
-    "pluginVersion": "0.2.164",
-    "testedAt": "2026-12-28T11:43:53.741Z",
+    "pluginVersion": "0.2.165",
+    "testedAt": "2026-12-29T03:40:17.879Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1666,8 +1666,8 @@
   },
   {
     "plugin": "ep_openid_connect",
-    "pluginVersion": "3.0.80",
-    "testedAt": "2026-12-28T11:51:08.974Z",
+    "pluginVersion": "3.0.85",
+    "testedAt": "2026-12-29T03:40:12.303Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2086,8 +2086,8 @@
   },
   {
     "plugin": "ep_rewrite_share_paths",
-    "pluginVersion": "1.0.90",
-    "testedAt": "2026-12-28T11:56:38.959Z",
+    "pluginVersion": "1.0.91",
+    "testedAt": "2026-12-29T03:39:26.175Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

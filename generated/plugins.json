@@ -537,7 +537,7 @@
     "version": "0.5.135",
     "official": true,
     "downloads": 8259,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -605,11 +605,11 @@
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-26",
-    "version": "11.0.50",
+    "time": "2026-12-27",
+    "version": "11.0.51",
     "official": true,
     "downloads": 16041,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -636,7 +636,7 @@
     "version": "0.2.165",
     "official": true,
     "downloads": 20319,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1005,7 +1005,7 @@
     "version": "3.0.85",
     "official": true,
     "downloads": 13041,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
     "name": "ep_openid_connect_group_authorization",
@@ -1257,7 +1257,7 @@
     "version": "1.0.91",
     "official": true,
     "downloads": 5598,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-26",
-    "version": "0.4.35",
+    "time": "2026-12-27",
+    "version": "0.4.36",
     "official": true,
     "downloads": 17279,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1460,11 +1460,11 @@
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-26",
-    "version": "0.0.89",
+    "time": "2026-12-27",
+    "version": "0.0.90",
     "official": true,
     "downloads": 5735,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
