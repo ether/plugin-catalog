@@ -631,8 +631,8 @@
   },
   {
     "plugin": "ep_disable_error_messages",
-    "pluginVersion": "0.0.104",
-    "testedAt": "2026-12-28T11:37:50.800Z",
+    "pluginVersion": "0.0.105",
+    "testedAt": "2026-12-29T03:35:53.781Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -661,8 +661,8 @@
   },
   {
     "plugin": "ep_disable_imports",
-    "pluginVersion": "1.0.79",
-    "testedAt": "2026-12-28T11:39:43.717Z",
+    "pluginVersion": "1.0.80",
+    "testedAt": "2026-12-29T03:35:24.955Z",
     "success": false,
     "status": "failed",
     "node": "24.24.0",
@@ -2251,8 +2251,8 @@
   },
   {
     "plugin": "ep_show_whitespace",
-    "pluginVersion": "0.0.89",
-    "testedAt": "2026-12-28T11:58:10.440Z",
+    "pluginVersion": "0.0.90",
+    "testedAt": "2026-12-29T03:35:11.108Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2611,8 +2611,8 @@
   },
   {
     "plugin": "ep_webrtc",
-    "pluginVersion": "2.5.83",
-    "testedAt": "2026-12-28T12:02:53.307Z",
+    "pluginVersion": "2.5.84",
+    "testedAt": "2026-12-29T03:35:36.349Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
