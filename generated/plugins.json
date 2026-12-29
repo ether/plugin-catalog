@@ -515,8 +515,8 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-26",
-    "version": "0.0.183",
+    "time": "2026-12-27",
+    "version": "0.0.184",
     "official": true,
     "downloads": 17273,
     "compatibility": "compatible"
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-26",
-    "version": "1.1.93",
+    "time": "2026-12-27",
+    "version": "1.1.94",
     "official": true,
     "downloads": 5837,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-26",
-    "version": "0.0.100",
+    "time": "2026-12-27",
+    "version": "0.0.101",
     "official": true,
     "downloads": 6234,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
