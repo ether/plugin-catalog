@@ -1081,8 +1081,8 @@
   },
   {
     "plugin": "ep_help_bubbles",
-    "pluginVersion": "1.1.93",
-    "testedAt": "2026-12-28T11:43:53.519Z",
+    "pluginVersion": "1.1.94",
+    "testedAt": "2026-12-29T03:21:45.357Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1111,8 +1111,8 @@
   },
   {
     "plugin": "ep_hide_referrer",
-    "pluginVersion": "0.0.100",
-    "testedAt": "2026-12-28T11:44:33.816Z",
+    "pluginVersion": "0.0.101",
+    "testedAt": "2026-12-29T03:22:23.125Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

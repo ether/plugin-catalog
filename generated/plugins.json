@@ -326,11 +326,11 @@
   "ep_desktop_notifications": {
     "name": "ep_desktop_notifications",
     "description": "Receive chat desktop notifications",
-    "time": "2026-12-26",
-    "version": "11.0.69",
+    "time": "2026-12-27",
+    "version": "11.0.70",
     "official": true,
     "downloads": 6986,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -654,7 +654,7 @@
     "version": "1.1.94",
     "official": true,
     "downloads": 5837,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -672,7 +672,7 @@
     "version": "0.0.101",
     "official": true,
     "downloads": 6234,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -983,11 +983,11 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-26",
-    "version": "11.0.58",
+    "time": "2026-12-27",
+    "version": "11.0.59",
     "official": true,
     "downloads": 9420,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1217,11 +1217,11 @@
   "ep_public_view": {
     "name": "ep_public_view",
     "description": "USE THIS PLUGIN WITH CAUTION.  This plugin will help make content indexable by evil search engines and the hordes of social networks waiting to suckle on the bussum of your content.  This plugin Allows search engines to get pad text contents, use with rob",
-    "time": "2026-12-26",
-    "version": "0.0.105",
+    "time": "2026-12-27",
+    "version": "0.0.106",
     "official": true,
     "downloads": 6542,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
@@ -1235,11 +1235,11 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-26",
-    "version": "0.1.45",
+    "time": "2026-12-27",
+    "version": "0.1.46",
     "official": true,
     "downloads": 6466,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
