@@ -241,8 +241,8 @@
   },
   {
     "plugin": "ep_bounded_timeslider_api",
-    "pluginVersion": "0.1.0",
-    "testedAt": "2026-12-28T11:33:41.184Z",
+    "pluginVersion": "0.1.1",
+    "testedAt": "2026-12-30T03:41:49.096Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -301,8 +301,8 @@
   },
   {
     "plugin": "ep_clear_authorship_no_prompt",
-    "pluginVersion": "0.0.96",
-    "testedAt": "2026-12-29T02:51:16.312Z",
+    "pluginVersion": "0.0.97",
+    "testedAt": "2026-12-30T03:41:54.926Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1651,8 +1651,8 @@
   },
   {
     "plugin": "ep_offline_edit",
-    "pluginVersion": "0.0.104",
-    "testedAt": "2026-12-29T02:47:32.852Z",
+    "pluginVersion": "0.0.105",
+    "testedAt": "2026-12-30T03:42:11.944Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2431,8 +2431,8 @@
   },
   {
     "plugin": "ep_test_line_attrib",
-    "pluginVersion": "0.0.90",
-    "testedAt": "2026-12-29T03:44:01.347Z",
+    "pluginVersion": "0.0.91",
+    "testedAt": "2026-12-30T03:41:55.789Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

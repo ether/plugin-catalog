@@ -56,11 +56,11 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-27",
-    "version": "11.0.87",
+    "time": "2026-12-28",
+    "version": "11.0.88",
     "official": true,
     "downloads": 23363,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-27",
-    "version": "11.0.60",
+    "time": "2026-12-28",
+    "version": "11.0.61",
     "official": true,
     "downloads": 6860,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -150,7 +150,7 @@
     "version": "0.1.1",
     "official": false,
     "downloads": 322,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_button_link": {
     "name": "ep_button_link",
@@ -186,7 +186,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6440,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -281,11 +281,11 @@
   "ep_data_tables": {
     "name": "ep_data_tables",
     "description": "Accessible, collaborative data tables for Etherpad with rich inline formatting and timeslider support.",
-    "time": "2026-07-22",
-    "version": "0.1.0",
+    "time": "2026-12-28",
+    "version": "0.1.1",
     "official": false,
     "downloads": 1023,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_default_colors_off": {
     "name": "ep_default_colors_off",
@@ -996,7 +996,7 @@
     "version": "0.0.105",
     "official": true,
     "downloads": 6219,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1154,11 +1154,11 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-26",
-    "version": "0.0.79",
+    "time": "2026-12-28",
+    "version": "0.0.81",
     "official": true,
     "downloads": 5920,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1464,7 +1464,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 6044,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
