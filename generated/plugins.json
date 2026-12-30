@@ -654,7 +654,7 @@
     "version": "1.1.95",
     "official": true,
     "downloads": 6086,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-27",
-    "version": "1.0.77",
+    "time": "2026-12-28",
+    "version": "1.0.78",
     "official": true,
     "downloads": 7085,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1415,11 +1415,11 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-27",
-    "version": "0.1.88",
+    "time": "2026-12-28",
+    "version": "0.1.89",
     "official": true,
     "downloads": 6200,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1442,20 +1442,20 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-27",
-    "version": "0.4.36",
+    "time": "2026-12-28",
+    "version": "0.4.37",
     "official": true,
     "downloads": 17909,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-27",
-    "version": "0.0.96",
+    "time": "2026-12-28",
+    "version": "0.0.97",
     "official": true,
     "downloads": 6586,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-27",
-    "version": "11.0.63",
+    "time": "2026-12-28",
+    "version": "11.0.64",
     "official": true,
     "downloads": 6494,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
