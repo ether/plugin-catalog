@@ -316,8 +316,8 @@
   },
   {
     "plugin": "ep_clear_formatting",
-    "pluginVersion": "0.0.91",
-    "testedAt": "2026-12-28T11:34:35.121Z",
+    "pluginVersion": "0.0.93",
+    "testedAt": "2026-12-30T03:54:26.467Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -496,8 +496,8 @@
   },
   {
     "plugin": "ep_define",
-    "pluginVersion": "0.0.87",
-    "testedAt": "2026-12-29T03:07:55.751Z",
+    "pluginVersion": "0.0.88",
+    "testedAt": "2026-12-30T03:54:08.276Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1021,8 +1021,8 @@
   },
   {
     "plugin": "ep_headerauth",
-    "pluginVersion": "1.1.91",
-    "testedAt": "2026-12-29T03:03:55.722Z",
+    "pluginVersion": "1.1.92",
+    "testedAt": "2026-12-30T04:02:45.957Z",
     "success": false,
     "status": "failed",
     "node": "24.24.0",
