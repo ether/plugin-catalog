@@ -436,8 +436,8 @@
   },
   {
     "plugin": "ep_cursortrace",
-    "pluginVersion": "3.1.94",
-    "testedAt": "2026-12-29T02:38:19.757Z",
+    "pluginVersion": "3.1.95",
+    "testedAt": "2026-12-30T03:24:58.371Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2641,8 +2641,8 @@
   },
   {
     "plugin": "ep_who_did_what",
-    "pluginVersion": "11.0.67",
-    "testedAt": "2026-12-29T03:08:08.707Z",
+    "pluginVersion": "11.0.69",
+    "testedAt": "2026-12-30T03:24:37.554Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
