@@ -236,11 +236,11 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-27",
-    "version": "0.0.95",
+    "time": "2026-12-28",
+    "version": "0.0.96",
     "official": true,
     "downloads": 6450,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-27",
-    "version": "0.5.135",
+    "time": "2026-12-28",
+    "version": "0.5.136",
     "official": true,
     "downloads": 8314,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -636,7 +636,7 @@
     "version": "0.2.166",
     "official": true,
     "downloads": 20740,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -1329,7 +1329,7 @@
     "version": "0.7.52",
     "official": true,
     "downloads": 20468,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1428,7 +1428,7 @@
     "version": "0.3.123",
     "official": true,
     "downloads": 17633,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-27",
-    "version": "2.5.84",
+    "time": "2026-12-28",
+    "version": "2.5.85",
     "official": true,
     "downloads": 11822,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
