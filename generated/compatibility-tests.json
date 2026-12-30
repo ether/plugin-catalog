@@ -286,8 +286,8 @@
   },
   {
     "plugin": "ep_chat_log_join_leave",
-    "pluginVersion": "1.0.83",
-    "testedAt": "2026-12-29T02:55:41.857Z",
+    "pluginVersion": "1.0.84",
+    "testedAt": "2026-12-30T02:47:21.914Z",
     "success": false,
     "status": "failed",
     "node": "24.24.0",
@@ -796,8 +796,8 @@
   },
   {
     "plugin": "ep_embedmedia",
-    "pluginVersion": "0.0.141",
-    "testedAt": "2026-12-28T11:40:52.784Z",
+    "pluginVersion": "0.0.143",
+    "testedAt": "2026-12-30T02:47:53.813Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1291,8 +1291,8 @@
   },
   {
     "plugin": "ep_invite_via_email",
-    "pluginVersion": "0.0.101",
-    "testedAt": "2026-12-29T03:12:33.211Z",
+    "pluginVersion": "0.0.102",
+    "testedAt": "2026-12-30T02:47:50.586Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

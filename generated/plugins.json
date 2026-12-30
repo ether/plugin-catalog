@@ -177,7 +177,7 @@
     "version": "1.0.84",
     "official": true,
     "downloads": 5990,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -483,7 +483,7 @@
     "version": "0.0.143",
     "official": true,
     "downloads": 6765,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -632,11 +632,11 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-27",
-    "version": "0.2.165",
+    "time": "2026-12-28",
+    "version": "0.2.166",
     "official": true,
     "downloads": 20740,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -780,7 +780,7 @@
     "version": "0.0.102",
     "official": true,
     "downloads": 6936,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1325,11 +1325,11 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-27",
-    "version": "0.7.51",
+    "time": "2026-12-28",
+    "version": "0.7.52",
     "official": true,
     "downloads": 20468,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-27",
-    "version": "0.3.122",
+    "time": "2026-12-28",
+    "version": "0.3.123",
     "official": true,
     "downloads": 17633,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
