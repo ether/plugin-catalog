@@ -69,7 +69,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 6140,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -159,7 +159,7 @@
     "version": "1.0.81",
     "official": true,
     "downloads": 6530,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-27",
-    "version": "0.2.86",
+    "time": "2026-12-28",
+    "version": "0.2.87",
     "official": true,
     "downloads": 5887,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -1019,11 +1019,11 @@
   "ep_pad_activity_nofication_in_title": {
     "name": "ep_pad_activity_nofication_in_title",
     "description": "* in pad title when an edit event has happened that you might not have seen",
-    "time": "2026-12-26",
-    "version": "0.1.92",
+    "time": "2026-12-28",
+    "version": "0.1.94",
     "official": true,
     "downloads": 6185,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1131,7 +1131,7 @@
     "version": "0.0.88",
     "official": true,
     "downloads": 5930,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
