@@ -173,11 +173,11 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-27",
-    "version": "1.0.83",
+    "time": "2026-12-28",
+    "version": "1.0.84",
     "official": true,
     "downloads": 5990,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -375,7 +375,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 6060,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -479,11 +479,11 @@
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-26",
-    "version": "0.0.141",
+    "time": "2026-12-28",
+    "version": "0.0.143",
     "official": true,
     "downloads": 6765,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -726,7 +726,7 @@
     "version": "1.1.6",
     "official": false,
     "downloads": 752,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_images_extended_v2": {
     "name": "ep_images_extended_v2",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-27",
-    "version": "0.0.101",
+    "time": "2026-12-28",
+    "version": "0.0.102",
     "official": true,
     "downloads": 6936,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -848,8 +848,8 @@
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-26",
-    "version": "0.1.97",
+    "time": "2026-12-28",
+    "version": "0.1.99",
     "official": true,
     "downloads": 6326,
     "compatibility": "compatible"
@@ -861,7 +861,7 @@
     "version": "0.0.101",
     "official": true,
     "downloads": 6446,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -906,7 +906,7 @@
     "version": "2.0.86",
     "official": true,
     "downloads": 7036,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -960,7 +960,7 @@
     "version": "0.0.87",
     "official": true,
     "downloads": 6019,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1032,7 +1032,7 @@
     "version": "11.0.56",
     "official": true,
     "downloads": 5960,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1059,7 +1059,7 @@
     "version": "2.1.119",
     "official": true,
     "downloads": 6617,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1149,7 +1149,7 @@
     "version": "0.1.93",
     "official": true,
     "downloads": 10577,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1176,7 +1176,7 @@
     "version": "11.0.55",
     "official": true,
     "downloads": 6453,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
@@ -1194,7 +1194,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 6072,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1230,7 +1230,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 7063,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1266,7 +1266,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 5815,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1383,7 +1383,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 6434,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1527,7 +1527,7 @@
     "version": "1.0.80",
     "official": true,
     "downloads": 6919,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
