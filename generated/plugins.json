@@ -60,7 +60,7 @@
     "version": "11.0.88",
     "official": true,
     "downloads": 23363,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -96,7 +96,7 @@
     "version": "11.0.61",
     "official": true,
     "downloads": 6860,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -285,7 +285,7 @@
     "version": "0.1.1",
     "official": false,
     "downloads": 1023,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_default_colors_off": {
     "name": "ep_default_colors_off",
@@ -515,11 +515,11 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-27",
-    "version": "0.0.184",
+    "time": "2026-12-28",
+    "version": "0.0.185",
     "official": true,
     "downloads": 17998,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-27",
-    "version": "11.0.57",
+    "time": "2026-12-28",
+    "version": "11.0.58",
     "official": true,
     "downloads": 7068,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -677,11 +677,11 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-27",
-    "version": "0.1.46",
+    "time": "2026-12-28",
+    "version": "0.1.47",
     "official": true,
     "downloads": 7201,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -1158,7 +1158,7 @@
     "version": "0.0.81",
     "official": true,
     "downloads": 5920,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
