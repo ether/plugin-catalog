@@ -146,11 +146,11 @@
   "ep_bounded_timeslider_api": {
     "name": "ep_bounded_timeslider_api",
     "description": "Authenticated Etherpad revision analysis and attributed snapshots for assessment workflows.",
-    "time": "2026-07-22",
-    "version": "0.1.0",
+    "time": "2026-12-28",
+    "version": "0.1.1",
     "official": false,
     "downloads": 322,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_button_link": {
     "name": "ep_button_link",
@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-27",
-    "version": "0.0.96",
+    "time": "2026-12-28",
+    "version": "0.0.97",
     "official": true,
     "downloads": 6440,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-27",
-    "version": "0.0.104",
+    "time": "2026-12-28",
+    "version": "0.0.105",
     "official": true,
     "downloads": 6219,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1401,7 +1401,7 @@
     "version": "1.0.78",
     "official": true,
     "downloads": 7085,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1419,7 +1419,7 @@
     "version": "0.1.89",
     "official": true,
     "downloads": 6200,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1446,7 +1446,7 @@
     "version": "0.4.37",
     "official": true,
     "downloads": 17909,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1455,16 +1455,16 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6586,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-27",
-    "version": "0.0.90",
+    "time": "2026-12-28",
+    "version": "0.0.91",
     "official": true,
     "downloads": 6044,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1491,7 +1491,7 @@
     "version": "11.0.64",
     "official": true,
     "downloads": 6494,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
