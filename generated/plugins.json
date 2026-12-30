@@ -546,7 +546,7 @@
     "version": "0.4.141",
     "official": true,
     "downloads": 17986,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -650,11 +650,11 @@
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-27",
-    "version": "1.1.94",
+    "time": "2026-12-28",
+    "version": "1.1.95",
     "official": true,
     "downloads": 6086,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1581,7 +1581,7 @@
     "version": "0.0.148",
     "official": true,
     "downloads": 6758,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
