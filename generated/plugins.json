@@ -330,7 +330,7 @@
     "version": "11.0.71",
     "official": true,
     "downloads": 7241,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dg_auth": {
     "name": "ep_dg_auth",
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-27",
-    "version": "0.0.93",
+    "time": "2026-12-28",
+    "version": "0.0.94",
     "official": true,
     "downloads": 6146,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
@@ -1509,7 +1509,7 @@
     "version": "0.0.98",
     "official": true,
     "downloads": 6465,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
