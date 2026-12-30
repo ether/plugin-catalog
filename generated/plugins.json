@@ -191,11 +191,11 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-26",
-    "version": "0.0.91",
+    "time": "2026-12-28",
+    "version": "0.0.93",
     "official": true,
     "downloads": 6255,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -299,11 +299,11 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-27",
-    "version": "0.0.87",
+    "time": "2026-12-28",
+    "version": "0.0.88",
     "official": true,
     "downloads": 6293,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -519,7 +519,7 @@
     "version": "0.0.185",
     "official": true,
     "downloads": 17998,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -614,11 +614,11 @@
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-27",
-    "version": "1.1.91",
+    "time": "2026-12-28",
+    "version": "1.1.92",
     "official": true,
     "downloads": 6825,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_heading_plugin": {
     "name": "ep_heading_plugin",
@@ -645,7 +645,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 7068,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -681,7 +681,7 @@
     "version": "0.1.47",
     "official": true,
     "downloads": 7201,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
