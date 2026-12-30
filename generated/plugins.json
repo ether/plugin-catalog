@@ -65,11 +65,11 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-27",
-    "version": "0.0.99",
+    "time": "2026-12-28",
+    "version": "0.0.100",
     "official": true,
     "downloads": 6140,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-26",
-    "version": "1.0.79",
+    "time": "2026-12-28",
+    "version": "1.0.81",
     "official": true,
     "downloads": 6530,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -987,7 +987,7 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 9935,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1127,11 +1127,11 @@
   "ep_performance_test_hooks": {
     "name": "ep_performance_test_hooks",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-27",
-    "version": "0.0.87",
+    "time": "2026-12-28",
+    "version": "0.0.88",
     "official": true,
     "downloads": 5930,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1392,7 +1392,7 @@
     "version": "0.0.146",
     "official": true,
     "downloads": 17490,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
