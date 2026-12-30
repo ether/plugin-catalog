@@ -983,11 +983,11 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-27",
-    "version": "11.0.59",
+    "time": "2026-12-28",
+    "version": "11.0.60",
     "official": true,
     "downloads": 9935,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1388,11 +1388,11 @@
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-27",
-    "version": "0.0.145",
+    "time": "2026-12-28",
+    "version": "0.0.146",
     "official": true,
     "downloads": 17490,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1473,7 +1473,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 6146,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
