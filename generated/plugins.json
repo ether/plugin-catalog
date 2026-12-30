@@ -582,7 +582,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 6568,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -609,7 +609,7 @@
     "version": "11.0.52",
     "official": true,
     "downloads": 16603,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -690,7 +690,7 @@
     "version": "0.2.8",
     "official": false,
     "downloads": 592,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_icatplus_auth": {
     "name": "ep_icatplus_auth",
