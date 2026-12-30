@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-27",
-    "version": "3.1.94",
+    "time": "2026-12-28",
+    "version": "3.1.95",
     "official": true,
     "downloads": 13068,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -501,7 +501,7 @@
     "version": "0.2.87",
     "official": true,
     "downloads": 5887,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -1023,7 +1023,7 @@
     "version": "0.1.94",
     "official": true,
     "downloads": 6185,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-27",
-    "version": "11.0.67",
+    "time": "2026-12-28",
+    "version": "11.0.69",
     "official": true,
     "downloads": 7448,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
