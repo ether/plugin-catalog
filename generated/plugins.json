@@ -5,7 +5,7 @@
     "time": "2026-04-03",
     "version": "0.2.20",
     "official": false,
-    "downloads": 778,
+    "downloads": 806,
     "compatibility": "compatible"
   },
   "ep_add_hyperlink": {
@@ -14,7 +14,7 @@
     "time": "2025-03-09",
     "version": "0.0.2",
     "official": false,
-    "downloads": 178,
+    "downloads": 182,
     "compatibility": "compatible"
   },
   "ep_adminpads3": {
@@ -23,7 +23,7 @@
     "time": "2024-01-06",
     "version": "3.0.22",
     "official": false,
-    "downloads": 681,
+    "downloads": 716,
     "compatibility": "compatible"
   },
   "ep_ai_chat": {
@@ -32,7 +32,7 @@
     "time": "2026-11-06",
     "version": "1.2.5",
     "official": true,
-    "downloads": 345,
+    "downloads": 363,
     "compatibility": "failed"
   },
   "ep_ai_core": {
@@ -41,7 +41,7 @@
     "time": "2026-11-04",
     "version": "1.1.0",
     "official": true,
-    "downloads": 4942,
+    "downloads": 5435,
     "compatibility": "compatible"
   },
   "ep_ai_mcp": {
@@ -50,26 +50,26 @@
     "time": "2026-11-07",
     "version": "1.0.5",
     "official": true,
-    "downloads": 4445,
+    "downloads": 4884,
     "compatibility": "compatible"
   },
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-28",
-    "version": "11.0.88",
+    "time": "2026-12-29",
+    "version": "11.0.90",
     "official": true,
-    "downloads": 23363,
-    "compatibility": "compatible"
+    "downloads": 24303,
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-28",
-    "version": "0.0.100",
+    "time": "2026-12-29",
+    "version": "0.0.102",
     "official": true,
-    "downloads": 6140,
-    "compatibility": "compatible"
+    "downloads": 6425,
+    "compatibility": "unknown"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -77,7 +77,7 @@
     "time": "2024-12-06",
     "version": "1.0.15",
     "official": false,
-    "downloads": 448,
+    "downloads": 454,
     "compatibility": "failed"
   },
   "ep_auth_session": {
@@ -86,7 +86,7 @@
     "time": "2026-02-02",
     "version": "1.1.2",
     "official": false,
-    "downloads": 4470,
+    "downloads": 4751,
     "compatibility": "compatible"
   },
   "ep_author_follow": {
@@ -95,17 +95,17 @@
     "time": "2026-12-28",
     "version": "11.0.61",
     "official": true,
-    "downloads": 6860,
+    "downloads": 7136,
     "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-28",
-    "version": "11.0.66",
+    "time": "2026-12-29",
+    "version": "11.0.68",
     "official": true,
-    "downloads": 17781,
-    "compatibility": "compatible"
+    "downloads": 18942,
+    "compatibility": "unknown"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -113,7 +113,7 @@
     "time": "2026-12-13",
     "version": "2.0.72",
     "official": true,
-    "downloads": 3754,
+    "downloads": 3633,
     "compatibility": "compatible"
   },
   "ep_authorship_toggle": {
@@ -122,7 +122,7 @@
     "time": "2023-10-11",
     "version": "0.0.9",
     "official": false,
-    "downloads": 319,
+    "downloads": 328,
     "compatibility": "compatible"
   },
   "ep_back_button2": {
@@ -131,7 +131,7 @@
     "time": "2022-04-24",
     "version": "0.4.0",
     "official": false,
-    "downloads": 238,
+    "downloads": 247,
     "compatibility": "failed"
   },
   "ep_bookmark": {
@@ -140,7 +140,7 @@
     "time": "2025-04-20",
     "version": "2.0.0",
     "official": false,
-    "downloads": 365,
+    "downloads": 375,
     "compatibility": "compatible"
   },
   "ep_bounded_timeslider_api": {
@@ -149,7 +149,7 @@
     "time": "2026-12-28",
     "version": "0.1.1",
     "official": false,
-    "downloads": 322,
+    "downloads": 344,
     "compatibility": "compatible"
   },
   "ep_button_link": {
@@ -158,7 +158,7 @@
     "time": "2026-12-28",
     "version": "1.0.81",
     "official": true,
-    "downloads": 6530,
+    "downloads": 6754,
     "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
@@ -167,17 +167,17 @@
     "time": "2022-04-20",
     "version": "0.1.1",
     "official": false,
-    "downloads": 245,
+    "downloads": 252,
     "compatibility": "compatible"
   },
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-28",
-    "version": "1.0.84",
+    "time": "2026-12-29",
+    "version": "1.0.86",
     "official": true,
-    "downloads": 5990,
-    "compatibility": "failed"
+    "downloads": 6215,
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -185,17 +185,17 @@
     "time": "2026-12-28",
     "version": "0.0.97",
     "official": true,
-    "downloads": 6440,
+    "downloads": 6748,
     "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-28",
-    "version": "0.0.93",
+    "time": "2026-12-29",
+    "version": "0.0.95",
     "official": true,
-    "downloads": 6255,
-    "compatibility": "compatible"
+    "downloads": 6514,
+    "compatibility": "unknown"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -203,7 +203,7 @@
     "time": "2022-01-31",
     "version": "4.2.5",
     "official": false,
-    "downloads": 512,
+    "downloads": 526,
     "compatibility": "failed"
   },
   "ep_colibris_full_width": {
@@ -212,7 +212,7 @@
     "time": "2025-09-16",
     "version": "0.0.8",
     "official": false,
-    "downloads": 213,
+    "downloads": 219,
     "compatibility": "compatible"
   },
   "ep_comments_page": {
@@ -221,7 +221,7 @@
     "time": "2026-12-13",
     "version": "11.1.53",
     "official": true,
-    "downloads": 10836,
+    "downloads": 10397,
     "compatibility": "compatible"
   },
   "ep_content_title": {
@@ -230,7 +230,7 @@
     "time": "2022-04-24",
     "version": "0.4.2",
     "official": false,
-    "downloads": 615,
+    "downloads": 626,
     "compatibility": "failed"
   },
   "ep_copy_paste_select_all": {
@@ -239,7 +239,7 @@
     "time": "2026-12-28",
     "version": "0.0.96",
     "official": true,
-    "downloads": 6450,
+    "downloads": 6716,
     "compatibility": "compatible"
   },
   "ep_countable": {
@@ -248,7 +248,7 @@
     "time": "2025-09-16",
     "version": "0.0.15",
     "official": false,
-    "downloads": 521,
+    "downloads": 536,
     "compatibility": "compatible"
   },
   "ep_current_user": {
@@ -257,7 +257,7 @@
     "time": "2026-06-16",
     "version": "1.0.1",
     "official": false,
-    "downloads": 143,
+    "downloads": 146,
     "compatibility": "compatible"
   },
   "ep_cursortrace": {
@@ -266,7 +266,7 @@
     "time": "2026-12-28",
     "version": "3.1.95",
     "official": true,
-    "downloads": 13068,
+    "downloads": 13834,
     "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
@@ -275,7 +275,7 @@
     "time": "2023-10-10",
     "version": "1.0.4",
     "official": false,
-    "downloads": 226,
+    "downloads": 230,
     "compatibility": "failed"
   },
   "ep_data_tables": {
@@ -284,7 +284,7 @@
     "time": "2026-12-28",
     "version": "0.1.1",
     "official": false,
-    "downloads": 1023,
+    "downloads": 1053,
     "compatibility": "compatible"
   },
   "ep_default_colors_off": {
@@ -293,17 +293,17 @@
     "time": "2026-07-22",
     "version": "0.0.2",
     "official": false,
-    "downloads": 159,
+    "downloads": 163,
     "compatibility": "compatible"
   },
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-28",
-    "version": "0.0.88",
+    "time": "2026-12-29",
+    "version": "0.0.90",
     "official": true,
-    "downloads": 6293,
-    "compatibility": "compatible"
+    "downloads": 6527,
+    "compatibility": "unknown"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -311,7 +311,7 @@
     "time": "2025-09-16",
     "version": "0.0.36",
     "official": false,
-    "downloads": 850,
+    "downloads": 867,
     "compatibility": "compatible"
   },
   "ep_delete_empty_pads": {
@@ -320,7 +320,7 @@
     "time": "2025-09-16",
     "version": "0.0.11",
     "official": false,
-    "downloads": 554,
+    "downloads": 563,
     "compatibility": "failed"
   },
   "ep_desktop_notifications": {
@@ -329,7 +329,7 @@
     "time": "2026-12-28",
     "version": "11.0.71",
     "official": true,
-    "downloads": 7241,
+    "downloads": 7312,
     "compatibility": "compatible"
   },
   "ep_dg_auth": {
@@ -338,17 +338,17 @@
     "time": "2023-09-04",
     "version": "0.0.3",
     "official": false,
-    "downloads": 172,
+    "downloads": 175,
     "compatibility": "compatible"
   },
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-27",
-    "version": "0.0.101",
+    "time": "2026-12-29",
+    "version": "0.0.104",
     "official": true,
-    "downloads": 6555,
-    "compatibility": "compatible"
+    "downloads": 6852,
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -356,7 +356,7 @@
     "time": "2026-12-18",
     "version": "0.0.75",
     "official": true,
-    "downloads": 5068,
+    "downloads": 4946,
     "compatibility": "compatible"
   },
   "ep_disable_delete_button": {
@@ -365,7 +365,7 @@
     "time": "2026-07-22",
     "version": "0.0.2",
     "official": false,
-    "downloads": 162,
+    "downloads": 166,
     "compatibility": "compatible"
   },
   "ep_disable_drag_and_drop": {
@@ -374,7 +374,7 @@
     "time": "2026-12-28",
     "version": "0.0.95",
     "official": true,
-    "downloads": 6060,
+    "downloads": 6314,
     "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
@@ -383,7 +383,7 @@
     "time": "2026-12-27",
     "version": "0.0.105",
     "official": true,
-    "downloads": 6231,
+    "downloads": 6511,
     "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
@@ -392,7 +392,7 @@
     "time": "2026-07-22",
     "version": "0.0.34",
     "official": false,
-    "downloads": 424,
+    "downloads": 445,
     "compatibility": "failed"
   },
   "ep_disable_imports": {
@@ -401,7 +401,7 @@
     "time": "2026-12-27",
     "version": "1.0.80",
     "official": true,
-    "downloads": 6155,
+    "downloads": 6394,
     "compatibility": "failed"
   },
   "ep_disable_reset_authorship_colours": {
@@ -410,7 +410,7 @@
     "time": "2026-12-28",
     "version": "0.0.95",
     "official": true,
-    "downloads": 6556,
+    "downloads": 6819,
     "compatibility": "compatible"
   },
   "ep_discordauth": {
@@ -419,7 +419,7 @@
     "time": "2024-09-24",
     "version": "0.1.2",
     "official": false,
-    "downloads": 158,
+    "downloads": 161,
     "compatibility": "failed"
   },
   "ep_divider_line": {
@@ -437,7 +437,7 @@
     "time": "2024-07-05",
     "version": "0.0.24",
     "official": false,
-    "downloads": 586,
+    "downloads": 602,
     "compatibility": "compatible"
   },
   "ep_docx_html_customizer": {
@@ -446,7 +446,7 @@
     "time": "2026-07-27",
     "version": "0.1.76",
     "official": false,
-    "downloads": 729,
+    "downloads": 765,
     "compatibility": "compatible"
   },
   "ep_dynamic_default_content": {
@@ -455,7 +455,7 @@
     "time": "2026-12-27",
     "version": "1.0.86",
     "official": true,
-    "downloads": 6901,
+    "downloads": 7095,
     "compatibility": "compatible"
   },
   "ep_email_notifications": {
@@ -464,7 +464,7 @@
     "time": "2026-12-27",
     "version": "11.0.62",
     "official": true,
-    "downloads": 7595,
+    "downloads": 7890,
     "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
@@ -473,17 +473,17 @@
     "time": "2023-10-11",
     "version": "0.0.8",
     "official": false,
-    "downloads": 266,
+    "downloads": 271,
     "compatibility": "compatible"
   },
   "ep_embedmedia": {
     "name": "ep_embedmedia",
     "description": "Embed media (youtube, vimeo etc)",
-    "time": "2026-12-28",
-    "version": "0.0.143",
+    "time": "2026-12-29",
+    "version": "0.0.145",
     "official": true,
-    "downloads": 6765,
-    "compatibility": "compatible"
+    "downloads": 7005,
+    "compatibility": "unknown"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -491,7 +491,7 @@
     "time": "2026-07-22",
     "version": "0.1.2",
     "official": false,
-    "downloads": 196,
+    "downloads": 200,
     "compatibility": "compatible"
   },
   "ep_file_menu_toolbar": {
@@ -500,7 +500,7 @@
     "time": "2026-12-28",
     "version": "0.2.87",
     "official": true,
-    "downloads": 5887,
+    "downloads": 6137,
     "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
@@ -509,7 +509,7 @@
     "time": "2022-06-28",
     "version": "0.0.15",
     "official": false,
-    "downloads": 423,
+    "downloads": 436,
     "compatibility": "compatible"
   },
   "ep_font_color": {
@@ -518,7 +518,7 @@
     "time": "2026-12-28",
     "version": "0.0.185",
     "official": true,
-    "downloads": 17998,
+    "downloads": 19005,
     "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
@@ -527,26 +527,26 @@
     "time": "2026-07-22",
     "version": "0.1.4",
     "official": false,
-    "downloads": 196,
+    "downloads": 203,
     "compatibility": "compatible"
   },
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-28",
-    "version": "0.5.136",
+    "time": "2026-12-29",
+    "version": "0.5.138",
     "official": true,
-    "downloads": 8314,
-    "compatibility": "compatible"
+    "downloads": 8408,
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-28",
-    "version": "0.4.141",
+    "time": "2026-12-29",
+    "version": "0.4.143",
     "official": true,
-    "downloads": 17986,
-    "compatibility": "compatible"
+    "downloads": 19108,
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -554,7 +554,7 @@
     "time": "2023-10-11",
     "version": "0.1.7",
     "official": false,
-    "downloads": 469,
+    "downloads": 482,
     "compatibility": "compatible"
   },
   "ep_framasoft": {
@@ -563,7 +563,7 @@
     "time": "2025-09-16",
     "version": "0.0.6",
     "official": false,
-    "downloads": 159,
+    "downloads": 160,
     "compatibility": "compatible"
   },
   "ep_framasoft_table_of_contents": {
@@ -572,7 +572,7 @@
     "time": "2023-01-24",
     "version": "0.4.2",
     "official": false,
-    "downloads": 147,
+    "downloads": 150,
     "compatibility": "compatible"
   },
   "ep_git_commit_saved_revision": {
@@ -581,7 +581,7 @@
     "time": "2026-12-28",
     "version": "11.0.57",
     "official": true,
-    "downloads": 6568,
+    "downloads": 6574,
     "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
@@ -590,34 +590,34 @@
     "time": "2022-09-23",
     "version": "1.0.1",
     "official": false,
-    "downloads": 151,
+    "downloads": 154,
     "compatibility": "compatible"
   },
   "ep_guest": {
     "name": "ep_guest",
     "description": "Etherpad plugin to grant limited access to users that are not logged in.",
-    "time": "2026-04-17",
-    "version": "1.0.72",
+    "time": "2026-12-29",
+    "version": "1.0.73",
     "official": true,
-    "downloads": 10706,
+    "downloads": 11796,
     "compatibility": "compatible"
   },
   "ep_hash_auth": {
     "name": "ep_hash_auth",
     "description": "Allow the use of hashed passwords in etherpad-lite.",
-    "time": "2026-12-28",
-    "version": "11.0.52",
+    "time": "2026-12-29",
+    "version": "11.0.54",
     "official": true,
-    "downloads": 16603,
-    "compatibility": "compatible"
+    "downloads": 17726,
+    "compatibility": "unknown"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
     "description": "Etherpad plugin to use a reverse proxy's HTTP headers for authentication.",
-    "time": "2026-12-28",
-    "version": "1.1.92",
+    "time": "2026-12-29",
+    "version": "1.1.93",
     "official": true,
-    "downloads": 6825,
+    "downloads": 6975,
     "compatibility": "failed"
   },
   "ep_heading_plugin": {
@@ -626,7 +626,7 @@
     "time": "2022-04-24",
     "version": "0.2.0",
     "official": false,
-    "downloads": 277,
+    "downloads": 286,
     "compatibility": "compatible"
   },
   "ep_headings2": {
@@ -635,7 +635,7 @@
     "time": "2026-12-28",
     "version": "0.2.166",
     "official": true,
-    "downloads": 20740,
+    "downloads": 21635,
     "compatibility": "compatible"
   },
   "ep_helmet": {
@@ -644,17 +644,17 @@
     "time": "2026-12-28",
     "version": "11.0.58",
     "official": true,
-    "downloads": 7068,
+    "downloads": 7383,
     "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-28",
-    "version": "1.1.95",
+    "time": "2026-12-29",
+    "version": "1.1.97",
     "official": true,
-    "downloads": 6086,
-    "compatibility": "compatible"
+    "downloads": 6308,
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -662,7 +662,7 @@
     "time": "2026-12-13",
     "version": "0.0.69",
     "official": true,
-    "downloads": 3675,
+    "downloads": 3520,
     "compatibility": "compatible"
   },
   "ep_hide_referrer": {
@@ -671,7 +671,7 @@
     "time": "2026-12-28",
     "version": "0.0.102",
     "official": true,
-    "downloads": 6472,
+    "downloads": 6994,
     "compatibility": "compatible"
   },
   "ep_hljs": {
@@ -680,7 +680,7 @@
     "time": "2026-12-28",
     "version": "0.1.47",
     "official": true,
-    "downloads": 7201,
+    "downloads": 7379,
     "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
@@ -689,7 +689,7 @@
     "time": "2026-12-28",
     "version": "0.2.8",
     "official": false,
-    "downloads": 592,
+    "downloads": 617,
     "compatibility": "compatible"
   },
   "ep_icatplus_auth": {
@@ -698,7 +698,7 @@
     "time": "2022-09-09",
     "version": "0.0.5",
     "official": false,
-    "downloads": 195,
+    "downloads": 198,
     "compatibility": "compatible"
   },
   "ep_image_insert": {
@@ -707,7 +707,7 @@
     "time": "2023-03-24",
     "version": "1.0.7",
     "official": false,
-    "downloads": 251,
+    "downloads": 262,
     "compatibility": "compatible"
   },
   "ep_image_upload": {
@@ -716,7 +716,7 @@
     "time": "2024-01-25",
     "version": "1.0.105",
     "official": false,
-    "downloads": 4911,
+    "downloads": 5007,
     "compatibility": "compatible"
   },
   "ep_images_extended": {
@@ -725,7 +725,7 @@
     "time": "2026-12-28",
     "version": "1.1.6",
     "official": false,
-    "downloads": 752,
+    "downloads": 800,
     "compatibility": "compatible"
   },
   "ep_images_extended_v2": {
@@ -734,7 +734,7 @@
     "time": "2026-06-16",
     "version": "2.0.6",
     "official": false,
-    "downloads": 282,
+    "downloads": 286,
     "compatibility": "compatible"
   },
   "ep_infini": {
@@ -743,7 +743,7 @@
     "time": "2025-11-06",
     "version": "0.4.3",
     "official": false,
-    "downloads": 258,
+    "downloads": 263,
     "compatibility": "compatible"
   },
   "ep_inline_toolbar": {
@@ -752,7 +752,7 @@
     "time": "2026-12-27",
     "version": "0.2.95",
     "official": true,
-    "downloads": 6048,
+    "downloads": 6320,
     "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
@@ -761,7 +761,7 @@
     "time": "2022-04-14",
     "version": "0.0.7",
     "official": false,
-    "downloads": 227,
+    "downloads": 232,
     "compatibility": "failed"
   },
   "ep_inline_voting": {
@@ -770,7 +770,7 @@
     "time": "2023-10-10",
     "version": "0.0.16",
     "official": false,
-    "downloads": 455,
+    "downloads": 466,
     "compatibility": "compatible"
   },
   "ep_invite_via_email": {
@@ -779,7 +779,7 @@
     "time": "2026-12-28",
     "version": "0.0.102",
     "official": true,
-    "downloads": 6936,
+    "downloads": 7147,
     "compatibility": "compatible"
   },
   "ep_joewang_123": {
@@ -788,7 +788,7 @@
     "time": "2022-09-23",
     "version": "1.0.2",
     "official": false,
-    "downloads": 155,
+    "downloads": 161,
     "compatibility": "compatible"
   },
   "ep_kaput": {
@@ -797,7 +797,7 @@
     "time": "2025-08-25",
     "version": "0.0.18",
     "official": true,
-    "downloads": 362,
+    "downloads": 377,
     "compatibility": "failed"
   },
   "ep_kodama": {
@@ -806,7 +806,7 @@
     "time": "2024-06-08",
     "version": "0.2.1",
     "official": false,
-    "downloads": 259,
+    "downloads": 277,
     "compatibility": "compatible"
   },
   "ep_kotocoop_image_upload": {
@@ -815,7 +815,7 @@
     "time": "2025-12-10",
     "version": "1.2.1",
     "official": false,
-    "downloads": 554,
+    "downloads": 570,
     "compatibility": "compatible"
   },
   "ep_ldapauth_ng": {
@@ -824,7 +824,7 @@
     "time": "2022-11-03",
     "version": "0.4.36",
     "official": false,
-    "downloads": 1304,
+    "downloads": 1329,
     "compatibility": "failed"
   },
   "ep_line_spacing": {
@@ -833,7 +833,7 @@
     "time": "2022-01-24",
     "version": "1.0.2",
     "official": false,
-    "downloads": 256,
+    "downloads": 262,
     "compatibility": "compatible"
   },
   "ep_linkify2": {
@@ -842,17 +842,17 @@
     "time": "2023-02-27",
     "version": "0.1.3",
     "official": false,
-    "downloads": 137,
+    "downloads": 138,
     "compatibility": "compatible"
   },
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-28",
-    "version": "0.1.99",
+    "time": "2026-12-29",
+    "version": "0.1.101",
     "official": true,
-    "downloads": 6326,
-    "compatibility": "compatible"
+    "downloads": 6801,
+    "compatibility": "unknown"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -860,7 +860,7 @@
     "time": "2026-12-28",
     "version": "0.0.101",
     "official": true,
-    "downloads": 6446,
+    "downloads": 6693,
     "compatibility": "compatible"
   },
   "ep_maadix": {
@@ -869,7 +869,7 @@
     "time": "2025-10-31",
     "version": "3.0.2",
     "official": false,
-    "downloads": 352,
+    "downloads": 358,
     "compatibility": "compatible"
   },
   "ep_mammoth": {
@@ -878,17 +878,17 @@
     "time": "2026-05-09",
     "version": "11.0.22",
     "official": true,
-    "downloads": 1049,
+    "downloads": 1099,
     "compatibility": "compatible"
   },
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-28",
-    "version": "12.0.64",
+    "time": "2026-12-29",
+    "version": "12.0.66",
     "official": true,
-    "downloads": 26787,
-    "compatibility": "compatible"
+    "downloads": 27952,
+    "compatibility": "unknown"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -896,7 +896,7 @@
     "time": "2025-12-28",
     "version": "1.0.10",
     "official": false,
-    "downloads": 198,
+    "downloads": 200,
     "compatibility": "compatible"
   },
   "ep_mathjax": {
@@ -905,7 +905,7 @@
     "time": "2026-12-28",
     "version": "2.0.86",
     "official": true,
-    "downloads": 7036,
+    "downloads": 7280,
     "compatibility": "compatible"
   },
   "ep_matomo": {
@@ -914,7 +914,7 @@
     "time": "2024-01-31",
     "version": "0.0.2",
     "official": false,
-    "downloads": 139,
+    "downloads": 143,
     "compatibility": "compatible"
   },
   "ep_media_upload": {
@@ -923,7 +923,7 @@
     "time": "2026-07-28",
     "version": "0.2.6",
     "official": false,
-    "downloads": 284,
+    "downloads": 291,
     "compatibility": "compatible"
   },
   "ep_mediawiki": {
@@ -932,7 +932,7 @@
     "time": "2026-12-28",
     "version": "12.0.52",
     "official": true,
-    "downloads": 7219,
+    "downloads": 7520,
     "compatibility": "compatible"
   },
   "ep_mention": {
@@ -941,7 +941,7 @@
     "time": "2023-05-05",
     "version": "0.0.2",
     "official": false,
-    "downloads": 138,
+    "downloads": 141,
     "compatibility": "failed"
   },
   "ep_mention_plugin": {
@@ -950,7 +950,7 @@
     "time": "2022-04-24",
     "version": "0.2.9",
     "official": false,
-    "downloads": 720,
+    "downloads": 747,
     "compatibility": "failed"
   },
   "ep_monospace_default": {
@@ -959,7 +959,7 @@
     "time": "2026-12-28",
     "version": "0.0.87",
     "official": true,
-    "downloads": 6019,
+    "downloads": 6264,
     "compatibility": "compatible"
   },
   "ep_mypads": {
@@ -968,7 +968,7 @@
     "time": "2026-05-18",
     "version": "2.0.1",
     "official": false,
-    "downloads": 1861,
+    "downloads": 1926,
     "compatibility": "failed"
   },
   "ep_no_console": {
@@ -977,7 +977,7 @@
     "time": "2022-04-24",
     "version": "0.3.0",
     "official": false,
-    "downloads": 136,
+    "downloads": 140,
     "compatibility": "failed"
   },
   "ep_oauth": {
@@ -986,7 +986,7 @@
     "time": "2026-12-28",
     "version": "11.0.60",
     "official": true,
-    "downloads": 9935,
+    "downloads": 10344,
     "compatibility": "compatible"
   },
   "ep_offline_edit": {
@@ -995,7 +995,7 @@
     "time": "2026-12-28",
     "version": "0.0.105",
     "official": true,
-    "downloads": 6219,
+    "downloads": 6480,
     "compatibility": "compatible"
   },
   "ep_openid_connect": {
@@ -1004,7 +1004,7 @@
     "time": "2026-12-27",
     "version": "3.0.85",
     "official": true,
-    "downloads": 13294,
+    "downloads": 13105,
     "compatibility": "compatible"
   },
   "ep_openid_connect_group_authorization": {
@@ -1013,17 +1013,17 @@
     "time": "2026-11-08",
     "version": "0.1.0",
     "official": false,
-    "downloads": 165,
+    "downloads": 168,
     "compatibility": "failed"
   },
   "ep_pad_activity_nofication_in_title": {
     "name": "ep_pad_activity_nofication_in_title",
     "description": "* in pad title when an edit event has happened that you might not have seen",
-    "time": "2026-12-28",
-    "version": "0.1.94",
+    "time": "2026-12-29",
+    "version": "0.1.96",
     "official": true,
-    "downloads": 6185,
-    "compatibility": "compatible"
+    "downloads": 6440,
+    "compatibility": "unknown"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1031,7 +1031,7 @@
     "time": "2026-12-28",
     "version": "11.0.56",
     "official": true,
-    "downloads": 5960,
+    "downloads": 6217,
     "compatibility": "compatible"
   },
   "ep_pad-lister": {
@@ -1040,7 +1040,7 @@
     "time": "2026-03-13",
     "version": "1.3.0",
     "official": false,
-    "downloads": 314,
+    "downloads": 316,
     "compatibility": "compatible"
   },
   "ep_pad-lister2": {
@@ -1049,17 +1049,17 @@
     "time": "2026-11-30",
     "version": "2.0.2",
     "official": false,
-    "downloads": 452,
+    "downloads": 454,
     "compatibility": "compatible"
   },
   "ep_padlist2": {
     "name": "ep_padlist2",
     "description": "Etherpad plugin to display a list of pads.",
-    "time": "2026-12-28",
-    "version": "2.1.119",
+    "time": "2026-12-29",
+    "version": "2.1.121",
     "official": true,
-    "downloads": 6617,
-    "compatibility": "compatible"
+    "downloads": 7004,
+    "compatibility": "unknown"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1067,7 +1067,7 @@
     "time": "2025-02-16",
     "version": "0.0.10",
     "official": false,
-    "downloads": 140,
+    "downloads": 159,
     "compatibility": "compatible"
   },
   "ep_pads_api": {
@@ -1076,7 +1076,7 @@
     "time": "2026-06-30",
     "version": "1.1.0",
     "official": false,
-    "downloads": 217,
+    "downloads": 225,
     "compatibility": "compatible"
   },
   "ep_pads_stats": {
@@ -1085,7 +1085,7 @@
     "time": "2026-03-31",
     "version": "0.0.12",
     "official": false,
-    "downloads": 307,
+    "downloads": 318,
     "compatibility": "compatible"
   },
   "ep_pads_view": {
@@ -1094,7 +1094,7 @@
     "time": "2026-06-18",
     "version": "1.0.6",
     "official": false,
-    "downloads": 199,
+    "downloads": 205,
     "compatibility": "compatible"
   },
   "ep_page_breaks": {
@@ -1103,7 +1103,7 @@
     "time": "2024-04-30",
     "version": "1.0.9",
     "official": false,
-    "downloads": 274,
+    "downloads": 280,
     "compatibility": "compatible"
   },
   "ep_pdf_export_chromium": {
@@ -1112,7 +1112,7 @@
     "time": "2026-06-16",
     "version": "1.0.6",
     "official": false,
-    "downloads": 223,
+    "downloads": 228,
     "compatibility": "compatible"
   },
   "ep_pdf_export_print": {
@@ -1121,7 +1121,7 @@
     "time": "2026-06-18",
     "version": "1.0.7",
     "official": false,
-    "downloads": 263,
+    "downloads": 270,
     "compatibility": "compatible"
   },
   "ep_performance_test_hooks": {
@@ -1130,17 +1130,17 @@
     "time": "2026-12-28",
     "version": "0.0.88",
     "official": true,
-    "downloads": 5930,
+    "downloads": 6005,
     "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
     "description": "Shared factory functions to eliminate boilerplate across Etherpad plugins",
-    "time": "2026-12-09",
-    "version": "0.6.13",
+    "time": "2026-12-29",
+    "version": "0.6.14",
     "official": true,
-    "downloads": 35017,
-    "compatibility": "compatible"
+    "downloads": 37112,
+    "compatibility": "unknown"
   },
   "ep_post_data": {
     "name": "ep_post_data",
@@ -1148,17 +1148,17 @@
     "time": "2026-12-28",
     "version": "0.1.93",
     "official": true,
-    "downloads": 10577,
+    "downloads": 11236,
     "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-28",
-    "version": "0.0.81",
+    "time": "2026-12-29",
+    "version": "0.0.83",
     "official": true,
-    "downloads": 5920,
-    "compatibility": "compatible"
+    "downloads": 6189,
+    "compatibility": "unknown"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1166,7 +1166,7 @@
     "time": "2024-02-21",
     "version": "0.0.3",
     "official": false,
-    "downloads": 158,
+    "downloads": 160,
     "compatibility": "compatible"
   },
   "ep_print": {
@@ -1175,7 +1175,7 @@
     "time": "2026-12-28",
     "version": "11.0.55",
     "official": true,
-    "downloads": 6453,
+    "downloads": 6727,
     "compatibility": "compatible"
   },
   "ep_promclient": {
@@ -1184,7 +1184,7 @@
     "time": "2025-02-12",
     "version": "0.0.4",
     "official": false,
-    "downloads": 188,
+    "downloads": 189,
     "compatibility": "compatible"
   },
   "ep_prometheus": {
@@ -1193,7 +1193,7 @@
     "time": "2026-12-28",
     "version": "0.0.93",
     "official": true,
-    "downloads": 6072,
+    "downloads": 6336,
     "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
@@ -1202,7 +1202,7 @@
     "time": "2023-10-04",
     "version": "0.0.6",
     "official": false,
-    "downloads": 294,
+    "downloads": 297,
     "compatibility": "compatible"
   },
   "ep_prompt_for_name": {
@@ -1211,7 +1211,7 @@
     "time": "2026-12-24",
     "version": "1.0.94",
     "official": true,
-    "downloads": 9873,
+    "downloads": 10011,
     "compatibility": "compatible"
   },
   "ep_public_view": {
@@ -1220,7 +1220,7 @@
     "time": "2026-12-27",
     "version": "0.0.106",
     "official": true,
-    "downloads": 6671,
+    "downloads": 6985,
     "compatibility": "compatible"
   },
   "ep_real_time_chat": {
@@ -1229,17 +1229,17 @@
     "time": "2026-12-28",
     "version": "11.0.58",
     "official": true,
-    "downloads": 7063,
+    "downloads": 7322,
     "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-28",
-    "version": "0.1.47",
+    "time": "2026-12-29",
+    "version": "0.1.48",
     "official": true,
-    "downloads": 6794,
-    "compatibility": "compatible"
+    "downloads": 6859,
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1247,7 +1247,7 @@
     "time": "2023-10-11",
     "version": "0.0.18",
     "official": false,
-    "downloads": 428,
+    "downloads": 439,
     "compatibility": "compatible"
   },
   "ep_rewrite_share_paths": {
@@ -1256,7 +1256,7 @@
     "time": "2026-12-28",
     "version": "1.0.92",
     "official": true,
-    "downloads": 5853,
+    "downloads": 6138,
     "compatibility": "compatible"
   },
   "ep_right_to_left": {
@@ -1265,7 +1265,7 @@
     "time": "2026-12-28",
     "version": "0.0.83",
     "official": true,
-    "downloads": 5815,
+    "downloads": 5976,
     "compatibility": "compatible"
   },
   "ep_rocketchat": {
@@ -1274,7 +1274,7 @@
     "time": "2022-06-29",
     "version": "0.0.3",
     "official": false,
-    "downloads": 167,
+    "downloads": 170,
     "compatibility": "compatible"
   },
   "ep_rss": {
@@ -1283,7 +1283,7 @@
     "time": "2026-12-27",
     "version": "11.0.60",
     "official": true,
-    "downloads": 6237,
+    "downloads": 6508,
     "compatibility": "compatible"
   },
   "ep_sciencemesh": {
@@ -1292,7 +1292,7 @@
     "time": "2023-01-09",
     "version": "0.2.1",
     "official": false,
-    "downloads": 413,
+    "downloads": 423,
     "compatibility": "failed"
   },
   "ep_script_elements": {
@@ -1301,7 +1301,7 @@
     "time": "2024-04-29",
     "version": "0.0.1",
     "official": false,
-    "downloads": 2852,
+    "downloads": 2599,
     "compatibility": "failed"
   },
   "ep_script_page_view": {
@@ -1310,7 +1310,7 @@
     "time": "2024-04-24",
     "version": "0.0.1",
     "official": false,
-    "downloads": 121,
+    "downloads": 122,
     "compatibility": "failed"
   },
   "ep_search": {
@@ -1319,17 +1319,17 @@
     "time": "2026-12-23",
     "version": "0.0.93",
     "official": true,
-    "downloads": 5866,
+    "downloads": 5758,
     "compatibility": "compatible"
   },
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-28",
-    "version": "0.7.52",
+    "time": "2026-12-29",
+    "version": "0.7.54",
     "official": true,
-    "downloads": 20468,
-    "compatibility": "compatible"
+    "downloads": 21558,
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1337,7 +1337,7 @@
     "time": "2023-09-20",
     "version": "3.0.5",
     "official": false,
-    "downloads": 147,
+    "downloads": 150,
     "compatibility": "compatible"
   },
   "ep_short_edition_countable": {
@@ -1346,7 +1346,7 @@
     "time": "2024-10-03",
     "version": "1.0.2",
     "official": false,
-    "downloads": 147,
+    "downloads": 150,
     "compatibility": "compatible"
   },
   "ep_show_whitespace": {
@@ -1355,7 +1355,7 @@
     "time": "2026-12-27",
     "version": "0.0.90",
     "official": true,
-    "downloads": 6024,
+    "downloads": 6277,
     "compatibility": "compatible"
   },
   "ep_simple_creator": {
@@ -1364,7 +1364,7 @@
     "time": "2026-12-03",
     "version": "0.0.7",
     "official": false,
-    "downloads": 442,
+    "downloads": 448,
     "compatibility": "compatible"
   },
   "ep_small_list": {
@@ -1373,7 +1373,7 @@
     "time": "2026-11-11",
     "version": "0.6.0",
     "official": false,
-    "downloads": 330,
+    "downloads": 337,
     "compatibility": "compatible"
   },
   "ep_special_characters": {
@@ -1382,17 +1382,17 @@
     "time": "2026-12-28",
     "version": "0.0.95",
     "official": true,
-    "downloads": 6434,
+    "downloads": 6700,
     "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-28",
-    "version": "0.0.146",
+    "time": "2026-12-29",
+    "version": "0.0.148",
     "official": true,
-    "downloads": 17490,
-    "compatibility": "compatible"
+    "downloads": 18436,
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1400,7 +1400,7 @@
     "time": "2026-12-28",
     "version": "1.0.78",
     "official": true,
-    "downloads": 7085,
+    "downloads": 7505,
     "compatibility": "compatible"
   },
   "ep_stats": {
@@ -1409,7 +1409,7 @@
     "time": "2026-12-18",
     "version": "0.0.94",
     "official": true,
-    "downloads": 5022,
+    "downloads": 4919,
     "compatibility": "compatible"
   },
   "ep_sticky_attributes": {
@@ -1418,7 +1418,7 @@
     "time": "2026-12-28",
     "version": "0.1.89",
     "official": true,
-    "downloads": 6200,
+    "downloads": 6460,
     "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
@@ -1427,7 +1427,7 @@
     "time": "2026-12-28",
     "version": "0.3.123",
     "official": true,
-    "downloads": 17633,
+    "downloads": 18823,
     "compatibility": "compatible"
   },
   "ep_table_export": {
@@ -1436,7 +1436,7 @@
     "time": "2026-06-16",
     "version": "1.0.5",
     "official": false,
-    "downloads": 314,
+    "downloads": 319,
     "compatibility": "compatible"
   },
   "ep_table_of_contents": {
@@ -1445,7 +1445,7 @@
     "time": "2026-12-28",
     "version": "0.4.37",
     "official": true,
-    "downloads": 17909,
+    "downloads": 19212,
     "compatibility": "compatible"
   },
   "ep_template_content": {
@@ -1454,17 +1454,17 @@
     "time": "2026-12-28",
     "version": "0.0.97",
     "official": true,
-    "downloads": 6586,
+    "downloads": 6825,
     "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-28",
-    "version": "0.0.91",
+    "time": "2026-12-29",
+    "version": "0.0.93",
     "official": true,
-    "downloads": 6044,
-    "compatibility": "compatible"
+    "downloads": 6367,
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1472,7 +1472,7 @@
     "time": "2026-12-28",
     "version": "0.0.94",
     "official": true,
-    "downloads": 6146,
+    "downloads": 6352,
     "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
@@ -1481,7 +1481,7 @@
     "time": "2026-09-26",
     "version": "1.0.5",
     "official": false,
-    "downloads": 202,
+    "downloads": 207,
     "compatibility": "compatible"
   },
   "ep_themes": {
@@ -1490,7 +1490,7 @@
     "time": "2026-12-28",
     "version": "11.0.64",
     "official": true,
-    "downloads": 6494,
+    "downloads": 6745,
     "compatibility": "compatible"
   },
   "ep_themes_ext": {
@@ -1499,17 +1499,17 @@
     "time": "2023-10-10",
     "version": "0.0.10",
     "official": false,
-    "downloads": 312,
+    "downloads": 316,
     "compatibility": "compatible"
   },
   "ep_timesliderdiff": {
     "name": "ep_timesliderdiff",
     "description": "See a diff view showing the changes between the latest pad and a revision",
-    "time": "2026-12-28",
-    "version": "0.0.98",
+    "time": "2026-12-29",
+    "version": "0.0.100",
     "official": true,
-    "downloads": 6465,
-    "compatibility": "compatible"
+    "downloads": 6706,
+    "compatibility": "unknown"
   },
   "ep_translations": {
     "name": "ep_translations",
@@ -1517,7 +1517,7 @@
     "time": "2023-10-10",
     "version": "0.0.17",
     "official": false,
-    "downloads": 399,
+    "downloads": 411,
     "compatibility": "compatible"
   },
   "ep_user_displayname": {
@@ -1526,7 +1526,7 @@
     "time": "2026-12-28",
     "version": "1.0.80",
     "official": true,
-    "downloads": 6919,
+    "downloads": 7152,
     "compatibility": "compatible"
   },
   "ep_vim": {
@@ -1544,7 +1544,7 @@
     "time": "2022-02-28",
     "version": "0.0.58",
     "official": false,
-    "downloads": 964,
+    "downloads": 992,
     "compatibility": "compatible"
   },
   "ep_warn_too_much_chars": {
@@ -1553,7 +1553,7 @@
     "time": "2025-03-25",
     "version": "0.0.6",
     "official": false,
-    "downloads": 209,
+    "downloads": 214,
     "compatibility": "compatible"
   },
   "ep_webhooks": {
@@ -1562,17 +1562,17 @@
     "time": "2024-12-06",
     "version": "1.0.17",
     "official": false,
-    "downloads": 518,
+    "downloads": 534,
     "compatibility": "compatible"
   },
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-28",
-    "version": "2.5.85",
+    "time": "2026-12-29",
+    "version": "2.5.87",
     "official": true,
-    "downloads": 11822,
-    "compatibility": "compatible"
+    "downloads": 11922,
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
@@ -1580,7 +1580,7 @@
     "time": "2026-12-28",
     "version": "0.0.148",
     "official": true,
-    "downloads": 6758,
+    "downloads": 7116,
     "compatibility": "compatible"
   },
   "ep_who_did_what": {
@@ -1589,7 +1589,7 @@
     "time": "2026-12-28",
     "version": "11.0.69",
     "official": true,
-    "downloads": 7448,
+    "downloads": 7750,
     "compatibility": "compatible"
   }
 }
