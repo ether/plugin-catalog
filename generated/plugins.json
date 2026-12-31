@@ -393,16 +393,16 @@
     "version": "0.0.35",
     "official": false,
     "downloads": 445,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_disable_imports": {
     "name": "ep_disable_imports",
     "description": "Etherpad plugin to selectively or completely disable imports.",
-    "time": "2026-12-27",
-    "version": "1.0.80",
+    "time": "2026-12-29",
+    "version": "1.0.83",
     "official": true,
     "downloads": 6394,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -933,7 +933,7 @@
     "version": "12.0.54",
     "official": true,
     "downloads": 7520,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1149,7 +1149,7 @@
     "version": "0.1.95",
     "official": true,
     "downloads": 11236,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1415,11 +1415,11 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-28",
-    "version": "0.1.89",
+    "time": "2026-12-29",
+    "version": "0.1.91",
     "official": true,
     "downloads": 6460,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1455,7 +1455,7 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 6825,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1491,7 +1491,7 @@
     "version": "11.0.66",
     "official": true,
     "downloads": 6745,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
