@@ -465,7 +465,7 @@
     "version": "11.0.66",
     "official": true,
     "downloads": 7805,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -1032,7 +1032,7 @@
     "version": "11.0.59",
     "official": true,
     "downloads": 6160,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1136,20 +1136,20 @@
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
     "description": "Shared factory functions to eliminate boilerplate across Etherpad plugins",
-    "time": "2026-12-29",
-    "version": "0.6.14",
+    "time": "2026-12-30",
+    "version": "0.6.15",
     "official": true,
     "downloads": 37672,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-29",
-    "version": "0.1.95",
+    "time": "2026-12-30",
+    "version": "0.1.96",
     "official": true,
     "downloads": 11459,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1356,7 +1356,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 6248,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1419,7 +1419,7 @@
     "version": "0.1.92",
     "official": true,
     "downloads": 6391,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
