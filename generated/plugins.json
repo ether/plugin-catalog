@@ -375,7 +375,7 @@
     "version": "0.0.98",
     "official": true,
     "downloads": 6308,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -1284,7 +1284,7 @@
     "version": "11.0.64",
     "official": true,
     "downloads": 6468,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-29",
-    "version": "0.4.39",
+    "time": "2026-12-30",
+    "version": "0.4.40",
     "official": true,
     "downloads": 19455,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
