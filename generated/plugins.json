@@ -60,7 +60,7 @@
     "version": "11.0.90",
     "official": true,
     "downloads": 24303,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -69,7 +69,7 @@
     "version": "0.0.102",
     "official": true,
     "downloads": 6425,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -105,7 +105,7 @@
     "version": "11.0.68",
     "official": true,
     "downloads": 18942,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -177,7 +177,7 @@
     "version": "1.0.86",
     "official": true,
     "downloads": 6215,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -195,7 +195,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 6514,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_cloudron": {
     "name": "ep_cloudron",
@@ -303,7 +303,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 6527,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_delete_after_delay": {
     "name": "ep_delete_after_delay",
@@ -348,7 +348,7 @@
     "version": "0.0.104",
     "official": true,
     "downloads": 6852,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -380,11 +380,11 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-27",
-    "version": "0.0.105",
+    "time": "2026-12-29",
+    "version": "0.0.108",
     "official": true,
     "downloads": 6511,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -483,7 +483,7 @@
     "version": "0.0.145",
     "official": true,
     "downloads": 7005,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -537,7 +537,7 @@
     "version": "0.5.138",
     "official": true,
     "downloads": 8408,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -546,7 +546,7 @@
     "version": "0.4.143",
     "official": true,
     "downloads": 19108,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -609,7 +609,7 @@
     "version": "11.0.54",
     "official": true,
     "downloads": 17726,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -654,7 +654,7 @@
     "version": "1.1.97",
     "official": true,
     "downloads": 6308,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -668,8 +668,8 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-28",
-    "version": "0.0.102",
+    "time": "2026-12-29",
+    "version": "0.0.104",
     "official": true,
     "downloads": 6994,
     "compatibility": "compatible"
@@ -852,7 +852,7 @@
     "version": "0.1.101",
     "official": true,
     "downloads": 6801,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -888,7 +888,7 @@
     "version": "12.0.66",
     "official": true,
     "downloads": 27952,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_markdown_toc": {
     "name": "ep_markdown_toc",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-28",
-    "version": "0.0.87",
+    "time": "2026-12-29",
+    "version": "0.0.89",
     "official": true,
     "downloads": 6264,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1023,7 +1023,7 @@
     "version": "0.1.96",
     "official": true,
     "downloads": 6440,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1059,7 +1059,7 @@
     "version": "2.1.121",
     "official": true,
     "downloads": 7004,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1140,7 +1140,7 @@
     "version": "0.6.14",
     "official": true,
     "downloads": 37112,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_post_data": {
     "name": "ep_post_data",
@@ -1158,7 +1158,7 @@
     "version": "0.0.83",
     "official": true,
     "downloads": 6189,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_previewtable": {
     "name": "ep_previewtable",
@@ -1239,7 +1239,7 @@
     "version": "0.1.48",
     "official": true,
     "downloads": 6859,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1253,11 +1253,11 @@
   "ep_rewrite_share_paths": {
     "name": "ep_rewrite_share_paths",
     "description": "Rewrite share path to current URL /p/ to / for non read only and do a str.replace for read only pads -- Useful for people doing reverse proxying, team & pro pads",
-    "time": "2026-12-28",
-    "version": "1.0.92",
+    "time": "2026-12-29",
+    "version": "1.0.94",
     "official": true,
     "downloads": 6138,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1329,7 +1329,7 @@
     "version": "0.7.54",
     "official": true,
     "downloads": 21558,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1379,11 +1379,11 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-28",
-    "version": "0.0.95",
+    "time": "2026-12-29",
+    "version": "0.0.97",
     "official": true,
     "downloads": 6700,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1392,7 +1392,7 @@
     "version": "0.0.148",
     "official": true,
     "downloads": 18436,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-28",
-    "version": "0.3.123",
+    "time": "2026-12-29",
+    "version": "0.3.125",
     "official": true,
     "downloads": 18823,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1464,7 +1464,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 6367,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
@@ -1509,7 +1509,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 6706,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_translations": {
     "name": "ep_translations",
@@ -1572,7 +1572,7 @@
     "version": "2.5.87",
     "official": true,
     "downloads": 11922,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
