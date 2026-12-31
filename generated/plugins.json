@@ -69,7 +69,7 @@
     "version": "0.0.103",
     "official": true,
     "downloads": 6421,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -177,7 +177,7 @@
     "version": "1.0.87",
     "official": true,
     "downloads": 6157,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -240,7 +240,7 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 6692,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -537,7 +537,7 @@
     "version": "0.5.139",
     "official": true,
     "downloads": 8513,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -681,7 +681,7 @@
     "version": "0.1.50",
     "official": true,
     "downloads": 7388,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-29",
-    "version": "0.0.104",
+    "time": "2026-12-30",
+    "version": "0.0.105",
     "official": true,
     "downloads": 7079,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -852,7 +852,7 @@
     "version": "0.1.102",
     "official": true,
     "downloads": 6736,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-29",
-    "version": "0.0.107",
+    "time": "2026-12-30",
+    "version": "0.0.108",
     "official": true,
     "downloads": 6421,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1325,11 +1325,11 @@
   "ep_set_title_on_pad": {
     "name": "ep_set_title_on_pad",
     "description": "Set the title on a pad in Etherpad, also includes real time updates to the UI",
-    "time": "2026-12-29",
-    "version": "0.7.54",
+    "time": "2026-12-30",
+    "version": "0.7.55",
     "official": true,
     "downloads": 22103,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",
@@ -1572,7 +1572,7 @@
     "version": "2.5.88",
     "official": true,
     "downloads": 11350,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
