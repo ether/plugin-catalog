@@ -96,7 +96,7 @@
     "version": "11.0.63",
     "official": true,
     "downloads": 7136,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -902,11 +902,11 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-28",
-    "version": "2.0.86",
+    "time": "2026-12-29",
+    "version": "2.0.88",
     "official": true,
     "downloads": 7280,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-28",
-    "version": "11.0.56",
+    "time": "2026-12-29",
+    "version": "11.0.58",
     "official": true,
     "downloads": 6217,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1473,7 +1473,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 6352,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
