@@ -56,11 +56,11 @@
   "ep_align": {
     "name": "ep_align",
     "description": "Etherpad plugin to set left, center, right, or full justification for a paragraph",
-    "time": "2026-12-29",
-    "version": "11.0.90",
+    "time": "2026-12-30",
+    "version": "11.0.91",
     "official": true,
     "downloads": 24216,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-29",
-    "version": "11.0.63",
+    "time": "2026-12-30",
+    "version": "11.0.64",
     "official": true,
     "downloads": 7042,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -668,11 +668,11 @@
   "ep_hide_referrer": {
     "name": "ep_hide_referrer",
     "description": "Don't pass the referring URL to third parties.  This handles the security/privacy issue where you don't want the third party service to know your pad URL.  Improves Privacy.",
-    "time": "2026-12-29",
-    "version": "0.0.104",
+    "time": "2026-12-30",
+    "version": "0.0.105",
     "official": true,
     "downloads": 6888,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hljs": {
     "name": "ep_hljs",
@@ -1131,7 +1131,7 @@
     "version": "0.0.91",
     "official": true,
     "downloads": 6111,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
