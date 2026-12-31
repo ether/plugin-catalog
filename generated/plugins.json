@@ -186,7 +186,7 @@
     "version": "0.0.99",
     "official": true,
     "downloads": 6748,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -389,11 +389,11 @@
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
     "description": "Hide Etherpad import/export controls and reject browser import/export requests server-side.",
-    "time": "2026-07-22",
-    "version": "0.0.34",
+    "time": "2026-12-28",
+    "version": "0.0.35",
     "official": false,
     "downloads": 445,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_disable_imports": {
     "name": "ep_disable_imports",
@@ -645,7 +645,7 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 7383,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -929,11 +929,11 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-28",
-    "version": "12.0.52",
+    "time": "2026-12-29",
+    "version": "12.0.54",
     "official": true,
     "downloads": 7520,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mention": {
     "name": "ep_mention",
@@ -1145,11 +1145,11 @@
   "ep_post_data": {
     "name": "ep_post_data",
     "description": "Post data into Etherpad using Curl",
-    "time": "2026-12-28",
-    "version": "0.1.93",
+    "time": "2026-12-29",
+    "version": "0.1.95",
     "official": true,
     "downloads": 11236,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
@@ -1446,16 +1446,16 @@
     "version": "0.4.39",
     "official": true,
     "downloads": 19212,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
     "description": "Adds the ability to insert pre-defined template content into a pad.",
-    "time": "2026-12-28",
-    "version": "0.0.97",
+    "time": "2026-12-29",
+    "version": "0.0.99",
     "official": true,
     "downloads": 6825,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-28",
-    "version": "11.0.64",
+    "time": "2026-12-29",
+    "version": "11.0.66",
     "official": true,
     "downloads": 6745,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
