@@ -411,7 +411,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6819,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -1176,7 +1176,7 @@
     "version": "11.0.57",
     "official": true,
     "downloads": 6727,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_promclient": {
     "name": "ep_promclient",
