@@ -2041,8 +2041,8 @@
   },
   {
     "plugin": "ep_real_time_chat",
-    "pluginVersion": "11.0.58",
-    "testedAt": "2026-12-30T02:43:06.051Z",
+    "pluginVersion": "11.0.61",
+    "testedAt": "2026-12-31T22:36:43.556Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2101,8 +2101,8 @@
   },
   {
     "plugin": "ep_right_to_left",
-    "pluginVersion": "0.0.83",
-    "testedAt": "2026-12-30T02:42:52.597Z",
+    "pluginVersion": "0.0.85",
+    "testedAt": "2026-12-31T22:37:15.664Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2371,8 +2371,8 @@
   },
   {
     "plugin": "ep_subscript_and_superscript",
-    "pluginVersion": "0.3.125",
-    "testedAt": "2026-12-31T02:59:36.570Z",
+    "pluginVersion": "0.3.126",
+    "testedAt": "2026-12-31T22:37:36.047Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2431,8 +2431,8 @@
   },
   {
     "plugin": "ep_test_line_attrib",
-    "pluginVersion": "0.0.93",
-    "testedAt": "2026-12-31T02:54:40.115Z",
+    "pluginVersion": "0.0.94",
+    "testedAt": "2026-12-31T22:38:37.047Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

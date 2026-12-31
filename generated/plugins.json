@@ -1230,7 +1230,7 @@
     "version": "11.0.61",
     "official": true,
     "downloads": 7236,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1266,7 +1266,7 @@
     "version": "0.0.85",
     "official": true,
     "downloads": 5930,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1428,7 +1428,7 @@
     "version": "0.3.126",
     "official": true,
     "downloads": 19063,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1464,7 +1464,7 @@
     "version": "0.0.94",
     "official": true,
     "downloads": 6296,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
