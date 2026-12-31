@@ -1021,8 +1021,8 @@
   },
   {
     "plugin": "ep_headerauth",
-    "pluginVersion": "1.1.93",
-    "testedAt": "2026-12-31T02:47:16.916Z",
+    "pluginVersion": "1.1.95",
+    "testedAt": "2026-12-31T22:56:31.677Z",
     "success": false,
     "status": "failed",
     "node": "24.24.0",
