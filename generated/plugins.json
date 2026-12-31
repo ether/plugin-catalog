@@ -159,7 +159,7 @@
     "version": "1.0.83",
     "official": true,
     "downloads": 6754,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -501,7 +501,7 @@
     "version": "0.2.89",
     "official": true,
     "downloads": 6137,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -753,7 +753,7 @@
     "version": "0.2.98",
     "official": true,
     "downloads": 6320,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -780,7 +780,7 @@
     "version": "0.0.104",
     "official": true,
     "downloads": 7147,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -1590,6 +1590,6 @@
     "version": "11.0.71",
     "official": true,
     "downloads": 7750,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   }
 }
