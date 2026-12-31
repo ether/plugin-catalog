@@ -501,7 +501,7 @@
     "version": "0.2.90",
     "official": true,
     "downloads": 6207,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -582,7 +582,7 @@
     "version": "11.0.60",
     "official": true,
     "downloads": 6668,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_google_analytics_setup": {
     "name": "ep_google_analytics_setup",
@@ -600,7 +600,7 @@
     "version": "1.0.75",
     "official": true,
     "downloads": 12750,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hash_auth": {
     "name": "ep_hash_auth",
@@ -609,7 +609,7 @@
     "version": "11.0.55",
     "official": true,
     "downloads": 18138,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_headerauth": {
     "name": "ep_headerauth",
@@ -1194,7 +1194,7 @@
     "version": "0.0.96",
     "official": true,
     "downloads": 6262,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1221,7 +1221,7 @@
     "version": "0.0.110",
     "official": true,
     "downloads": 7022,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
