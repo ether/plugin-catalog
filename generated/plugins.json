@@ -384,7 +384,7 @@
     "version": "0.0.109",
     "official": true,
     "downloads": 6418,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -519,7 +519,7 @@
     "version": "0.0.188",
     "official": true,
     "downloads": 19506,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -645,7 +645,7 @@
     "version": "11.0.61",
     "official": true,
     "downloads": 7461,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -654,7 +654,7 @@
     "version": "1.1.98",
     "official": true,
     "downloads": 6276,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1226,11 +1226,11 @@
   "ep_real_time_chat": {
     "name": "ep_real_time_chat",
     "description": "Real time chat updates",
-    "time": "2026-12-28",
-    "version": "11.0.58",
+    "time": "2026-12-30",
+    "version": "11.0.61",
     "official": true,
     "downloads": 7236,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_reference": {
     "name": "ep_reference",
@@ -1262,11 +1262,11 @@
   "ep_right_to_left": {
     "name": "ep_right_to_left",
     "description": "Make the text inside a Pad and Chat go from right to left",
-    "time": "2026-12-28",
-    "version": "0.0.83",
+    "time": "2026-12-30",
+    "version": "0.0.85",
     "official": true,
     "downloads": 5930,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_rocketchat": {
     "name": "ep_rocketchat",
@@ -1424,11 +1424,11 @@
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
     "description": "Add support for different Fonts",
-    "time": "2026-12-29",
-    "version": "0.3.125",
+    "time": "2026-12-30",
+    "version": "0.3.126",
     "official": true,
     "downloads": 19063,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_table_export": {
     "name": "ep_table_export",
@@ -1460,11 +1460,11 @@
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
     "description": "Etherpad plugin to allow tests for line attributes on the core code of Etherpad",
-    "time": "2026-12-29",
-    "version": "0.0.93",
+    "time": "2026-12-30",
+    "version": "0.0.94",
     "official": true,
     "downloads": 6296,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_text_statistics": {
     "name": "ep_text_statistics",
