@@ -101,11 +101,11 @@
   "ep_author_hover": {
     "name": "ep_author_hover",
     "description": "Adds author names to span titles (shows on hover), works as authors change their name.  Hover includes author color and fast switching between author spans.  Hat tip to Martyn York for the initial work on this.",
-    "time": "2026-12-29",
-    "version": "11.0.68",
+    "time": "2026-12-30",
+    "version": "11.0.69",
     "official": true,
     "downloads": 19221,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -411,7 +411,7 @@
     "version": "0.0.98",
     "official": true,
     "downloads": 6775,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_discordauth": {
     "name": "ep_discordauth",
@@ -483,7 +483,7 @@
     "version": "0.0.146",
     "official": true,
     "downloads": 6873,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embedmedia_tweaks": {
     "name": "ep_embedmedia_tweaks",
@@ -636,7 +636,7 @@
     "version": "0.2.169",
     "official": true,
     "downloads": 22122,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_helmet": {
     "name": "ep_helmet",
@@ -956,11 +956,11 @@
   "ep_monospace_default": {
     "name": "ep_monospace_default",
     "description": "DO NOT USE THIS: Make the font default to Monospace in Etherpad Lite",
-    "time": "2026-12-29",
-    "version": "0.0.89",
+    "time": "2026-12-30",
+    "version": "0.0.90",
     "official": true,
     "downloads": 6204,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1059,7 +1059,7 @@
     "version": "2.1.122",
     "official": true,
     "downloads": 6900,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_padlisting": {
     "name": "ep_padlisting",
@@ -1235,11 +1235,11 @@
   "ep_reference": {
     "name": "ep_reference",
     "description": "Reference content from other Pads",
-    "time": "2026-12-29",
-    "version": "0.1.48",
+    "time": "2026-12-30",
+    "version": "0.1.50",
     "official": true,
     "downloads": 6908,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1401,7 +1401,7 @@
     "version": "1.0.81",
     "official": true,
     "downloads": 7470,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1523,11 +1523,11 @@
   "ep_user_displayname": {
     "name": "ep_user_displayname",
     "description": "Etherpad plugin to set each user's display name via config or authentication plugin.",
-    "time": "2026-12-28",
-    "version": "1.0.80",
+    "time": "2026-12-30",
+    "version": "1.0.83",
     "official": true,
     "downloads": 7125,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_vim": {
     "name": "ep_vim",
