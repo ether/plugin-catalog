@@ -65,11 +65,11 @@
   "ep_announce": {
     "name": "ep_announce",
     "description": "Plays a chime when other users join on Etherpad",
-    "time": "2026-12-29",
-    "version": "0.0.102",
+    "time": "2026-12-30",
+    "version": "0.0.103",
     "official": true,
     "downloads": 6421,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_auth_citizenos": {
     "name": "ep_auth_citizenos",
@@ -173,11 +173,11 @@
   "ep_chat_log_join_leave": {
     "name": "ep_chat_log_join_leave",
     "description": "Etherpad plugin to log user joins and leaves in the chat history",
-    "time": "2026-12-29",
-    "version": "1.0.86",
+    "time": "2026-12-30",
+    "version": "1.0.87",
     "official": true,
     "downloads": 6157,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
@@ -236,11 +236,11 @@
   "ep_copy_paste_select_all": {
     "name": "ep_copy_paste_select_all",
     "description": "Add support to do Copy, Paste, Select All and Find and Replace, this plugin requires the file menu",
-    "time": "2026-12-28",
-    "version": "0.0.96",
+    "time": "2026-12-30",
+    "version": "0.0.99",
     "official": true,
     "downloads": 6692,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_countable": {
     "name": "ep_countable",
@@ -533,11 +533,11 @@
   "ep_font_family": {
     "name": "ep_font_family",
     "description": "Add support for different Fonts",
-    "time": "2026-12-29",
-    "version": "0.5.138",
+    "time": "2026-12-30",
+    "version": "0.5.139",
     "official": true,
     "downloads": 8513,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_size": {
     "name": "ep_font_size",
@@ -677,11 +677,11 @@
   "ep_hljs": {
     "name": "ep_hljs",
     "description": "Whole-pad syntax highlighting for Etherpad via highlight.js. Auto-detect or pick a language; tokens are painted via the CSS Custom Highlights API — no DOM mutation, no caret drift.",
-    "time": "2026-12-28",
-    "version": "0.1.47",
+    "time": "2026-12-30",
+    "version": "0.1.50",
     "official": true,
     "downloads": 7388,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_hyperlinked_text": {
     "name": "ep_hyperlinked_text",
@@ -848,11 +848,11 @@
   "ep_list_pads": {
     "name": "ep_list_pads",
     "description": "List Pads on the Index Page",
-    "time": "2026-12-29",
-    "version": "0.1.101",
+    "time": "2026-12-30",
+    "version": "0.1.102",
     "official": true,
     "downloads": 6736,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_loading_message": {
     "name": "ep_loading_message",
@@ -861,7 +861,7 @@
     "version": "0.0.104",
     "official": true,
     "downloads": 6759,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -1491,7 +1491,7 @@
     "version": "11.0.67",
     "official": true,
     "downloads": 6649,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
@@ -1568,11 +1568,11 @@
   "ep_webrtc": {
     "name": "ep_webrtc",
     "description": "WebRTC based audio/video chat to Etherpad",
-    "time": "2026-12-29",
-    "version": "2.5.87",
+    "time": "2026-12-30",
+    "version": "2.5.88",
     "official": true,
     "downloads": 11350,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
