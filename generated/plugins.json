@@ -380,11 +380,11 @@
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
     "description": "Disable Error messages to clients in Etherpad",
-    "time": "2026-12-29",
-    "version": "0.0.108",
+    "time": "2026-12-30",
+    "version": "0.0.109",
     "official": true,
     "downloads": 6418,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -515,11 +515,11 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-29",
-    "version": "0.0.187",
+    "time": "2026-12-30",
+    "version": "0.0.188",
     "official": true,
     "downloads": 19506,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -641,20 +641,20 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-29",
-    "version": "11.0.60",
+    "time": "2026-12-30",
+    "version": "11.0.61",
     "official": true,
     "downloads": 7461,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
     "description": "Help bubbles for Etherpad Lite",
-    "time": "2026-12-29",
-    "version": "1.1.97",
+    "time": "2026-12-30",
+    "version": "1.1.98",
     "official": true,
     "downloads": 6276,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_hide_line_numbers": {
     "name": "ep_hide_line_numbers",
@@ -1140,7 +1140,7 @@
     "version": "0.6.15",
     "official": true,
     "downloads": 37672,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_post_data": {
     "name": "ep_post_data",
@@ -1149,7 +1149,7 @@
     "version": "0.1.96",
     "official": true,
     "downloads": 11459,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",

@@ -1891,8 +1891,8 @@
   },
   {
     "plugin": "ep_plugin_helpers",
-    "pluginVersion": "0.6.14",
-    "testedAt": "2026-12-31T02:51:20.758Z",
+    "pluginVersion": "0.6.15",
+    "testedAt": "2026-12-31T22:26:17.548Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1906,8 +1906,8 @@
   },
   {
     "plugin": "ep_post_data",
-    "pluginVersion": "0.1.95",
-    "testedAt": "2026-12-31T03:49:45.401Z",
+    "pluginVersion": "0.1.96",
+    "testedAt": "2026-12-31T22:26:27.443Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
