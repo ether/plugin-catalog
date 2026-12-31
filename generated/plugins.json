@@ -155,11 +155,11 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-28",
-    "version": "1.0.81",
+    "time": "2026-12-29",
+    "version": "1.0.83",
     "official": true,
     "downloads": 6754,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_catalog_plugin": {
     "name": "ep_catalog_plugin",
@@ -267,7 +267,7 @@
     "version": "3.1.97",
     "official": true,
     "downloads": 13834,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -456,7 +456,7 @@
     "version": "1.0.89",
     "official": true,
     "downloads": 7095,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -497,11 +497,11 @@
   "ep_file_menu_toolbar": {
     "name": "ep_file_menu_toolbar",
     "description": "File / Menu style toolbar",
-    "time": "2026-12-28",
-    "version": "0.2.87",
+    "time": "2026-12-29",
+    "version": "0.2.89",
     "official": true,
     "downloads": 6137,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_fileupload_aws": {
     "name": "ep_fileupload_aws",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-27",
-    "version": "0.2.95",
+    "time": "2026-12-29",
+    "version": "0.2.98",
     "official": true,
     "downloads": 6320,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -776,11 +776,11 @@
   "ep_invite_via_email": {
     "name": "ep_invite_via_email",
     "description": "Invite a user to a pad on Etherpad",
-    "time": "2026-12-28",
-    "version": "0.0.102",
+    "time": "2026-12-29",
+    "version": "0.0.104",
     "official": true,
     "downloads": 7147,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -996,7 +996,7 @@
     "version": "0.0.107",
     "official": true,
     "downloads": 6480,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1194,7 +1194,7 @@
     "version": "0.0.95",
     "official": true,
     "downloads": 6336,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1586,10 +1586,10 @@
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-28",
-    "version": "11.0.69",
+    "time": "2026-12-29",
+    "version": "11.0.71",
     "official": true,
     "downloads": 7750,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   }
 }
