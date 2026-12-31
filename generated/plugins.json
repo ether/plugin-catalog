@@ -375,7 +375,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6314,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -443,11 +443,11 @@
   "ep_docx_html_customizer": {
     "name": "ep_docx_html_customizer",
     "description": "Normalize imported office-document HTML for rich Etherpad content and companion plugins.",
-    "time": "2026-07-27",
-    "version": "0.1.76",
+    "time": "2026-12-28",
+    "version": "0.1.77",
     "official": false,
     "downloads": 765,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
@@ -1131,7 +1131,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 6005,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
@@ -1352,11 +1352,11 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-27",
-    "version": "0.0.90",
+    "time": "2026-12-29",
+    "version": "0.0.93",
     "official": true,
     "downloads": 6277,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1397,11 +1397,11 @@
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
     "description": "Etherpad plugin to give authenticated users the same author ID every time they log in.",
-    "time": "2026-12-28",
-    "version": "1.0.78",
+    "time": "2026-12-29",
+    "version": "1.0.80",
     "official": true,
     "downloads": 7505,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stats": {
     "name": "ep_stats",
