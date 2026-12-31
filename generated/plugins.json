@@ -263,11 +263,11 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-28",
-    "version": "3.1.95",
+    "time": "2026-12-29",
+    "version": "3.1.97",
     "official": true,
     "downloads": 13834,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_custom_inline_toolbar": {
     "name": "ep_custom_inline_toolbar",
@@ -384,7 +384,7 @@
     "version": "0.0.108",
     "official": true,
     "downloads": 6511,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_disable_import_export_buttons": {
     "name": "ep_disable_import_export_buttons",
@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-27",
-    "version": "1.0.86",
+    "time": "2026-12-29",
+    "version": "1.0.89",
     "official": true,
     "downloads": 7095,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -960,7 +960,7 @@
     "version": "0.0.89",
     "official": true,
     "downloads": 6264,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -992,11 +992,11 @@
   "ep_offline_edit": {
     "name": "ep_offline_edit",
     "description": "View your pad data even if you are disconnected from the Internets",
-    "time": "2026-12-28",
-    "version": "0.0.105",
+    "time": "2026-12-29",
+    "version": "0.0.107",
     "official": true,
     "downloads": 6480,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1190,11 +1190,11 @@
   "ep_prometheus": {
     "name": "ep_prometheus",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-28",
-    "version": "0.0.93",
+    "time": "2026-12-29",
+    "version": "0.0.95",
     "official": true,
     "downloads": 6336,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_prometheus_exporter": {
     "name": "ep_prometheus_exporter",
@@ -1257,7 +1257,7 @@
     "version": "1.0.94",
     "official": true,
     "downloads": 6138,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1383,7 +1383,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6700,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
@@ -1428,7 +1428,7 @@
     "version": "0.3.125",
     "official": true,
     "downloads": 18823,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_table_export": {
     "name": "ep_table_export",
