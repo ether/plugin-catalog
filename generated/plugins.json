@@ -105,7 +105,7 @@
     "version": "11.0.69",
     "official": true,
     "downloads": 19221,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_neat2": {
     "name": "ep_author_neat2",
@@ -857,11 +857,11 @@
   "ep_loading_message": {
     "name": "ep_loading_message",
     "description": "Show a loading helpful message",
-    "time": "2026-12-28",
-    "version": "0.0.101",
+    "time": "2026-12-30",
+    "version": "0.0.104",
     "official": true,
     "downloads": 6759,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_maadix": {
     "name": "ep_maadix",
@@ -960,7 +960,7 @@
     "version": "0.0.90",
     "official": true,
     "downloads": 6204,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_mypads": {
     "name": "ep_mypads",
@@ -1154,8 +1154,8 @@
   "ep_prefer_color_scheme": {
     "name": "ep_prefer_color_scheme",
     "description": "Change Etherpad-lite skin variant according to system settings",
-    "time": "2026-12-29",
-    "version": "0.0.83",
+    "time": "2026-12-30",
+    "version": "0.0.84",
     "official": true,
     "downloads": 6151,
     "compatibility": "compatible"
@@ -1239,7 +1239,7 @@
     "version": "0.1.50",
     "official": true,
     "downloads": 6908,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_resize": {
     "name": "ep_resize",
@@ -1487,11 +1487,11 @@
   "ep_themes": {
     "name": "ep_themes",
     "description": "Change the themes, styles & colors of different parts of Etherpad Lite",
-    "time": "2026-12-29",
-    "version": "11.0.66",
+    "time": "2026-12-30",
+    "version": "11.0.67",
     "official": true,
     "downloads": 6649,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_themes_ext": {
     "name": "ep_themes_ext",
@@ -1527,7 +1527,7 @@
     "version": "1.0.83",
     "official": true,
     "downloads": 7125,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_vim": {
     "name": "ep_vim",
