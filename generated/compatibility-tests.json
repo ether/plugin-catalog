@@ -736,8 +736,8 @@
   },
   {
     "plugin": "ep_docx_html_customizer",
-    "pluginVersion": "0.1.76",
-    "testedAt": "2026-12-28T11:40:51.291Z",
+    "pluginVersion": "0.1.77",
+    "testedAt": "2026-12-31T03:37:20.627Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2251,8 +2251,8 @@
   },
   {
     "plugin": "ep_show_whitespace",
-    "pluginVersion": "0.0.90",
-    "testedAt": "2026-12-29T03:35:11.108Z",
+    "pluginVersion": "0.0.93",
+    "testedAt": "2026-12-31T03:37:00.329Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2326,8 +2326,8 @@
   },
   {
     "plugin": "ep_stable_authorid",
-    "pluginVersion": "1.0.78",
-    "testedAt": "2026-12-30T03:37:29.832Z",
+    "pluginVersion": "1.0.80",
+    "testedAt": "2026-12-31T03:36:55.571Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

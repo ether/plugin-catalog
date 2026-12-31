@@ -447,7 +447,7 @@
     "version": "0.1.77",
     "official": false,
     "downloads": 765,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-27",
-    "version": "11.0.62",
+    "time": "2026-12-29",
+    "version": "11.0.65",
     "official": true,
     "downloads": 7890,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -515,11 +515,11 @@
   "ep_font_color": {
     "name": "ep_font_color",
     "description": "Apply colors to fonts",
-    "time": "2026-12-28",
-    "version": "0.0.185",
+    "time": "2026-12-29",
+    "version": "0.0.187",
     "official": true,
     "downloads": 19005,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -983,11 +983,11 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-28",
-    "version": "11.0.60",
+    "time": "2026-12-29",
+    "version": "11.0.61",
     "official": true,
     "downloads": 10344,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1356,7 +1356,7 @@
     "version": "0.0.93",
     "official": true,
     "downloads": 6277,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1401,7 +1401,7 @@
     "version": "1.0.80",
     "official": true,
     "downloads": 7505,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_stats": {
     "name": "ep_stats",
@@ -1577,11 +1577,11 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-28",
-    "version": "0.0.148",
+    "time": "2026-12-29",
+    "version": "0.0.150",
     "official": true,
     "downloads": 7116,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
