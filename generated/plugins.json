@@ -546,7 +546,7 @@
     "version": "0.4.144",
     "official": true,
     "downloads": 19476,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -749,11 +749,11 @@
   "ep_inline_toolbar": {
     "name": "ep_inline_toolbar",
     "description": "Adds inline toolbar support to a Pad",
-    "time": "2026-12-29",
-    "version": "0.2.98",
+    "time": "2026-12-30",
+    "version": "0.2.99",
     "official": true,
     "downloads": 6278,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -983,11 +983,11 @@
   "ep_oauth": {
     "name": "ep_oauth",
     "description": "Oauth2 authentication for Etherpad",
-    "time": "2026-12-29",
-    "version": "11.0.61",
+    "time": "2026-12-30",
+    "version": "11.0.63",
     "official": true,
     "downloads": 10737,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
