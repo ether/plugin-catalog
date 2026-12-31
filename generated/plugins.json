@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-28",
-    "version": "0.0.95",
+    "time": "2026-12-29",
+    "version": "0.0.97",
     "official": true,
     "downloads": 6314,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -906,7 +906,7 @@
     "version": "2.0.88",
     "official": true,
     "downloads": 7280,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_matomo": {
     "name": "ep_matomo",
@@ -1032,7 +1032,7 @@
     "version": "11.0.58",
     "official": true,
     "downloads": 6217,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1127,11 +1127,11 @@
   "ep_performance_test_hooks": {
     "name": "ep_performance_test_hooks",
     "description": "Etherpad plugin to show performance stats in /stats url",
-    "time": "2026-12-28",
-    "version": "0.0.88",
+    "time": "2026-12-29",
+    "version": "0.0.89",
     "official": true,
     "downloads": 6005,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_plugin_helpers": {
     "name": "ep_plugin_helpers",
