@@ -60,7 +60,7 @@
     "version": "11.0.91",
     "official": true,
     "downloads": 24216,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_announce": {
     "name": "ep_announce",
@@ -96,7 +96,7 @@
     "version": "11.0.64",
     "official": true,
     "downloads": 7042,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -542,11 +542,11 @@
   "ep_font_size": {
     "name": "ep_font_size",
     "description": "Apply sizes to fonts",
-    "time": "2026-12-29",
-    "version": "0.4.143",
+    "time": "2026-12-30",
+    "version": "0.4.144",
     "official": true,
     "downloads": 19476,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_foot_note": {
     "name": "ep_foot_note",
@@ -672,7 +672,7 @@
     "version": "0.0.105",
     "official": true,
     "downloads": 6888,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_hljs": {
     "name": "ep_hljs",
