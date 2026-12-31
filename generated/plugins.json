@@ -371,11 +371,11 @@
   "ep_disable_drag_and_drop": {
     "name": "ep_disable_drag_and_drop",
     "description": "Disable Drag and Drop in Etherpad",
-    "time": "2026-12-29",
-    "version": "0.0.97",
+    "time": "2026-12-30",
+    "version": "0.0.98",
     "official": true,
     "downloads": 6308,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_error_messages": {
     "name": "ep_disable_error_messages",
@@ -780,7 +780,7 @@
     "version": "0.0.105",
     "official": true,
     "downloads": 7079,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_joewang_123": {
     "name": "ep_joewang_123",
@@ -996,7 +996,7 @@
     "version": "0.0.108",
     "official": true,
     "downloads": 6421,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_openid_connect": {
     "name": "ep_openid_connect",
@@ -1280,11 +1280,11 @@
   "ep_rss": {
     "name": "ep_rss",
     "description": "Get an RSS feed of pad updates",
-    "time": "2026-12-27",
-    "version": "11.0.60",
+    "time": "2026-12-30",
+    "version": "11.0.64",
     "official": true,
     "downloads": 6468,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_sciencemesh": {
     "name": "ep_sciencemesh",
@@ -1329,7 +1329,7 @@
     "version": "0.7.55",
     "official": true,
     "downloads": 22103,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_short_edition_auth_session": {
     "name": "ep_short_edition_auth_session",

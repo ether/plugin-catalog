@@ -1291,8 +1291,8 @@
   },
   {
     "plugin": "ep_invite_via_email",
-    "pluginVersion": "0.0.104",
-    "testedAt": "2026-12-31T03:08:17.283Z",
+    "pluginVersion": "0.0.105",
+    "testedAt": "2026-12-31T21:11:00.412Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1651,8 +1651,8 @@
   },
   {
     "plugin": "ep_offline_edit",
-    "pluginVersion": "0.0.107",
-    "testedAt": "2026-12-31T03:03:48.096Z",
+    "pluginVersion": "0.0.108",
+    "testedAt": "2026-12-31T21:10:24.899Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2206,8 +2206,8 @@
   },
   {
     "plugin": "ep_set_title_on_pad",
-    "pluginVersion": "0.7.54",
-    "testedAt": "2026-12-31T02:54:38.093Z",
+    "pluginVersion": "0.7.55",
+    "testedAt": "2026-12-31T21:10:59.086Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
