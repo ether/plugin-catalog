@@ -452,11 +452,11 @@
   "ep_dynamic_default_content": {
     "name": "ep_dynamic_default_content",
     "description": "Etherpad plugin to dynamically generate a pad's initial content.",
-    "time": "2026-12-29",
-    "version": "1.0.89",
+    "time": "2026-12-30",
+    "version": "1.0.90",
     "official": true,
     "downloads": 6922,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_email_notifications": {
     "name": "ep_email_notifications",
@@ -1019,11 +1019,11 @@
   "ep_pad_activity_nofication_in_title": {
     "name": "ep_pad_activity_nofication_in_title",
     "description": "* in pad title when an edit event has happened that you might not have seen",
-    "time": "2026-12-29",
-    "version": "0.1.96",
+    "time": "2026-12-30",
+    "version": "0.1.97",
     "official": true,
     "downloads": 6495,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad_title": {
     "name": "ep_pad_title",
@@ -1379,20 +1379,20 @@
   "ep_special_characters": {
     "name": "ep_special_characters",
     "description": "Insert special characters into a pad",
-    "time": "2026-12-29",
-    "version": "0.0.97",
+    "time": "2026-12-30",
+    "version": "0.0.98",
     "official": true,
     "downloads": 6634,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_spellcheck": {
     "name": "ep_spellcheck",
     "description": "Add support to do 'Spell checking', with a toggle on/off option in Settings",
-    "time": "2026-12-29",
-    "version": "0.0.148",
+    "time": "2026-12-30",
+    "version": "0.0.149",
     "official": true,
     "downloads": 18956,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_stable_authorid": {
     "name": "ep_stable_authorid",
@@ -1446,7 +1446,7 @@
     "version": "0.4.40",
     "official": true,
     "downloads": 19455,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_template_content": {
     "name": "ep_template_content",
