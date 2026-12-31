@@ -2086,8 +2086,8 @@
   },
   {
     "plugin": "ep_rewrite_share_paths",
-    "pluginVersion": "1.0.94",
-    "testedAt": "2026-12-31T02:59:27.258Z",
+    "pluginVersion": "1.0.95",
+    "testedAt": "2026-12-31T22:15:34.467Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2416,8 +2416,8 @@
   },
   {
     "plugin": "ep_template_content",
-    "pluginVersion": "0.0.99",
-    "testedAt": "2026-12-31T03:50:21.032Z",
+    "pluginVersion": "0.0.100",
+    "testedAt": "2026-12-31T22:16:02.157Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -2446,8 +2446,8 @@
   },
   {
     "plugin": "ep_text_statistics",
-    "pluginVersion": "0.0.96",
-    "testedAt": "2026-12-31T03:19:05.560Z",
+    "pluginVersion": "0.0.97",
+    "testedAt": "2026-12-31T22:16:00.059Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",

@@ -461,11 +461,11 @@
   "ep_email_notifications": {
     "name": "ep_email_notifications",
     "description": "Subscribe to a pad and receive an email when someone edits your pad",
-    "time": "2026-12-29",
-    "version": "11.0.65",
+    "time": "2026-12-30",
+    "version": "11.0.66",
     "official": true,
     "downloads": 7805,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -1028,11 +1028,11 @@
   "ep_pad_title": {
     "name": "ep_pad_title",
     "description": "Set the pad title to a static string",
-    "time": "2026-12-29",
-    "version": "11.0.58",
+    "time": "2026-12-30",
+    "version": "11.0.59",
     "official": true,
     "downloads": 6160,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_pad-lister": {
     "name": "ep_pad-lister",
@@ -1257,7 +1257,7 @@
     "version": "1.0.95",
     "official": true,
     "downloads": 6076,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_right_to_left": {
     "name": "ep_right_to_left",
@@ -1352,11 +1352,11 @@
   "ep_show_whitespace": {
     "name": "ep_show_whitespace",
     "description": "Show trailing whitespace",
-    "time": "2026-12-29",
-    "version": "0.0.93",
+    "time": "2026-12-30",
+    "version": "0.0.94",
     "official": true,
     "downloads": 6248,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_simple_creator": {
     "name": "ep_simple_creator",
@@ -1415,11 +1415,11 @@
   "ep_sticky_attributes": {
     "name": "ep_sticky_attributes",
     "description": "Add support to for attributes to stick on the caret position IE pressing bold button then typing creates bold text or hitting control b then typing creates bold text.  Works for underline, italic, bold",
-    "time": "2026-12-29",
-    "version": "0.1.91",
+    "time": "2026-12-30",
+    "version": "0.1.92",
     "official": true,
     "downloads": 6391,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_subscript_and_superscript": {
     "name": "ep_subscript_and_superscript",
@@ -1455,7 +1455,7 @@
     "version": "0.0.100",
     "official": true,
     "downloads": 6746,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_test_line_attrib": {
     "name": "ep_test_line_attrib",
@@ -1473,7 +1473,7 @@
     "version": "0.0.97",
     "official": true,
     "downloads": 6258,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
