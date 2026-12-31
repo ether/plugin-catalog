@@ -398,11 +398,11 @@
   "ep_disable_imports": {
     "name": "ep_disable_imports",
     "description": "Etherpad plugin to selectively or completely disable imports.",
-    "time": "2026-12-29",
-    "version": "1.0.83",
+    "time": "2026-12-30",
+    "version": "1.0.84",
     "official": true,
     "downloads": 6344,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
@@ -753,7 +753,7 @@
     "version": "0.2.99",
     "official": true,
     "downloads": 6278,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_inline_toolbar_pro": {
     "name": "ep_inline_toolbar_pro",
@@ -987,7 +987,7 @@
     "version": "11.0.63",
     "official": true,
     "downloads": 10737,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",

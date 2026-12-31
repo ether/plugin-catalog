@@ -1246,8 +1246,8 @@
   },
   {
     "plugin": "ep_inline_toolbar",
-    "pluginVersion": "0.2.98",
-    "testedAt": "2026-12-31T03:08:09.252Z",
+    "pluginVersion": "0.2.99",
+    "testedAt": "2026-12-31T21:59:10.995Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
@@ -1636,8 +1636,8 @@
   },
   {
     "plugin": "ep_oauth",
-    "pluginVersion": "11.0.61",
-    "testedAt": "2026-12-31T03:40:45.685Z",
+    "pluginVersion": "11.0.63",
+    "testedAt": "2026-12-31T21:59:25.130Z",
     "success": true,
     "status": "success",
     "node": "24.24.0",
