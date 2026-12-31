@@ -182,11 +182,11 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-28",
-    "version": "0.0.97",
+    "time": "2026-12-29",
+    "version": "0.0.99",
     "official": true,
     "downloads": 6748,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
@@ -465,7 +465,7 @@
     "version": "11.0.65",
     "official": true,
     "downloads": 7890,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_embed_floating_toolbar": {
     "name": "ep_embed_floating_toolbar",
@@ -519,7 +519,7 @@
     "version": "0.0.187",
     "official": true,
     "downloads": 19005,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_font_colors_rgb": {
     "name": "ep_font_colors_rgb",
@@ -641,11 +641,11 @@
   "ep_helmet": {
     "name": "ep_helmet",
     "description": "Adds Security headers to Etherpad Express responses, including CSP(content security policy), and x-frame-origin, useful for if you embed Etherpad in an iFrame",
-    "time": "2026-12-28",
-    "version": "11.0.58",
+    "time": "2026-12-29",
+    "version": "11.0.60",
     "official": true,
     "downloads": 7383,
-    "compatibility": "failed"
+    "compatibility": "unknown"
   },
   "ep_help_bubbles": {
     "name": "ep_help_bubbles",
@@ -987,7 +987,7 @@
     "version": "11.0.61",
     "official": true,
     "downloads": 10344,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_offline_edit": {
     "name": "ep_offline_edit",
@@ -1442,11 +1442,11 @@
   "ep_table_of_contents": {
     "name": "ep_table_of_contents",
     "description": "View a table of contents for your pad",
-    "time": "2026-12-28",
-    "version": "0.4.37",
+    "time": "2026-12-29",
+    "version": "0.4.39",
     "official": true,
     "downloads": 19212,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_template_content": {
     "name": "ep_template_content",
@@ -1581,7 +1581,7 @@
     "version": "0.0.150",
     "official": true,
     "downloads": 7116,
-    "compatibility": "unknown"
+    "compatibility": "compatible"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
