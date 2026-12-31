@@ -92,11 +92,11 @@
   "ep_author_follow": {
     "name": "ep_author_follow",
     "description": "Follow an Authors contributions to a Pad",
-    "time": "2026-12-28",
-    "version": "11.0.61",
+    "time": "2026-12-29",
+    "version": "11.0.63",
     "official": true,
     "downloads": 7136,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_author_hover": {
     "name": "ep_author_hover",
@@ -632,8 +632,8 @@
   "ep_headings2": {
     "name": "ep_headings2",
     "description": "Adds heading support to Etherpad Lite.  Includes improved suppot for export, i18n etc.",
-    "time": "2026-12-28",
-    "version": "0.2.166",
+    "time": "2026-12-29",
+    "version": "0.2.168",
     "official": true,
     "downloads": 21635,
     "compatibility": "compatible"
@@ -1469,11 +1469,11 @@
   "ep_text_statistics": {
     "name": "ep_text_statistics",
     "description": "Reading Ease and Grade Level of a pad",
-    "time": "2026-12-28",
-    "version": "0.0.94",
+    "time": "2026-12-29",
+    "version": "0.0.96",
     "official": true,
     "downloads": 6352,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_theme_reveil-libertaire": {
     "name": "ep_theme_reveil-libertaire",
