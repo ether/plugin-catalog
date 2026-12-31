@@ -344,11 +344,11 @@
   "ep_disable_change_author_name": {
     "name": "ep_disable_change_author_name",
     "description": "A plugin to stop users from being able to change their names",
-    "time": "2026-12-29",
-    "version": "0.0.104",
+    "time": "2026-12-30",
+    "version": "0.0.105",
     "official": true,
     "downloads": 6736,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_disable_chat": {
     "name": "ep_disable_chat",
@@ -402,7 +402,7 @@
     "version": "1.0.84",
     "official": true,
     "downloads": 6344,
-    "compatibility": "unknown"
+    "compatibility": "failed"
   },
   "ep_disable_reset_authorship_colours": {
     "name": "ep_disable_reset_authorship_colours",
