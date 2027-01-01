@@ -3615,7 +3615,7 @@
     "version": "0.0.151",
     "official": true,
     "downloads": 6940,
-    "compatibility": "unknown",
+    "compatibility": "compatible",
     "created": "2020-06-14T15:57:40.642Z",
     "modified": "2026-12-31T22:05:05.795Z",
     "license": null,
