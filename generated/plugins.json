@@ -155,8 +155,8 @@
   "ep_button_link": {
     "name": "ep_button_link",
     "description": "Adds a button to the toolbar that links out to a new window",
-    "time": "2026-12-29",
-    "version": "1.0.83",
+    "time": "2026-12-30",
+    "version": "1.0.84",
     "official": true,
     "downloads": 6671,
     "compatibility": "compatible"
@@ -182,8 +182,8 @@
   "ep_clear_authorship_no_prompt": {
     "name": "ep_clear_authorship_no_prompt",
     "description": "Supresses the clear authorship prompt",
-    "time": "2026-12-29",
-    "version": "0.0.99",
+    "time": "2026-12-30",
+    "version": "0.0.100",
     "official": true,
     "downloads": 6683,
     "compatibility": "compatible"
@@ -191,8 +191,8 @@
   "ep_clear_formatting": {
     "name": "ep_clear_formatting",
     "description": "Clear formatting on a selection, this plugin requires the file menu",
-    "time": "2026-12-29",
-    "version": "0.0.95",
+    "time": "2026-12-30",
+    "version": "0.0.96",
     "official": true,
     "downloads": 6436,
     "compatibility": "compatible"
@@ -263,8 +263,8 @@
   "ep_cursortrace": {
     "name": "ep_cursortrace",
     "description": "Show cursor/caret movements of other users in real time",
-    "time": "2026-12-29",
-    "version": "3.1.97",
+    "time": "2026-12-30",
+    "version": "3.1.98",
     "official": true,
     "downloads": 14075,
     "compatibility": "compatible"
@@ -299,8 +299,8 @@
   "ep_define": {
     "name": "ep_define",
     "description": "Define and Research Words",
-    "time": "2026-12-29",
-    "version": "0.0.90",
+    "time": "2026-12-30",
+    "version": "0.0.91",
     "official": true,
     "downloads": 6475,
     "compatibility": "compatible"
@@ -884,8 +884,8 @@
   "ep_markdown": {
     "name": "ep_markdown",
     "description": "Edit and Export as Markdown in Etherpad",
-    "time": "2026-12-29",
-    "version": "12.0.66",
+    "time": "2026-12-30",
+    "version": "12.0.67",
     "official": true,
     "downloads": 27990,
     "compatibility": "compatible"
@@ -902,8 +902,8 @@
   "ep_mathjax": {
     "name": "ep_mathjax",
     "description": "Show LaTeX STylee Math formulas powered by CodeCog NOT Mathjax",
-    "time": "2026-12-29",
-    "version": "2.0.88",
+    "time": "2026-12-30",
+    "version": "2.0.89",
     "official": true,
     "downloads": 7221,
     "compatibility": "compatible"
@@ -929,8 +929,8 @@
   "ep_mediawiki": {
     "name": "ep_mediawiki",
     "description": "Edit and Export as mediawiki in Etherpad",
-    "time": "2026-12-29",
-    "version": "12.0.54",
+    "time": "2026-12-30",
+    "version": "12.0.55",
     "official": true,
     "downloads": 7412,
     "compatibility": "compatible"
@@ -1505,8 +1505,8 @@
   "ep_timesliderdiff": {
     "name": "ep_timesliderdiff",
     "description": "See a diff view showing the changes between the latest pad and a revision",
-    "time": "2026-12-29",
-    "version": "0.0.100",
+    "time": "2026-12-30",
+    "version": "0.0.101",
     "official": true,
     "downloads": 6651,
     "compatibility": "compatible"
@@ -1577,17 +1577,17 @@
   "ep_what_have_i_missed": {
     "name": "ep_what_have_i_missed",
     "description": "What have I missed when I have been away from a pad?  Diff view in a modal then additional functionality for reviewing changes",
-    "time": "2026-12-29",
-    "version": "0.0.150",
+    "time": "2026-12-30",
+    "version": "0.0.151",
     "official": true,
     "downloads": 6940,
-    "compatibility": "compatible"
+    "compatibility": "unknown"
   },
   "ep_who_did_what": {
     "name": "ep_who_did_what",
     "description": "Who made what changes to a pad?  A historical report available in the timeslider",
-    "time": "2026-12-29",
-    "version": "11.0.71",
+    "time": "2026-12-30",
+    "version": "11.0.72",
     "official": true,
     "downloads": 7608,
     "compatibility": "compatible"
